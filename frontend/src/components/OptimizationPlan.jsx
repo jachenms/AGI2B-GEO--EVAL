@@ -98,6 +98,30 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
     );
   }
 
+  if (error) {
+    return (
+      <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50 py-12">
+        <div className="container mx-auto px-6">
+          <div className="flex items-center justify-center min-h-[500px]">
+            <div className="text-center max-w-md">
+              <AlertTriangle className="h-16 w-16 text-red-500 mx-auto mb-4" />
+              <h2 className="text-2xl font-bold text-slate-900 mb-4">优化方案生成失败</h2>
+              <p className="text-slate-600 mb-6">{error}</p>
+              <div className="flex gap-4 justify-center">
+                <Button onClick={generateOptimizationPlan} className="bg-blue-500 text-white">
+                  重新生成
+                </Button>
+                <Button onClick={onBack} variant="outline">
+                  返回分析结果
+                </Button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   if (!planData) {
     return (
       <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50 py-12">
@@ -105,7 +129,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
           <div className="flex items-center justify-center min-h-[500px]">
             <div className="text-center">
               <AlertTriangle className="h-16 w-16 text-yellow-500 mx-auto mb-4" />
-              <h2 className="text-2xl font-bold text-slate-900 mb-4">优化方案生成失败</h2>
+              <h2 className="text-2xl font-bold text-slate-900 mb-4">暂无优化方案数据</h2>
               <Button onClick={onBack}>返回分析结果</Button>
             </div>
           </div>
