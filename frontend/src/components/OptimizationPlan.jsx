@@ -271,7 +271,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
                       <div>
                         <p className="text-sm font-medium text-slate-700 mb-1">关键KPI：</p>
                         <div className="flex flex-wrap gap-1">
-                          {strategy.kpis.map((kpi, kpiIndex) => (
+                          {(strategy.kpis || []).map((kpi, kpiIndex) => (
                             <Badge key={kpiIndex} variant="secondary" className="text-xs">
                               {kpi}
                             </Badge>
