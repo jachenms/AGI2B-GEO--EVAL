@@ -27,6 +27,7 @@ db = client[os.environ['DB_NAME']]
 # Initialize AI services
 ai_analyzer = AIBrandAnalyzer()
 report_generator = BrandAnalysisReportGenerator()
+optimization_planner = OptimizationPlanGenerator()
 
 # Create the main app without a prefix
 app = FastAPI(title="品牌AI分析工具 API", description="Brand AI Analysis Tool API")
