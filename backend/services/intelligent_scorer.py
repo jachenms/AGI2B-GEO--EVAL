@@ -161,7 +161,7 @@ class IntelligentBrandScorer:
         
         return min(10, max(-5, influence_score))
     
-    def _calculate_tech_score(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence]) -> int:
+    def _calculate_tech_score(self, request, company_intel: Optional[CompanyIntelligence]) -> int:
         """计算技术能力评分调整"""
         tech_score = 0
         
