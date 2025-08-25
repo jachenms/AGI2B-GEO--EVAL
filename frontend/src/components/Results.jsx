@@ -247,7 +247,7 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport }) => {
               </CardHeader>
               <CardContent>
                 <div className="space-y-4">
-                  {mockCompetitors.map((competitor, index) => (
+                  {analysisData.competitors.map((competitor, index) => (
                     <div key={index} className="flex items-center justify-between p-4 bg-slate-50 rounded-lg">
                       <div className="flex items-center space-x-3">
                         <div className={`w-8 h-8 rounded-full flex items-center justify-center text-white text-sm font-bold ${
