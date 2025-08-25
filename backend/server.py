@@ -198,12 +198,17 @@ async def generate_optimization_plan(analysis_id: str):
         # 生成优化计划
         optimization_plan = await optimization_planner.generate_comprehensive_plan(analysis)
         
-        # 存储优化计划
+        # 存储优化计划 (使用upsert避免重复键错误)
         plan_dict = optimization_plan.dict()
         plan_dict['_id'] = f"opt_plan_{analysis_id}"
         plan_dict['analysis_id'] = analysis_id
         
-        await db.optimization_plans.insert_one(plan_dict)
+        # 使用upsert操作，如果文档已存在则更新，否则插入
+        await db.optimization_plans.replace_one(
+            {"_id": plan_dict['_id']}, 
+            plan_dict, 
+            upsert=True
+        )
         
         logging.info(f"优化方案生成完成: {analysis_id}")
         
