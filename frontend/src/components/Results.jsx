@@ -187,7 +187,7 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport, onOptimization
                   <CardDescription>不同AI平台对品牌的情感评价</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
-                  {Object.entries(analysisData.sentiment.breakdown).map(([engine, score]) => (
+                  {Object.entries(analysisData.sentiment?.breakdown || {}).map(([engine, score]) => (
                     <div key={engine}>
                       <div className="flex justify-between items-center mb-2">
                         <span className="font-medium">{engine}</span>
