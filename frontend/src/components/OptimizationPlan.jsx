@@ -188,7 +188,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
                   当前挑战
                 </h4>
                 <div className="space-y-2">
-                  {planData.currentChallenges.map((challenge, index) => (
+                  {(planData.currentChallenges || []).map((challenge, index) => (
                     <div key={index} className="flex items-start p-3 bg-red-50 rounded-lg">
                       <div className="w-2 h-2 bg-red-500 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                       <span className="text-sm text-red-800">{challenge}</span>
