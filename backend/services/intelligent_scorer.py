@@ -46,9 +46,9 @@ class IntelligentBrandScorer:
         }
 
     def calculate_company_score(self, 
-                              request: BrandAnalysisRequest,
+                              request,  # BrandAnalysisRequest
                               company_intel: Optional[CompanyIntelligence],
-                              ai_results: List[AIAnalysisResult]) -> Dict[str, Any]:
+                              ai_results: List) -> Dict[str, Any]:
         """基于公司具体信息计算智能评分"""
         
         print(f"开始智能评分: {request.companyName}")
