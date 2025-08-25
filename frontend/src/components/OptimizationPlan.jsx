@@ -315,7 +315,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
                         所需资源
                       </h4>
                       <div className="space-y-2">
-                        {strategy.resourcesNeeded.map((resource, resourceIndex) => (
+                        {(strategy.resourcesNeeded || []).map((resource, resourceIndex) => (
                           <div key={resourceIndex} className="flex items-center p-2 bg-blue-50 rounded">
                             <CheckCircle className="h-4 w-4 text-blue-500 mr-2" />
                             <span className="text-sm text-blue-800">{resource}</span>
