@@ -474,7 +474,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
                 </CardHeader>
                 <CardContent>
                   <div className="space-y-3">
-                    {planData.budgetConsiderations.map((budget, index) => (
+                    {(planData.budgetConsiderations || []).map((budget, index) => (
                       <div key={index} className="p-3 bg-green-50 rounded-lg border-l-4 border-green-500">
                         <p className="text-sm text-green-800">{budget}</p>
                       </div>
