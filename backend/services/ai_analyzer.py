@@ -55,8 +55,9 @@ class AIBrandAnalyzer:
         
         self.perplexity_api_key = os.getenv('PERPLEXITY_API_KEY')
         
-        # Initialize company researcher
+        # Initialize company researcher and intelligent scorer
         self.company_researcher = CompanyResearcher()
+        self.intelligent_scorer = IntelligentBrandScorer()
         
     async def analyze_brand_with_chatgpt(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence] = None) -> AIAnalysisResult:
         """使用ChatGPT分析品牌"""
