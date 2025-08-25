@@ -145,7 +145,7 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport, onOptimization
                 </CardHeader>
                 <CardContent>
                   <div className="space-y-3">
-                    {analysisData.narrativeThemes.map((theme, index) => (
+                    {(analysisData.narrativeThemes || []).map((theme, index) => (
                       <div key={index} className="flex items-center p-3 bg-slate-50 rounded-lg">
                         <div className="w-2 h-2 bg-blue-500 rounded-full mr-3"></div>
                         <span className="font-medium text-slate-700">{theme}</span>
