@@ -243,7 +243,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
           {/* 策略概览 */}
           <TabsContent value="overview" className="space-y-6">
             <div className="grid lg:grid-cols-3 gap-6">
-              {planData.strategies.map((strategy, index) => (
+              {(planData.strategies || []).map((strategy, index) => (
                 <Card key={index} className="hover:shadow-lg transition-shadow duration-200">
                   <CardHeader>
                     <div className="flex justify-between items-start mb-2">
