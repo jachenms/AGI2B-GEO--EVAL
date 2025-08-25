@@ -1,15 +1,19 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter, HTTPException
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
+from fastapi.responses import Response
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
 from pathlib import Path
 from pydantic import BaseModel, Field
-from typing import List
+from typing import List, Optional
 import uuid
 from datetime import datetime
 
+# Import our AI services
+from services.ai_analyzer import AIBrandAnalyzer, BrandAnalysisRequest, BrandAnalysisResult
+from services.report_generator import BrandAnalysisReportGenerator
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
@@ -19,8 +23,12 @@ mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]
 
+# Initialize AI services
+ai_analyzer = AIBrandAnalyzer()
+report_generator = BrandAnalysisReportGenerator()
+
 # Create the main app without a prefix
-app = FastAPI()
+app = FastAPI(title="品牌AI分析工具 API", description="Brand AI Analysis Tool API")
 
 # Create a router with the /api prefix
 api_router = APIRouter(prefix="/api")
@@ -35,11 +43,145 @@ class StatusCheck(BaseModel):
 class StatusCheckCreate(BaseModel):
     client_name: str
 
+class BrandAnalysisResponse(BaseModel):
+    success: bool
+    message: str
+    analysis_id: Optional[str] = None
+    data: Optional[dict] = None
+
 # Add your routes to the router instead of directly to app
 @api_router.get("/")
 async def root():
-    return {"message": "Hello World"}
+    return {"message": "品牌AI分析工具 API 服务正常运行"}
 
+@api_router.post("/analyze-brand", response_model=BrandAnalysisResponse)
+async def analyze_brand(request: BrandAnalysisRequest):
+    """执行品牌AI分析"""
+    try:
+        logging.info(f"开始分析品牌: {request.companyName}")
+        
+        # 执行综合AI分析
+        analysis_result = await ai_analyzer.comprehensive_brand_analysis(request)
+        
+        # 存储分析结果到数据库
+        analysis_dict = analysis_result.dict()
+        analysis_dict['_id'] = analysis_result.id
+        
+        await db.brand_analyses.insert_one(analysis_dict)
+        
+        logging.info(f"品牌分析完成: {request.companyName}, 评分: {analysis_result.overall_score}")
+        
+        return BrandAnalysisResponse(
+            success=True,
+            message="品牌分析完成",
+            analysis_id=analysis_result.id,
+            data={
+                "id": analysis_result.id,
+                "companyName": analysis_result.company_name,
+                "location": analysis_result.location,
+                "products": analysis_result.products,
+                "industry": analysis_result.industry,
+                "overallScore": analysis_result.overall_score,
+                "brandArchetype": analysis_result.brand_archetype,
+                "sentiment": analysis_result.sentiment,
+                "competitivePosition": analysis_result.competitive_position,
+                "shareOfVoice": analysis_result.share_of_voice,
+                "narrativeThemes": analysis_result.narrative_themes,
+                "strengths": analysis_result.strengths,
+                "improvements": analysis_result.improvements,
+                "competitors": analysis_result.competitors,
+                "createdAt": analysis_result.created_at.isoformat()
+            }
+        )
+        
+    except Exception as e:
+        logging.error(f"品牌分析失败: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"分析过程中发生错误: {str(e)}")
+
+@api_router.get("/analysis/{analysis_id}")
+async def get_analysis(analysis_id: str):
+    """获取特定分析结果"""
+    try:
+        analysis = await db.brand_analyses.find_one({"_id": analysis_id})
+        
+        if not analysis:
+            raise HTTPException(status_code=404, detail="分析结果未找到")
+        
+        # 移除MongoDB的_id字段，使用我们的id字段
+        analysis.pop('_id', None)
+        
+        return {"success": True, "data": analysis}
+        
+    except HTTPException:
+        raise
+    except Exception as e:
+        logging.error(f"获取分析结果失败: {str(e)}")
+        raise HTTPException(status_code=500, detail="获取分析结果时发生错误")
+
+@api_router.get("/generate-report/{analysis_id}")
+async def generate_report(analysis_id: str):
+    """生成并下载PDF报告"""
+    try:
+        # 获取分析数据
+        analysis = await db.brand_analyses.find_one({"_id": analysis_id})
+        
+        if not analysis:
+            raise HTTPException(status_code=404, detail="分析结果未找到")
+        
+        # 生成PDF报告
+        pdf_content = report_generator.generate_report(analysis)
+        
+        # 返回PDF文件
+        return Response(
+            content=pdf_content,
+            media_type="application/pdf",
+            headers={
+                "Content-Disposition": f"attachment; filename={analysis['company_name']}_品牌分析报告_{datetime.now().strftime('%Y%m%d')}.pdf"
+            }
+        )
+        
+    except HTTPException:
+        raise
+    except Exception as e:
+        logging.error(f"生成报告失败: {str(e)}")
+        raise HTTPException(status_code=500, detail="生成报告时发生错误")
+
+@api_router.get("/analysis-history")
+async def get_analysis_history():
+    """获取分析历史记录"""
+    try:
+        analyses = await db.brand_analyses.find(
+            {},
+            {
+                "_id": 1,
+                "id": 1,
+                "company_name": 1,
+                "overall_score": 1,
+                "created_at": 1,
+                "industry": 1,
+                "location": 1
+            }
+        ).sort("created_at", -1).limit(50).to_list(50)
+        
+        # 格式化返回数据
+        formatted_analyses = []
+        for analysis in analyses:
+            formatted_analyses.append({
+                "id": analysis.get("id", analysis.get("_id")),
+                "companyName": analysis.get("company_name"),
+                "overallScore": analysis.get("overall_score"),
+                "industry": analysis.get("industry"),
+                "location": analysis.get("location"),
+                "createdAt": analysis.get("created_at").isoformat() if analysis.get("created_at") else None
+            })
+        
+        return {"success": True, "analyses": formatted_analyses}
+        
+    except Exception as e:
+        logging.error(f"获取分析历史失败: {str(e)}")
+        raise HTTPException(status_code=500, detail="获取分析历史时发生错误")
+
+# Legacy status endpoints
 @api_router.post("/status", response_model=StatusCheck)
 async def create_status_check(input: StatusCheckCreate):
     status_dict = input.dict()
