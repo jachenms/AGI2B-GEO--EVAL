@@ -203,7 +203,7 @@ class CompanyResearcher:
             
             for i, query in enumerate(search_queries):
                 payload = {
-                    "model": "llama-3.1-sonar-large-128k-online",
+                    "model": "llama-3.1-sonar-small-128k-online",
                     "messages": [
                         {
                             "role": "user",
