@@ -203,7 +203,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
                   机会点
                 </h4>
                 <div className="space-y-2">
-                  {planData.opportunities.map((opportunity, index) => (
+                  {(planData.opportunities || []).map((opportunity, index) => (
                     <div key={index} className="flex items-start p-3 bg-green-50 rounded-lg">
                       <div className="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></div>
                       <span className="text-sm text-green-800">{opportunity}</span>
