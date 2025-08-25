@@ -14,6 +14,7 @@ from datetime import datetime
 # Import our AI services
 from services.ai_analyzer import AIBrandAnalyzer, BrandAnalysisRequest, BrandAnalysisResult
 from services.report_generator import BrandAnalysisReportGenerator
+from services.optimization_planner import OptimizationPlanGenerator, OptimizationPlan
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
