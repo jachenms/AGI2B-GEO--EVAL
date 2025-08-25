@@ -7,6 +7,7 @@ import json
 from urllib.parse import urljoin, urlparse
 import re
 from datetime import datetime
+from pydantic import BaseModel
 
 class CompanyIntelligence(BaseModel):
     company_name: str
