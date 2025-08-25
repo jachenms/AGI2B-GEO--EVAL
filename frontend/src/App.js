@@ -152,13 +152,19 @@ function App() {
                   <FAQ />
                   <Footer />
                 </>
-              ) : (
+              ) : currentView === "results" ? (
                 <Results 
                   analysisData={analysisData}
                   onNewAnalysis={handleNewAnalysis}
                   onDownloadReport={handleDownloadReport}
+                  onOptimizationPlan={handleOptimizationPlan}
                 />
-              )}
+              ) : currentView === "optimization" ? (
+                <OptimizationPlan 
+                  analysisId={analysisData?.id}
+                  onBack={handleBackToResults}
+                />
+              ) : null}
               <Toaster />
             </div>
           } />
