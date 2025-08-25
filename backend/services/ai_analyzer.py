@@ -8,6 +8,7 @@ import google.generativeai as genai
 import requests
 from pydantic import BaseModel
 from .company_research import CompanyResearcher, CompanyIntelligence
+from .intelligent_scorer import IntelligentBrandScorer
 
 class BrandAnalysisRequest(BaseModel):
     companyName: str
