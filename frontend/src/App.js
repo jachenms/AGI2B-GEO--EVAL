@@ -10,6 +10,7 @@ import Hero from "./components/Hero";
 import Features from "./components/Features";
 import HowItWorks from "./components/HowItWorks";
 import Results from "./components/Results";
+import OptimizationPlan from "./components/OptimizationPlan";
 import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
 
