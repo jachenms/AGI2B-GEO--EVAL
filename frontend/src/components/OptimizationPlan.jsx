@@ -376,7 +376,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
               </CardHeader>
               <CardContent>
                 <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-                  {Object.entries(planData.quarterlyMilestones).map(([quarter, milestones]) => (
+                  {Object.entries(planData.quarterlyMilestones || {}).map(([quarter, milestones]) => (
                     <div key={quarter} className="space-y-4">
                       <div className="text-center">
                         <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-cyan-500 text-white rounded-full flex items-center justify-center font-bold mx-auto mb-2">
