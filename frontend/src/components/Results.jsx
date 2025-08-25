@@ -209,10 +209,10 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport }) => {
                     <div className="p-4 bg-green-50 rounded-lg">
                       <div className="flex items-center mb-2">
                         <ThumbsUp className="h-5 w-5 text-green-600 mr-2" />
-                        <span className="font-semibold text-green-800">总体情感：{results.sentiment.overall}</span>
+                        <span className="font-semibold text-green-800">总体情感：{analysisData.sentiment.overall}</span>
                       </div>
                       <p className="text-sm text-green-700">
-                        您的品牌在AI引擎中获得了{results.sentiment.overall}的情感评价，表现良好。
+                        您的品牌在AI引擎中获得了{analysisData.sentiment.overall}的情感评价，表现良好。
                       </p>
                     </div>
                     <div className="grid grid-cols-3 gap-3 text-center">
