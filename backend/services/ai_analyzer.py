@@ -594,3 +594,101 @@ class AIBrandAnalyzer:
         ]
         
         return competitors_data.get(industry, default_competitors)[:5]
+    
+    def _generate_personalized_strengths(self, score: int, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence]) -> List[str]:
+        """生成个性化品牌优势"""
+        strengths = []
+        
+        # 基于分数档位的基础优势
+        if score >= 85:
+            strengths.append("在行业中具有领导地位和强大影响力")
+            strengths.append("品牌知名度和市场认知度极高")
+        elif score >= 70:
+            strengths.append("在目标市场中具有较强竞争优势")
+            strengths.append("品牌声誉和用户认可度良好")
+        elif score >= 55:
+            strengths.append("在细分领域具有一定市场地位")
+            strengths.append("品牌发展潜力较大")
+        else:
+            strengths.append("品牌在特定领域有发展机会")
+        
+        # 基于地理位置的优势
+        if request.location in ["全球", "国际"]:
+            strengths.append("具有国际化运营经验和全球市场布局")
+        elif request.location == "中国":
+            strengths.append("深耕中国市场，了解本土用户需求")
+        
+        # 基于行业特点的优势
+        industry_strengths = {
+            "科技互联网": "技术创新能力和数字化转型经验丰富",
+            "制造业": "制造工艺成熟，供应链管理能力较强",
+            "金融服务": "风险控制能力和金融产品创新实力",
+            "零售电商": "用户体验优化和供应链整合能力",
+            "汽车": "汽车技术研发和制造质量管控能力",
+            "教育培训": "教育资源整合和人才培养体系"
+        }
+        
+        if request.industry in industry_strengths:
+            strengths.append(industry_strengths[request.industry])
+        
+        # 基于产品/服务的优势
+        if "AI" in request.products or "人工智能" in request.products:
+            strengths.append("在人工智能技术应用方面具有先发优势")
+        if "云计算" in request.products:
+            strengths.append("云计算基础设施和服务能力完善")
+        if "电商" in request.products or "平台" in request.products:
+            strengths.append("平台生态建设和用户运营经验丰富")
+        
+        # 基于公司情报的优势
+        if company_intel:
+            if len(company_intel.key_products) >= 3:
+                strengths.append("产品线丰富，业务多元化程度高")
+            if company_intel.market_position == "领导者":
+                strengths.append("在核心业务领域保持市场领先优势")
+            if company_intel.financial_highlights:
+                strengths.append("财务状况稳健，资本实力较强")
+        
+        return strengths[:4]
+    
+    def _generate_personalized_improvements(self, score: int, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence]) -> List[str]:
+        """生成个性化改进建议"""
+        improvements = []
+        
+        # 基于分数的针对性建议
+        if score < 50:
+            improvements.extend([
+                "加强品牌知名度建设，提升市场认知度",
+                "优化产品和服务质量，提升用户满意度",
+                "建立系统性的品牌传播和营销策略"
+            ])
+        elif score < 70:
+            improvements.extend([
+                "进一步扩大市场影响力和用户基础",
+                "加强与主要竞争对手的差异化竞争",
+                "优化数字化营销和品牌传播渠道"
+            ])
+        else:
+            improvements.extend([
+                "巩固行业领导地位，持续创新发展",
+                "探索新兴市场机会，扩大业务版图",
+                "提升品牌国际化水平和全球影响力"
+            ])
+        
+        # 基于行业特点的建议
+        industry_improvements = {
+            "科技互联网": "加强AI引擎优化，提升搜索可见性",
+            "制造业": "推进数字化转型，加强智能制造能力",
+            "金融服务": "加强金融科技创新，提升数字化服务水平",
+            "零售电商": "优化消费者体验，强化供应链数字化",
+            "汽车": "加速新能源转型，提升智能化水平",
+            "教育培训": "发展在线教育平台，创新教学模式"
+        }
+        
+        if request.industry in industry_improvements:
+            improvements.append(industry_improvements[request.industry])
+        
+        # 基于地理位置的建议
+        if request.location not in ["全球", "国际"]:
+            improvements.append("考虑拓展国际市场，提升全球化程度")
+        
+        return improvements[:4]
