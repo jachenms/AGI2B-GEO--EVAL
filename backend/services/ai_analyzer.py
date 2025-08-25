@@ -161,19 +161,33 @@ class AIBrandAnalyzer:
         try:
             url = "https://api.perplexity.ai/chat/completions"
             
+            # 构建包含详细公司信息的prompt
+            company_context = ""
+            if company_intel and company_intel.official_website:
+                company_context = f"""
+                
+            基于以下真实公司信息进行分析：
+            - 官网: {company_intel.official_website}
+            - 实际描述: {company_intel.company_description}
+            - 核心产品: {', '.join(company_intel.key_products)}
+            - 竞争对手: {', '.join(company_intel.competitive_landscape)}
+            - 市场地位: {company_intel.market_position}
+            """
+            
             prompt = f"""
-            分析{request.companyName}在{request.location}地区{request.industry}行业的品牌表现。
+            深度分析{request.companyName}在{request.location}地区{request.industry}行业的真实品牌表现。
             
-            该公司主要提供：{request.products}
+            公司主营业务：{request.products}
+            {company_context}
             
-            请评估：
-            1. 品牌在AI搜索中的可见性和提及频率
-            2. 品牌情感和声誉 (1-5分)
-            3. 与竞争对手的对比
-            4. 主要品牌叙事和定位
-            5. 市场份额和影响力
+            请基于最新网络信息和真实数据评估：
+            1. 品牌在AI搜索中的实际可见性和提及频率
+            2. 基于真实市场表现的品牌情感和声誉评分 (1-5分)
+            3. 与实际竞争对手的详细对比分析
+            4. 基于公司实际业务的主要品牌叙事和定位
+            5. 在行业中的真实市场份额和影响力
             
-            请简洁回答并给出具体的评分和建议。
+            请提供具体的数据支撑和个性化建议，避免通用性回答。
             """
             
             headers = {
