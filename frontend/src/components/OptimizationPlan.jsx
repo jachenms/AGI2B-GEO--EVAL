@@ -347,7 +347,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
                       具体行动步骤
                     </h4>
                     <div className="space-y-3">
-                      {strategy.actionSteps.map((step, stepIndex) => (
+                      {(strategy.actionSteps || []).map((step, stepIndex) => (
                         <div key={stepIndex} className="flex items-start p-3 bg-slate-50 rounded-lg">
                           <div className="w-6 h-6 bg-green-500 text-white rounded-full flex items-center justify-center text-xs font-bold mr-3 mt-0.5">
                             {stepIndex + 1}
