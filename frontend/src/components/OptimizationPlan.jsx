@@ -495,7 +495,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
                 </CardHeader>
                 <CardContent>
                   <div className="space-y-3">
-                    {planData.riskMitigation.map((risk, index) => (
+                    {(planData.riskMitigation || []).map((risk, index) => (
                       <div key={index} className="p-3 bg-red-50 rounded-lg border-l-4 border-red-500">
                         <p className="text-sm text-red-800">{risk}</p>
                       </div>
