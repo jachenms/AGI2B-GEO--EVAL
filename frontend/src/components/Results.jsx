@@ -82,28 +82,28 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport }) => {
         <Card className="mb-8 border-0 shadow-xl bg-gradient-to-r from-blue-500 to-cyan-500 text-white">
           <CardHeader className="text-center">
             <CardTitle className="text-3xl font-bold mb-2">整体AI表现评分</CardTitle>
-            <div className="text-6xl font-bold mb-4">{results.overallScore}</div>
+            <div className="text-6xl font-bold mb-4">{analysisData.overallScore}</div>
             <Badge className="bg-white/20 text-white hover:bg-white/30 text-lg px-4 py-2">
-              品牌原型：{results.brandArchetype}
+              品牌原型：{analysisData.brandArchetype}
             </Badge>
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
               <div>
                 <Eye className="h-8 w-8 mx-auto mb-2 text-blue-200" />
-                <div className="text-2xl font-bold">{results.shareOfVoice}%</div>
+                <div className="text-2xl font-bold">{analysisData.shareOfVoice}%</div>
                 <div className="text-blue-100">声量份额</div>
               </div>
               <div>
                 <Target className="h-8 w-8 mx-auto mb-2 text-blue-200" />
-                <Badge className={`${getPositionBadgeColor(results.competitivePosition)} text-lg px-3 py-1`}>
-                  {results.competitivePosition}
+                <Badge className={`${getPositionBadgeColor(analysisData.competitivePosition)} text-lg px-3 py-1`}>
+                  {analysisData.competitivePosition}
                 </Badge>
                 <div className="text-blue-100 mt-1">竞争地位</div>
               </div>
               <div>
                 <ThumbsUp className="h-8 w-8 mx-auto mb-2 text-blue-200" />
-                <div className="text-2xl font-bold">{results.sentiment.score}/5.0</div>
+                <div className="text-2xl font-bold">{analysisData.sentiment.score}/5.0</div>
                 <div className="text-blue-100">情感评分</div>
               </div>
             </div>
