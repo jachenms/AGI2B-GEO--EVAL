@@ -189,13 +189,28 @@ async def generate_optimization_plan(analysis_id: str):
     try:
         logging.info(f"开始生成优化方案: {analysis_id}")
         
+        # 首先检查是否已有优化方案
+        existing_plan = await db.optimization_plans.find_one({"_id": f"opt_plan_{analysis_id}"})
+        if existing_plan:
+            logging.info(f"发现已存在的优化方案: {analysis_id}")
+            # 如果已存在，直接返回
+            existing_plan.pop('_id', None)
+            return {
+                "success": True,
+                "message": "优化方案获取成功",
+                "plan_id": f"opt_plan_{analysis_id}",
+                "data": existing_plan
+            }
+        
         # 获取分析数据
         analysis = await db.brand_analyses.find_one({"_id": analysis_id})
         
         if not analysis:
+            logging.error(f"分析结果未找到: {analysis_id}")
             raise HTTPException(status_code=404, detail="分析结果未找到")
         
         # 生成优化计划
+        logging.info(f"生成新的优化计划: {analysis_id}")
         optimization_plan = await optimization_planner.generate_comprehensive_plan(analysis)
         
         # 存储优化计划 (使用upsert避免重复键错误)
@@ -204,13 +219,13 @@ async def generate_optimization_plan(analysis_id: str):
         plan_dict['analysis_id'] = analysis_id
         
         # 使用upsert操作，如果文档已存在则更新，否则插入
-        await db.optimization_plans.replace_one(
+        result = await db.optimization_plans.replace_one(
             {"_id": plan_dict['_id']}, 
             plan_dict, 
             upsert=True
         )
         
-        logging.info(f"优化方案生成完成: {analysis_id}")
+        logging.info(f"优化方案存储完成: {analysis_id}, upserted: {result.upserted_id is not None}")
         
         return {
             "success": True,
