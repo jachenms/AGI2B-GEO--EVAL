@@ -50,7 +50,7 @@ class AIBrandAnalyzer:
         
         # Configure Gemini
         genai.configure(api_key=os.getenv('GEMINI_API_KEY'))
-        self.gemini_model = genai.GenerativeModel('gemini-1.5-flash')
+        self.gemini_model = genai.GenerativeModel('gemini-pro')
         
         self.perplexity_api_key = os.getenv('PERPLEXITY_API_KEY')
         
