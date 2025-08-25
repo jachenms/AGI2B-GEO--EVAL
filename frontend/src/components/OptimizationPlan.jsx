@@ -41,14 +41,18 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
 
   const generateOptimizationPlan = async () => {
     setGenerating(true);
+    setError(null);
     try {
       const response = await axios.post(`${API}/generate-optimization-plan/${analysisId}`);
       
       if (response.data.success) {
         setPlanData(response.data.data);
+      } else {
+        setError("优化方案生成失败，请稍后重试");
       }
     } catch (error) {
       console.error("生成优化方案失败:", error);
+      setError(error.response?.data?.detail || "生成优化方案时发生错误，请稍后重试");
     } finally {
       setGenerating(false);
       setLoading(false);
