@@ -1,50 +1,95 @@
-import { useEffect } from "react";
+import React, { useState } from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import axios from "axios";
+import { Toaster } from "./components/ui/toaster";
+import { useToast } from "./hooks/use-toast";
 
-const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
-const API = `${BACKEND_URL}/api`;
+// Import Components
+import Hero from "./components/Hero";
+import Features from "./components/Features";
+import HowItWorks from "./components/HowItWorks";
+import Results from "./components/Results";
+import FAQ from "./components/FAQ";
+import Footer from "./components/Footer";
 
-const Home = () => {
-  const helloWorldApi = async () => {
-    try {
-      const response = await axios.get(`${API}/`);
-      console.log(response.data.message);
-    } catch (e) {
-      console.error(e, `errored out requesting / api`);
+function App() {
+  const [currentView, setCurrentView] = useState("home");
+  const [analysisData, setAnalysisData] = useState(null);
+  const { toast } = useToast();
+
+  const handleAnalyze = (formData) => {
+    // Simulate analysis process
+    toast({
+      title: "分析开始",
+      description: `正在分析 ${formData.companyName} 的AI引擎表现...`,
+    });
+
+    // Simulate loading time
+    setTimeout(() => {
+      setAnalysisData(formData);
+      setCurrentView("results");
+      toast({
+        title: "分析完成",
+        description: "品牌分析报告已生成！",
+      });
+    }, 3000);
+  };
+
+  const handleNewAnalysis = () => {
+    setCurrentView("home");
+    setAnalysisData(null);
+  };
+
+  const handleDownloadReport = () => {
+    toast({
+      title: "报告下载",
+      description: "正在准备您的PDF报告...",
+    });
+    
+    // Simulate PDF generation
+    setTimeout(() => {
+      toast({
+        title: "下载成功",
+        description: "品牌分析报告已下载到您的设备！",
+      });
+    }, 2000);
+  };
+
+  const scrollToForm = () => {
+    if (currentView === "home") {
+      document.querySelector('form')?.scrollIntoView({ behavior: 'smooth' });
+    } else {
+      setCurrentView("home");
+      setTimeout(() => {
+        document.querySelector('form')?.scrollIntoView({ behavior: 'smooth' });
+      }, 100);
     }
   };
 
-  useEffect(() => {
-    helloWorldApi();
-  }, []);
-
-  return (
-    <div>
-      <header className="App-header">
-        <a
-          className="App-link"
-          href="https://emergent.sh"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="https://avatars.githubusercontent.com/in/1201222?s=120&u=2686cf91179bbafbc7a71bfbc43004cf9ae1acea&v=4" />
-        </a>
-        <p className="mt-5">Building something incredible ~!</p>
-      </header>
-    </div>
-  );
-};
-
-function App() {
   return (
     <div className="App">
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Home />}>
-            <Route index element={<Home />} />
-          </Route>
+          <Route path="/" element={
+            <div className="min-h-screen">
+              {currentView === "home" ? (
+                <>
+                  <Hero onAnalyze={handleAnalyze} />
+                  <Features />
+                  <HowItWorks onStartAnalysis={scrollToForm} />
+                  <FAQ />
+                  <Footer />
+                </>
+              ) : (
+                <Results 
+                  brandName={analysisData?.companyName || "示例品牌"}
+                  onNewAnalysis={handleNewAnalysis}
+                  onDownloadReport={handleDownloadReport}
+                />
+              )}
+              <Toaster />
+            </div>
+          } />
         </Routes>
       </BrowserRouter>
     </div>
