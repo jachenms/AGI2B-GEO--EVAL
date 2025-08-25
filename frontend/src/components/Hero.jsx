@@ -6,7 +6,7 @@ import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from './ui/t
 import { Info, Search, BarChart3, TrendingUp } from 'lucide-react';
 import { industryCategories, locationOptions } from '../data/mockData';
 
-const Hero = ({ onAnalyze }) => {
+const Hero = ({ onAnalyze, isAnalyzing }) => {
   const [formData, setFormData] = useState({
     companyName: '',
     location: '',
