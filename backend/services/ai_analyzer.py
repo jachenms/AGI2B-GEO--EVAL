@@ -379,11 +379,30 @@ class AIBrandAnalyzer:
         
         # 1. 首先进行公司情报收集
         print("步骤1: 收集公司情报...")
-        company_intel = await self.company_researcher.research_company(
-            request.companyName, 
-            request.industry, 
-            request.location
-        )
+        try:
+            company_intel = await self.company_researcher.research_company(
+                request.companyName, 
+                request.industry, 
+                request.location
+            )
+        except Exception as e:
+            print(f"公司情报收集失败，使用基础信息: {str(e)}")
+            # 如果情报收集失败，创建基础信息
+            from .company_research import CompanyIntelligence
+            company_intel = CompanyIntelligence(
+                company_name=request.companyName,
+                company_description=f"{request.companyName}是一家在{request.location}运营的{request.industry}公司，主要提供{request.products}。",
+                key_products=request.products.split('、'),
+                market_position="市场参与者",
+                recent_news=[],
+                social_media_presence={},
+                competitive_landscape=[],
+                financial_highlights={},
+                technology_stack=[],
+                brand_messaging=[],
+                target_audience="目标客户群体",
+                geographic_presence=[request.location]
+            )
         
         # 2. 并行调用三个AI引擎，传入详细的公司信息
         print("步骤2: 执行AI引擎分析...")
