@@ -298,11 +298,22 @@ class AIBrandAnalyzer:
     async def comprehensive_brand_analysis(self, request: BrandAnalysisRequest) -> BrandAnalysisResult:
         """执行综合品牌分析"""
         
-        # 并行调用三个AI引擎
+        print(f"开始全面分析品牌: {request.companyName}")
+        
+        # 1. 首先进行公司情报收集
+        print("步骤1: 收集公司情报...")
+        company_intel = await self.company_researcher.research_company(
+            request.companyName, 
+            request.industry, 
+            request.location
+        )
+        
+        # 2. 并行调用三个AI引擎，传入详细的公司信息
+        print("步骤2: 执行AI引擎分析...")
         tasks = [
-            self.analyze_brand_with_chatgpt(request),
-            self.analyze_brand_with_perplexity(request),
-            self.analyze_brand_with_gemini(request)
+            self.analyze_brand_with_chatgpt(request, company_intel),
+            self.analyze_brand_with_perplexity(request, company_intel),
+            self.analyze_brand_with_gemini(request, company_intel)
         ]
         
         ai_results = await asyncio.gather(*tasks, return_exceptions=True)
