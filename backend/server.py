@@ -193,13 +193,41 @@ async def generate_optimization_plan(analysis_id: str):
         existing_plan = await db.optimization_plans.find_one({"_id": f"opt_plan_{analysis_id}"})
         if existing_plan:
             logging.info(f"发现已存在的优化方案: {analysis_id}")
-            # 如果已存在，直接返回
+            # 如果已存在，格式化后返回
             existing_plan.pop('_id', None)
+            
+            # 格式化已存在的方案数据为前端期望的格式
+            formatted_plan = {
+                "id": f"opt_plan_{analysis_id}",
+                "analysisId": analysis_id,
+                "companyName": existing_plan.get("company_name", ""),
+                "analysisSummary": existing_plan.get("analysis_summary", ""),
+                "currentChallenges": existing_plan.get("current_challenges", []),
+                "opportunities": existing_plan.get("opportunities", []),
+                "strategies": [
+                    {
+                        "title": strategy.get("title", ""),
+                        "description": strategy.get("description", ""),
+                        "priority": strategy.get("priority", ""),
+                        "timeline": strategy.get("timeline", ""),
+                        "resourcesNeeded": strategy.get("resources_needed", []),
+                        "expectedImpact": strategy.get("expected_impact", ""),
+                        "kpis": strategy.get("kpis", []),
+                        "actionSteps": strategy.get("action_steps", [])
+                    } for strategy in existing_plan.get("strategies", [])
+                ],
+                "quarterlyMilestones": existing_plan.get("quarterly_milestones", {}),
+                "successMetrics": existing_plan.get("success_metrics", []),
+                "budgetConsiderations": existing_plan.get("budget_considerations", []),
+                "riskMitigation": existing_plan.get("risk_mitigation", []),
+                "createdAt": existing_plan.get("created_at", "")
+            }
+            
             return {
                 "success": True,
                 "message": "优化方案获取成功",
                 "plan_id": f"opt_plan_{analysis_id}",
-                "data": existing_plan
+                "data": formatted_plan
             }
         
         # 获取分析数据
