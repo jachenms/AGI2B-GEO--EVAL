@@ -289,7 +289,7 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport, onOptimization
               </CardHeader>
               <CardContent>
                 <div className="space-y-4">
-                  {analysisData.improvements.map((improvement, index) => (
+                  {(analysisData.improvements || []).map((improvement, index) => (
                     <div key={index} className="flex items-start p-4 bg-blue-50 rounded-lg">
                       <AlertCircle className="h-5 w-5 text-blue-600 mr-3 mt-0.5 flex-shrink-0" />
                       <div>
