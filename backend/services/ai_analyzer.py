@@ -243,23 +243,42 @@ class AIBrandAnalyzer:
     async def analyze_brand_with_gemini(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence] = None) -> AIAnalysisResult:
         """使用Gemini分析品牌"""
         try:
-            prompt = f"""
-            请分析{request.companyName}品牌在AI搜索环境中的表现：
+            # 构建详细的分析提示
+            detailed_info = ""
+            if company_intel:
+                detailed_info = f"""
+                
+            **真实公司数据：**
+            官方网站: {company_intel.official_website or '未找到'}
+            公司概述: {company_intel.company_description}
+            核心产品线: {', '.join(company_intel.key_products)}
+            实际市场定位: {company_intel.market_position}
+            主要竞争对手: {', '.join(company_intel.competitive_landscape)}
+            技术能力: {', '.join(company_intel.technology_stack)}
+            目标客户群: {company_intel.target_audience}
             
-            基本信息：
+            **最新发展动态:**
+            {chr(10).join([f"• {news.get('title', '')}" for news in company_intel.recent_news]) if company_intel.recent_news else '暂无最新动态'}
+            """
+            
+            prompt = f"""
+            基于真实数据深度分析{request.companyName}品牌在AI搜索环境中的表现：
+            
+            **基础信息：**
             - 地理范围：{request.location}
             - 主营业务：{request.products}
             - 所属行业：{request.industry}
+            {detailed_info}
             
-            分析维度：
-            1. AI搜索可见性评估
-            2. 品牌情感分析 (1-5分制)
-            3. 核心品牌叙事识别
-            4. 竞争定位分析
-            5. 市场声量评估
-            6. 优化建议
+            **深度分析维度：**
+            1. 基于实际业务的AI搜索可见性评估
+            2. 结合市场地位的品牌情感分析 (1-5分制)
+            3. 基于真实产品的核心品牌叙事识别
+            4. 与实际竞争对手的定位分析
+            5. 基于公司规模的市场声量评估
+            6. 针对具体情况的个性化优化建议
             
-            请提供结构化的分析结果。
+            请基于提供的真实公司信息，而非通用模板，提供个性化分析结果。
             """
             
             response = self.gemini_model.generate_content(prompt)
