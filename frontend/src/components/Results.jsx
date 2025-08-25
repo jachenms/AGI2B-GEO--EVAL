@@ -21,7 +21,7 @@ import {
 } from 'lucide-react';
 import { mockAnalysisResults, mockCompetitors } from '../data/mockData';
 
-const Results = ({ analysisData, onNewAnalysis, onDownloadReport }) => {
+const Results = ({ analysisData, onNewAnalysis, onDownloadReport, onOptimizationPlan }) => {
   const [activeTab, setActiveTab] = useState("overview");
   
   if (!analysisData) {
