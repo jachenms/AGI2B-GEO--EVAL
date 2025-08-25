@@ -106,7 +106,7 @@ class IntelligentBrandScorer:
             }
         }
     
-    def _calculate_scale_score(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence]) -> int:
+    def _calculate_scale_score(self, request, company_intel: Optional[CompanyIntelligence]) -> int:
         """计算公司规模评分调整"""
         scale_score = 0
         
