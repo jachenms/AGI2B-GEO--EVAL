@@ -307,7 +307,10 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport, onOptimization
                   <p className="text-blue-100 mb-4">
                     基于分析结果，我们建议您优先关注内容策略优化和品牌权威性建设。
                   </p>
-                  <Button className="bg-white text-blue-600 hover:bg-blue-50">
+                  <Button 
+                    onClick={onOptimizationPlan}
+                    className="bg-white text-blue-600 hover:bg-blue-50"
+                  >
                     获取详细优化方案
                     <ArrowRight className="ml-2 h-4 w-4" />
                   </Button>
