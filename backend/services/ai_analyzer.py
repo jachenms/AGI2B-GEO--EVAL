@@ -240,7 +240,7 @@ class AIBrandAnalyzer:
             print(f"Perplexity分析错误: {str(e)}")
             return self._get_fallback_result("Perplexity")
     
-    async def analyze_brand_with_gemini(self, request: BrandAnalysisRequest) -> AIAnalysisResult:
+    async def analyze_brand_with_gemini(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence] = None) -> AIAnalysisResult:
         """使用Gemini分析品牌"""
         try:
             prompt = f"""
