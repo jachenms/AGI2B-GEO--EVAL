@@ -3,6 +3,7 @@ import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Toaster } from "./components/ui/toaster";
 import { useToast } from "./hooks/use-toast";
+import axios from "axios";
 
 // Import Components
 import Hero from "./components/Hero";
@@ -12,27 +13,55 @@ import Results from "./components/Results";
 import FAQ from "./components/FAQ";
 import Footer from "./components/Footer";
 
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
+const API = `${BACKEND_URL}/api`;
+
 function App() {
   const [currentView, setCurrentView] = useState("home");
   const [analysisData, setAnalysisData] = useState(null);
+  const [isAnalyzing, setIsAnalyzing] = useState(false);
   const { toast } = useToast();
 
-  const handleAnalyze = (formData) => {
-    // Simulate analysis process
+  const handleAnalyze = async (formData) => {
+    setIsAnalyzing(true);
+    
     toast({
       title: "分析开始",
-      description: `正在分析 ${formData.companyName} 的AI引擎表现...`,
+      description: `正在分析 ${formData.companyName} 的AI引擎表现，这可能需要30-60秒...`,
     });
 
-    // Simulate loading time
-    setTimeout(() => {
-      setAnalysisData(formData);
-      setCurrentView("results");
-      toast({
-        title: "分析完成",
-        description: "品牌分析报告已生成！",
+    try {
+      // 调用后端API进行真实的AI分析
+      const response = await axios.post(`${API}/analyze-brand`, {
+        companyName: formData.companyName,
+        location: formData.location,
+        products: formData.products,
+        industry: formData.industry
       });
-    }, 3000);
+
+      if (response.data.success) {
+        setAnalysisData(response.data.data);
+        setCurrentView("results");
+        
+        toast({
+          title: "分析完成",
+          description: `${formData.companyName} 的品牌分析报告已生成！综合评分：${response.data.data.overallScore}/100`,
+        });
+      } else {
+        throw new Error(response.data.message || "分析失败");
+      }
+      
+    } catch (error) {
+      console.error("分析错误:", error);
+      
+      toast({
+        title: "分析失败",
+        description: error.response?.data?.detail || error.message || "分析过程中发生错误，请稍后重试",
+        variant: "destructive"
+      });
+    } finally {
+      setIsAnalyzing(false);
+    }
   };
 
   const handleNewAnalysis = () => {
@@ -40,19 +69,53 @@ function App() {
     setAnalysisData(null);
   };
 
-  const handleDownloadReport = () => {
+  const handleDownloadReport = async () => {
+    if (!analysisData?.id) {
+      toast({
+        title: "错误",
+        description: "无法找到分析报告ID",
+        variant: "destructive"
+      });
+      return;
+    }
+
     toast({
-      title: "报告下载",
-      description: "正在准备您的PDF报告...",
+      title: "报告生成中",
+      description: "正在生成您的PDF报告，请稍候...",
     });
     
-    // Simulate PDF generation
-    setTimeout(() => {
+    try {
+      const response = await axios.get(`${API}/generate-report/${analysisData.id}`, {
+        responseType: 'blob'
+      });
+      
+      // 创建下载链接
+      const blob = new Blob([response.data], { type: 'application/pdf' });
+      const downloadUrl = window.URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = downloadUrl;
+      link.download = `${analysisData.companyName}_品牌分析报告_${new Date().toISOString().split('T')[0]}.pdf`;
+      
+      // 触发下载
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      window.URL.revokeObjectURL(downloadUrl);
+      
       toast({
         title: "下载成功",
-        description: "品牌分析报告已下载到您的设备！",
+        description: "品牌分析报告PDF已下载到您的设备！",
       });
-    }, 2000);
+      
+    } catch (error) {
+      console.error("下载错误:", error);
+      
+      toast({
+        title: "下载失败",
+        description: "PDF报告生成失败，请稍后重试",
+        variant: "destructive"
+      });
+    }
   };
 
   const scrollToForm = () => {
@@ -74,7 +137,7 @@ function App() {
             <div className="min-h-screen">
               {currentView === "home" ? (
                 <>
-                  <Hero onAnalyze={handleAnalyze} />
+                  <Hero onAnalyze={handleAnalyze} isAnalyzing={isAnalyzing} />
                   <Features />
                   <HowItWorks onStartAnalysis={scrollToForm} />
                   <FAQ />
@@ -82,7 +145,7 @@ function App() {
                 </>
               ) : (
                 <Results 
-                  brandName={analysisData?.companyName || "示例品牌"}
+                  analysisData={analysisData}
                   onNewAnalysis={handleNewAnalysis}
                   onDownloadReport={handleDownloadReport}
                 />
