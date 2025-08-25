@@ -461,17 +461,17 @@ class AIBrandAnalyzer:
             overall_score=overall_score,
             brand_archetype=brand_archetype,
             sentiment={
-                "overall": "积极" if avg_sentiment > 3.5 else "中性" if avg_sentiment > 2.5 else "消极",
-                "score": round(avg_sentiment, 1),
+                "overall": "积极" if sentiment_score > 3.5 else "中性" if sentiment_score > 2.5 else "消极",
+                "score": sentiment_score,
                 "breakdown": {
                     result.ai_engine: round(result.sentiment_score, 1) 
                     for result in valid_results
                 }
             },
             competitive_position=competitive_position,
-            share_of_voice=min(85, max(15, overall_score - 10)),
-            narrative_themes=unique_themes,
-            strengths=self._generate_strengths(overall_score, unique_themes),
+            share_of_voice=share_of_voice,
+            narrative_themes=narrative_themes,
+            strengths=self._generate_personalized_strengths(overall_score, request, company_intel),
             improvements=improvements,
             competitors=competitors,
             ai_analysis=valid_results,
