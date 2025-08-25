@@ -183,6 +183,87 @@ async def get_analysis_history():
         logging.error(f"获取分析历史失败: {str(e)}")
         raise HTTPException(status_code=500, detail="获取分析历史时发生错误")
 
+@api_router.post("/generate-optimization-plan/{analysis_id}")
+async def generate_optimization_plan(analysis_id: str):
+    """生成详细优化方案"""
+    try:
+        logging.info(f"开始生成优化方案: {analysis_id}")
+        
+        # 获取分析数据
+        analysis = await db.brand_analyses.find_one({"_id": analysis_id})
+        
+        if not analysis:
+            raise HTTPException(status_code=404, detail="分析结果未找到")
+        
+        # 生成优化计划
+        optimization_plan = await optimization_planner.generate_comprehensive_plan(analysis)
+        
+        # 存储优化计划
+        plan_dict = optimization_plan.dict()
+        plan_dict['_id'] = f"opt_plan_{analysis_id}"
+        plan_dict['analysis_id'] = analysis_id
+        
+        await db.optimization_plans.insert_one(plan_dict)
+        
+        logging.info(f"优化方案生成完成: {analysis_id}")
+        
+        return {
+            "success": True,
+            "message": "优化方案生成成功",
+            "plan_id": plan_dict['_id'],
+            "data": {
+                "id": plan_dict['_id'],
+                "analysisId": analysis_id,
+                "companyName": optimization_plan.company_name,
+                "analysisSummary": optimization_plan.analysis_summary,
+                "currentChallenges": optimization_plan.current_challenges,
+                "opportunities": optimization_plan.opportunities,
+                "strategies": [
+                    {
+                        "title": strategy.title,
+                        "description": strategy.description,
+                        "priority": strategy.priority,
+                        "timeline": strategy.timeline,
+                        "resourcesNeeded": strategy.resources_needed,
+                        "expectedImpact": strategy.expected_impact,
+                        "kpis": strategy.kpis,
+                        "actionSteps": strategy.action_steps
+                    } for strategy in optimization_plan.strategies
+                ],
+                "quarterlyMilestones": optimization_plan.quarterly_milestones,
+                "successMetrics": optimization_plan.success_metrics,
+                "budgetConsiderations": optimization_plan.budget_considerations,
+                "riskMitigation": optimization_plan.risk_mitigation,
+                "createdAt": optimization_plan.created_at.isoformat()
+            }
+        }
+        
+    except HTTPException:
+        raise
+    except Exception as e:
+        logging.error(f"生成优化方案失败: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"生成优化方案时发生错误: {str(e)}")
+
+@api_router.get("/optimization-plan/{plan_id}")
+async def get_optimization_plan(plan_id: str):
+    """获取优化方案详情"""
+    try:
+        plan = await db.optimization_plans.find_one({"_id": plan_id})
+        
+        if not plan:
+            raise HTTPException(status_code=404, detail="优化方案未找到")
+        
+        # 移除MongoDB的_id字段
+        plan.pop('_id', None)
+        
+        return {"success": True, "data": plan}
+        
+    except HTTPException:
+        raise
+    except Exception as e:
+        logging.error(f"获取优化方案失败: {str(e)}")
+        raise HTTPException(status_code=500, detail="获取优化方案时发生错误")
+
 # Legacy status endpoints
 @api_router.post("/status", response_model=StatusCheck)
 async def create_status_check(input: StatusCheckCreate):
