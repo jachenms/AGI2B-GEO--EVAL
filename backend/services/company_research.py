@@ -1,0 +1,469 @@
+import os
+import asyncio
+import requests
+from bs4 import BeautifulSoup
+from typing import Dict, List, Optional, Any
+import json
+from urllib.parse import urljoin, urlparse
+import re
+from datetime import datetime
+
+class CompanyIntelligence(BaseModel):
+    company_name: str
+    official_website: Optional[str] = None
+    company_description: str
+    key_products: List[str]
+    market_position: str
+    recent_news: List[Dict[str, str]]
+    social_media_presence: Dict[str, str]
+    competitive_landscape: List[str]
+    financial_highlights: Dict[str, Any]
+    technology_stack: List[str]
+    brand_messaging: List[str]
+    target_audience: str
+    geographic_presence: List[str]
+
+class CompanyResearcher:
+    def __init__(self):
+        self.headers = {
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
+        }
+        self.perplexity_api_key = os.getenv('PERPLEXITY_API_KEY')
+    
+    async def research_company(self, company_name: str, industry: str, location: str) -> CompanyIntelligence:
+        """全面研究公司信息"""
+        
+        print(f"开始研究公司: {company_name}")
+        
+        # 1. 搜索公司官网
+        official_website = await self._find_official_website(company_name)
+        
+        # 2. 抓取官网信息
+        website_info = await self._scrape_website_info(official_website) if official_website else {}
+        
+        # 3. 使用Perplexity搜索公司相关信息
+        search_info = await self._search_company_info(company_name, industry, location)
+        
+        # 4. 整合所有信息
+        company_intel = self._compile_company_intelligence(
+            company_name, official_website, website_info, search_info, industry, location
+        )
+        
+        return company_intel
+    
+    async def _find_official_website(self, company_name: str) -> Optional[str]:
+        """查找公司官网"""
+        try:
+            # 使用Perplexity搜索官网
+            url = "https://api.perplexity.ai/chat/completions"
+            
+            headers = {
+                "Authorization": f"Bearer {self.perplexity_api_key}",
+                "Content-Type": "application/json"
+            }
+            
+            payload = {
+                "model": "llama-3.1-sonar-large-128k-online",
+                "messages": [
+                    {
+                        "role": "user",
+                        "content": f"What is the official website URL for {company_name}? Please provide only the main website URL."
+                    }
+                ],
+                "max_tokens": 200,
+                "temperature": 0.1
+            }
+            
+            response = requests.post(url, json=payload, headers=headers, timeout=30)
+            
+            if response.status_code == 200:
+                result = response.json()
+                content = result['choices'][0]['message']['content']
+                
+                # 提取URL
+                url_pattern = r'https?://[^\s<>"\']+[^\s<>"\'.,)]'
+                urls = re.findall(url_pattern, content)
+                
+                if urls:
+                    # 返回第一个看起来像官网的URL
+                    for url in urls:
+                        if any(domain in url.lower() for domain in [company_name.lower().replace(' ', ''), 'official', 'www']):
+                            return url
+                    return urls[0]  # 如果没找到明确的官网，返回第一个URL
+            
+        except Exception as e:
+            print(f"搜索官网失败: {str(e)}")
+        
+        # 备用方法：尝试常见的官网格式
+        company_domain = company_name.lower().replace(' ', '').replace('公司', '').replace('集团', '')
+        common_formats = [
+            f"https://www.{company_domain}.com",
+            f"https://www.{company_domain}.cn",
+            f"https://{company_domain}.com",
+            f"https://{company_domain}.cn"
+        ]
+        
+        for url in common_formats:
+            try:
+                response = requests.head(url, headers=self.headers, timeout=10)
+                if response.status_code == 200:
+                    return url
+            except:
+                continue
+        
+        return None
+    
+    async def _scrape_website_info(self, website_url: str) -> Dict[str, Any]:
+        """抓取网站信息"""
+        if not website_url:
+            return {}
+        
+        try:
+            response = requests.get(website_url, headers=self.headers, timeout=15)
+            response.raise_for_status()
+            
+            soup = BeautifulSoup(response.content, 'html.parser')
+            
+            # 提取基本信息
+            info = {
+                'title': soup.find('title').get_text() if soup.find('title') else '',
+                'description': '',
+                'keywords': [],
+                'content_snippets': [],
+                'navigation_items': [],
+                'contact_info': {}
+            }
+            
+            # Meta描述
+            meta_desc = soup.find('meta', attrs={'name': 'description'})
+            if meta_desc:
+                info['description'] = meta_desc.get('content', '')
+            
+            # Meta关键词
+            meta_keywords = soup.find('meta', attrs={'name': 'keywords'})
+            if meta_keywords:
+                info['keywords'] = meta_keywords.get('content', '').split(',')
+            
+            # 提取主要内容片段
+            for tag in soup.find_all(['h1', 'h2', 'h3', 'p'], limit=20):
+                text = tag.get_text().strip()
+                if len(text) > 20 and len(text) < 200:
+                    info['content_snippets'].append(text)
+            
+            # 导航菜单
+            nav_links = soup.find_all('a', href=True, limit=20)
+            for link in nav_links:
+                text = link.get_text().strip()
+                if text and len(text) < 50:
+                    info['navigation_items'].append(text)
+            
+            # 联系信息
+            text_content = soup.get_text()
+            
+            # 查找邮箱
+            emails = re.findall(r'\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b', text_content)
+            if emails:
+                info['contact_info']['email'] = emails[0]
+            
+            # 查找电话
+            phones = re.findall(r'(\+?\d{1,3}[-.\s]?)?\(?\d{3,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{3,4}', text_content)
+            if phones:
+                info['contact_info']['phone'] = phones[0]
+            
+            return info
+            
+        except Exception as e:
+            print(f"网站抓取失败 {website_url}: {str(e)}")
+            return {}
+    
+    async def _search_company_info(self, company_name: str, industry: str, location: str) -> Dict[str, Any]:
+        """使用Perplexity搜索公司详细信息"""
+        try:
+            url = "https://api.perplexity.ai/chat/completions"
+            
+            headers = {
+                "Authorization": f"Bearer {self.perplexity_api_key}",
+                "Content-Type": "application/json"
+            }
+            
+            search_queries = [
+                f"{company_name} 公司简介 产品服务 市场地位",
+                f"{company_name} 最新新闻 发展动态 2024 2025",
+                f"{company_name} 竞争对手 行业排名 市场份额",
+                f"{company_name} 财务状况 营收 估值"
+            ]
+            
+            all_info = {
+                'company_overview': '',
+                'recent_developments': '',
+                'competitive_analysis': '',
+                'financial_info': ''
+            }
+            
+            for i, query in enumerate(search_queries):
+                payload = {
+                    "model": "llama-3.1-sonar-large-128k-online",
+                    "messages": [
+                        {
+                            "role": "user",
+                            "content": query
+                        }
+                    ],
+                    "max_tokens": 1000,
+                    "temperature": 0.2
+                }
+                
+                response = requests.post(url, json=payload, headers=headers, timeout=30)
+                
+                if response.status_code == 200:
+                    result = response.json()
+                    content = result['choices'][0]['message']['content']
+                    
+                    if i == 0:
+                        all_info['company_overview'] = content
+                    elif i == 1:
+                        all_info['recent_developments'] = content
+                    elif i == 2:
+                        all_info['competitive_analysis'] = content
+                    elif i == 3:
+                        all_info['financial_info'] = content
+                
+                # 避免API频率限制
+                await asyncio.sleep(2)
+            
+            return all_info
+            
+        except Exception as e:
+            print(f"Perplexity搜索失败: {str(e)}")
+            return {}
+    
+    def _compile_company_intelligence(self, 
+                                    company_name: str, 
+                                    website: Optional[str], 
+                                    website_info: Dict[str, Any], 
+                                    search_info: Dict[str, Any],
+                                    industry: str,
+                                    location: str) -> CompanyIntelligence:
+        """整合公司情报"""
+        
+        # 从搜索信息中提取结构化数据
+        company_description = self._extract_description(search_info, website_info)
+        key_products = self._extract_products(search_info, website_info)
+        market_position = self._extract_market_position(search_info)
+        recent_news = self._extract_recent_news(search_info)
+        competitive_landscape = self._extract_competitors(search_info)
+        financial_highlights = self._extract_financial_data(search_info)
+        brand_messaging = self._extract_brand_messaging(website_info, search_info)
+        
+        return CompanyIntelligence(
+            company_name=company_name,
+            official_website=website,
+            company_description=company_description,
+            key_products=key_products,
+            market_position=market_position,
+            recent_news=recent_news,
+            social_media_presence=self._extract_social_media(website_info),
+            competitive_landscape=competitive_landscape,
+            financial_highlights=financial_highlights,
+            technology_stack=self._extract_technology(website_info, search_info),
+            brand_messaging=brand_messaging,
+            target_audience=self._extract_target_audience(search_info, industry),
+            geographic_presence=[location] + self._extract_geographic_presence(search_info)
+        )
+    
+    def _extract_description(self, search_info: Dict[str, Any], website_info: Dict[str, Any]) -> str:
+        """提取公司描述"""
+        # 优先使用网站meta描述
+        if website_info.get('description'):
+            return website_info['description']
+        
+        # 从搜索结果中提取
+        overview = search_info.get('company_overview', '')
+        if overview:
+            # 提取第一段作为描述
+            sentences = overview.split('。')
+            return sentences[0] + '。' if sentences else overview[:200] + '...'
+        
+        return "暂未获取到详细公司描述"
+    
+    def _extract_products(self, search_info: Dict[str, Any], website_info: Dict[str, Any]) -> List[str]:
+        """提取关键产品"""
+        products = []
+        
+        # 从网站导航中提取产品
+        nav_items = website_info.get('navigation_items', [])
+        product_keywords = ['产品', '服务', '解决方案', 'products', 'services', 'solutions']
+        
+        for item in nav_items:
+            if any(keyword in item.lower() for keyword in product_keywords):
+                products.append(item)
+        
+        # 从搜索结果中提取
+        overview = search_info.get('company_overview', '')
+        product_patterns = [
+            r'主要产品[：:](.*?)(?:[。.]|$)',
+            r'产品包括[：:](.*?)(?:[。.]|$)',
+            r'主营业务[：:](.*?)(?:[。.]|$)'
+        ]
+        
+        for pattern in product_patterns:
+            matches = re.findall(pattern, overview)
+            for match in matches:
+                products.extend([p.strip() for p in match.split('、') if p.strip()])
+        
+        return list(set(products))[:5]  # 限制为5个主要产品
+    
+    def _extract_market_position(self, search_info: Dict[str, Any]) -> str:
+        """提取市场地位"""
+        competitive_text = search_info.get('competitive_analysis', '')
+        
+        position_keywords = {
+            '领导者': ['领先', '第一', '龙头', '领导者', '市场份额最大'],
+            '挑战者': ['第二', '第三', '主要竞争者', '挑战者'],
+            '创新者': ['创新', '新兴', '快速增长', '颠覆'],
+            '跟随者': ['跟随', '传统', '稳定']
+        }
+        
+        for position, keywords in position_keywords.items():
+            if any(keyword in competitive_text for keyword in keywords):
+                return position
+        
+        return '参与者'
+    
+    def _extract_recent_news(self, search_info: Dict[str, Any]) -> List[Dict[str, str]]:
+        """提取最新新闻"""
+        news = []
+        developments = search_info.get('recent_developments', '')
+        
+        # 简单的新闻提取逻辑
+        if developments:
+            sentences = developments.split('。')
+            for sentence in sentences[:3]:  # 取前3条
+                if len(sentence.strip()) > 20:
+                    news.append({
+                        'title': sentence.strip() + '。',
+                        'date': datetime.now().strftime('%Y-%m-%d'),
+                        'source': '网络搜索'
+                    })
+        
+        return news
+    
+    def _extract_competitors(self, search_info: Dict[str, Any]) -> List[str]:
+        """提取竞争对手"""
+        competitors = []
+        competitive_text = search_info.get('competitive_analysis', '')
+        
+        # 使用正则表达式提取竞争对手
+        competitor_patterns = [
+            r'竞争对手[：:]([^。]+)',
+            r'主要竞品[：:]([^。]+)',
+            r'与([^、，。]+)竞争'
+        ]
+        
+        for pattern in competitor_patterns:
+            matches = re.findall(pattern, competitive_text)
+            for match in matches:
+                competitors.extend([c.strip() for c in match.split('、') if c.strip()])
+        
+        return list(set(competitors))[:5]
+    
+    def _extract_financial_data(self, search_info: Dict[str, Any]) -> Dict[str, Any]:
+        """提取财务数据"""
+        financial_text = search_info.get('financial_info', '')
+        
+        financial_data = {}
+        
+        # 提取营收信息
+        revenue_patterns = [
+            r'营收[：:]?(\d+(?:\.\d+)?[亿万千]+)',
+            r'收入[：:]?(\d+(?:\.\d+)?[亿万千]+)',
+            r'销售额[：:]?(\d+(?:\.\d+)?[亿万千]+)'
+        ]
+        
+        for pattern in revenue_patterns:
+            matches = re.findall(pattern, financial_text)
+            if matches:
+                financial_data['revenue'] = matches[0]
+                break
+        
+        # 提取估值信息
+        valuation_patterns = [
+            r'估值[：:]?(\d+(?:\.\d+)?[亿万千]+)',
+            r'市值[：:]?(\d+(?:\.\d+)?[亿万千]+)'
+        ]
+        
+        for pattern in valuation_patterns:
+            matches = re.findall(pattern, financial_text)
+            if matches:
+                financial_data['valuation'] = matches[0]
+                break
+        
+        return financial_data
+    
+    def _extract_social_media(self, website_info: Dict[str, Any]) -> Dict[str, str]:
+        """提取社交媒体信息"""
+        # 这里可以扩展来检测网站上的社交媒体链接
+        return {}
+    
+    def _extract_technology(self, website_info: Dict[str, Any], search_info: Dict[str, Any]) -> List[str]:
+        """提取技术栈信息"""
+        tech_keywords = ['AI', '人工智能', '云计算', '大数据', '区块链', '物联网', '5G', '机器学习']
+        technologies = []
+        
+        # 从网站内容中提取
+        content_text = ' '.join(website_info.get('content_snippets', []))
+        overview_text = search_info.get('company_overview', '')
+        
+        full_text = content_text + ' ' + overview_text
+        
+        for tech in tech_keywords:
+            if tech in full_text:
+                technologies.append(tech)
+        
+        return technologies
+    
+    def _extract_brand_messaging(self, website_info: Dict[str, Any], search_info: Dict[str, Any]) -> List[str]:
+        """提取品牌信息"""
+        messaging = []
+        
+        # 从网站标题和描述中提取
+        if website_info.get('title'):
+            messaging.append(website_info['title'])
+        
+        if website_info.get('description'):
+            messaging.append(website_info['description'])
+        
+        # 从内容片段中提取关键信息
+        content_snippets = website_info.get('content_snippets', [])
+        for snippet in content_snippets[:3]:
+            if len(snippet) > 10 and len(snippet) < 100:
+                messaging.append(snippet)
+        
+        return messaging[:5]
+    
+    def _extract_target_audience(self, search_info: Dict[str, Any], industry: str) -> str:
+        """提取目标受众"""
+        # 基于行业的默认目标受众
+        industry_audiences = {
+            '科技互联网': '企业客户和个人用户',
+            '制造业': '工业客户和经销商',
+            '金融服务': '企业和个人投资者',
+            '零售电商': '消费者',
+            '教育培训': '学生和职场人士',
+            '医疗健康': '患者和医疗机构'
+        }
+        
+        return industry_audiences.get(industry, '广泛的市场用户群体')
+    
+    def _extract_geographic_presence(self, search_info: Dict[str, Any]) -> List[str]:
+        """提取地理覆盖"""
+        geographic_keywords = ['全球', '国际', '北美', '欧洲', '亚洲', '中国', '美国', '日本']
+        presence = []
+        
+        overview_text = search_info.get('company_overview', '')
+        
+        for geo in geographic_keywords:
+            if geo in overview_text:
+                presence.append(geo)
+        
+        return presence[:3]
