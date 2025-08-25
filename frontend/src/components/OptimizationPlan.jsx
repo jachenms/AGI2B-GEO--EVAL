@@ -416,7 +416,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
               <CardContent>
                 <div className="grid md:grid-cols-2 gap-6">
                   <div className="space-y-4">
-                    {planData.successMetrics.map((metric, index) => (
+                    {(planData.successMetrics || []).map((metric, index) => (
                       <div key={index} className="flex items-center p-4 bg-green-50 rounded-lg border border-green-200">
                         <div className="w-8 h-8 bg-green-500 text-white rounded-full flex items-center justify-center text-sm font-bold mr-4">
                           {index + 1}
