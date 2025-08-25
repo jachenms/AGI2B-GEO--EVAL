@@ -423,29 +423,31 @@ class AIBrandAnalyzer:
             # 如果所有AI分析都失败，使用默认结果
             valid_results = [self._get_fallback_result("综合分析")]
         
-        # 计算综合评分
-        avg_sentiment = sum(r.sentiment_score for r in valid_results) / len(valid_results)
-        avg_quality = sum(r.context_quality for r in valid_results) / len(valid_results)
-        overall_score = int((avg_sentiment / 5.0 * 0.4 + avg_quality * 0.6) * 100)
+        # 使用智能评分系统计算个性化评分
+        print("步骤3: 执行智能评分算法...")
+        scoring_result = self.intelligent_scorer.calculate_company_score(request, company_intel, valid_results)
         
-        # 聚合叙事主题
-        all_themes = []
-        for result in valid_results:
-            all_themes.extend(result.narrative_themes)
-        unique_themes = list(dict.fromkeys(all_themes))[:5]
+        overall_score = scoring_result["overall_score"]
+        sentiment_score = scoring_result["sentiment_score"]
+        share_of_voice = scoring_result["share_of_voice"]
         
-        # 聚合竞争洞察
+        print(f"智能评分结果: 总分={overall_score}, 情感={sentiment_score}, 声量={share_of_voice}")
+        
+        # 生成个性化叙事主题
+        narrative_themes = self.intelligent_scorer.get_personalized_themes(request, company_intel)
+        
+        # 聚合AI分析的洞察
         all_insights = []
         for result in valid_results:
             all_insights.extend(result.competitive_insights)
         unique_insights = list(dict.fromkeys(all_insights))[:4]
         
-        # 确定品牌原型和竞争地位
-        brand_archetype = self._determine_brand_archetype(overall_score, request.industry)
+        # 确定品牌原型和竞争地位 (基于智能评分)
+        brand_archetype = self._determine_brand_archetype(overall_score, request.industry, request.companyName)
         competitive_position = self._determine_competitive_position(overall_score)
         
-        # 生成改进建议
-        improvements = self._generate_improvements(overall_score, unique_insights)
+        # 生成个性化改进建议
+        improvements = self._generate_personalized_improvements(overall_score, request, company_intel)
         
         # 生成竞争对手数据
         competitors = self._generate_competitors(request.industry, overall_score)
