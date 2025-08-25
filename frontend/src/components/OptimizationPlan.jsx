@@ -31,6 +31,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
   const [loading, setLoading] = useState(true);
   const [generating, setGenerating] = useState(false);
   const [activeTab, setActiveTab] = useState("overview");
+  const [error, setError] = useState(null);
 
   useEffect(() => {
     if (analysisId) {
