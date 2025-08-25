@@ -1,8 +1,10 @@
 import re
 import json
-from typing import Dict, List, Any, Optional
+from typing import Dict, List, Any, Optional, TYPE_CHECKING
 from .company_research import CompanyIntelligence
-from .ai_analyzer import BrandAnalysisRequest, AIAnalysisResult
+
+if TYPE_CHECKING:
+    from .ai_analyzer import BrandAnalysisRequest, AIAnalysisResult
 
 class IntelligentBrandScorer:
     def __init__(self):
