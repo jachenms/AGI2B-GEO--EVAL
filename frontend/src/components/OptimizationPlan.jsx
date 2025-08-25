@@ -287,7 +287,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
 
           {/* 详细策略 */}
           <TabsContent value="strategies" className="space-y-6">
-            {planData.strategies.map((strategy, index) => (
+            {(planData.strategies || []).map((strategy, index) => (
               <Card key={index} className="shadow-lg">
                 <CardHeader>
                   <div className="flex justify-between items-start">
