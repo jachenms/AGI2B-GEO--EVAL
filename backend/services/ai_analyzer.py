@@ -151,7 +151,7 @@ class AIBrandAnalyzer:
             }
             
             payload = {
-                "model": "llama-3.1-sonar-small-128k-online",
+                "model": "llama-3.1-sonar-large-128k-online",
                 "messages": [
                     {
                         "role": "system",
@@ -163,7 +163,8 @@ class AIBrandAnalyzer:
                     }
                 ],
                 "max_tokens": 1500,
-                "temperature": 0.2
+                "temperature": 0.2,
+                "stream": False
             }
             
             response = requests.post(url, json=payload, headers=headers, timeout=30)
