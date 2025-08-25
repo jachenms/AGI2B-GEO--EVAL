@@ -134,7 +134,7 @@ class IntelligentBrandScorer:
         
         return min(15, max(-15, scale_score))
     
-    def _calculate_influence_score(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence]) -> int:
+    def _calculate_influence_score(self, request, company_intel: Optional[CompanyIntelligence]) -> int:
         """计算品牌影响力评分调整"""
         influence_score = 0
         
