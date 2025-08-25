@@ -385,7 +385,7 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
                         <h3 className="font-semibold text-slate-900">{quarter}季度</h3>
                       </div>
                       <div className="space-y-2">
-                        {milestones.map((milestone, index) => (
+                        {(milestones || []).map((milestone, index) => (
                           <div key={index} className="p-3 bg-slate-50 rounded-lg">
                             <div className="flex items-start">
                               <CheckCircle className="h-4 w-4 text-green-500 mr-2 mt-0.5 flex-shrink-0" />
