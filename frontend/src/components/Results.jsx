@@ -60,7 +60,7 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport }) => {
             <h1 className="text-4xl font-bold text-slate-900">品牌分析报告</h1>
           </div>
           <p className="text-xl text-slate-600 mb-6">
-            {brandName} 的AI引擎优化分析结果
+            {analysisData.companyName} 的AI引擎优化分析结果
           </p>
           <div className="flex justify-center items-center space-x-4">
             <Button onClick={onNewAnalysis} variant="outline" className="flex items-center">
