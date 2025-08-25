@@ -57,16 +57,41 @@ class AIBrandAnalyzer:
         # Initialize company researcher
         self.company_researcher = CompanyResearcher()
         
-    async def analyze_brand_with_chatgpt(self, request: BrandAnalysisRequest) -> AIAnalysisResult:
+    async def analyze_brand_with_chatgpt(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence] = None) -> AIAnalysisResult:
         """使用ChatGPT分析品牌"""
         try:
-            prompt = f"""
-            请分析以下品牌在AI搜索引擎中的表现：
+            # 创建包含详细公司信息的prompt
+            company_details = ""
+            if company_intel:
+                company_details = f"""
             
+            **详细公司信息：**
+            - 官方网站: {company_intel.official_website or '未找到'}
+            - 公司描述: {company_intel.company_description}
+            - 关键产品: {', '.join(company_intel.key_products)}
+            - 市场地位: {company_intel.market_position}
+            - 目标用户: {company_intel.target_audience}
+            - 地理覆盖: {', '.join(company_intel.geographic_presence)}
+            - 技术栈: {', '.join(company_intel.technology_stack)}
+            - 主要竞争对手: {', '.join(company_intel.competitive_landscape)}
+            - 品牌信息: {'; '.join(company_intel.brand_messaging)}
+            
+            **最新动态:**
+            {chr(10).join([f"- {news.get('title', '')}" for news in company_intel.recent_news])}
+            
+            **财务亮点:**
+            {json.dumps(company_intel.financial_highlights, ensure_ascii=False) if company_intel.financial_highlights else '暂无财务信息'}
+            """
+            
+            prompt = f"""
+            请基于以下详细信息，深度分析{request.companyName}在AI搜索引擎中的品牌表现：
+            
+            **基本信息：**
             公司名称: {request.companyName}
             地理位置: {request.location}
             产品/服务: {request.products}
             行业: {request.industry}
+            {company_details}
             
             请提供以下分析：
             1. 品牌在AI搜索中的整体表现和可见性
