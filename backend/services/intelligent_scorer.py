@@ -208,7 +208,7 @@ class IntelligentBrandScorer:
             
         return min(7, max(-3, market_score))
     
-    def _calculate_ai_analysis_score(self, ai_results: List[AIAnalysisResult]) -> int:
+    def _calculate_ai_analysis_score(self, ai_results: List) -> int:
         """基于AI分析结果计算调整分"""
         if not ai_results:
             return -5  # 没有AI分析结果，扣分
