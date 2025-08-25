@@ -199,10 +199,17 @@ const Hero = ({ onAnalyze, isAnalyzing }) => {
               {/* Submit Button */}
               <Button
                 type="submit"
-                disabled={!isFormValid}
+                disabled={!isFormValid || isAnalyzing}
                 className="w-full bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white font-semibold py-3 rounded-lg transition-all duration-200 transform hover:scale-105 disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none"
               >
-                开始品牌分析
+                {isAnalyzing ? (
+                  <div className="flex items-center justify-center">
+                    <div className="animate-spin rounded-full h-4 w-4 border-2 border-white border-t-transparent mr-2"></div>
+                    AI分析进行中...
+                  </div>
+                ) : (
+                  "开始品牌分析"
+                )}
               </Button>
             </form>
 
