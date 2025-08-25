@@ -156,7 +156,7 @@ class AIBrandAnalyzer:
             print(f"ChatGPT分析错误: {str(e)}")
             return self._get_fallback_result("ChatGPT")
     
-    async def analyze_brand_with_perplexity(self, request: BrandAnalysisRequest) -> AIAnalysisResult:
+    async def analyze_brand_with_perplexity(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence] = None) -> AIAnalysisResult:
         """使用Perplexity分析品牌"""
         try:
             url = "https://api.perplexity.ai/chat/completions"
