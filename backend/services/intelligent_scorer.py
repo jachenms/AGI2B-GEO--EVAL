@@ -253,7 +253,7 @@ class IntelligentBrandScorer:
             
         return min(5, financial_score)
     
-    def _calculate_sentiment_score(self, ai_results: List[AIAnalysisResult], final_score: int) -> float:
+    def _calculate_sentiment_score(self, ai_results: List, final_score: int) -> float:
         """基于最终分数和AI结果计算情感分数"""
         if ai_results:
             base_sentiment = sum(result.sentiment_score for result in ai_results) / len(ai_results)
