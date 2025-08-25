@@ -70,6 +70,14 @@ function App() {
     setAnalysisData(null);
   };
 
+  const handleOptimizationPlan = () => {
+    setCurrentView("optimization");
+  };
+
+  const handleBackToResults = () => {
+    setCurrentView("results");
+  };
+
   const handleDownloadReport = async () => {
     if (!analysisData?.id) {
       toast({
