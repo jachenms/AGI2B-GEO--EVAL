@@ -478,22 +478,44 @@ class AIBrandAnalyzer:
             created_at=datetime.utcnow()
         )
     
-    def _determine_brand_archetype(self, score: int, industry: str) -> str:
+    def _determine_brand_archetype(self, score: int, industry: str, company_name: str) -> str:
         """确定品牌原型"""
-        archetypes = {
-            "科技互联网": ["科技创新者", "数字化领导者", "技术先锋", "创新引领者"],
-            "制造业": ["工业领导者", "制造专家", "质量标杆", "工业创新者"],
-            "金融服务": ["金融专家", "信任建立者", "金融创新者", "服务领导者"],
-            "零售电商": ["零售创新者", "消费者首选", "商业领导者", "市场开拓者"]
+        # 基于公司名称的特殊识别
+        special_archetypes = {
+            "华为": "全球科技领导者",
+            "腾讯": "数字生态建设者", 
+            "阿里巴巴": "电商平台巨头",
+            "百度": "AI技术先锋",
+            "字节跳动": "内容科技创新者",
+            "美团": "生活服务领导者",
+            "滴滴": "出行科技开拓者",
+            "小米": "智能硬件创新者",
+            "比亚迪": "新能源汽车领军者",
+            "蔚来": "智能电动汽车先锋"
         }
         
-        category_archetypes = archetypes.get(industry, ["行业专家", "市场领导者", "创新者", "服务提供商"])
+        # 检查是否有特殊定制
+        for company_key, archetype in special_archetypes.items():
+            if company_key in company_name:
+                return archetype
         
-        if score >= 80:
+        # 基于行业和分数的通用逻辑
+        archetypes = {
+            "科技互联网": ["科技创新领导者", "数字化转型先锋", "技术发展推动者", "新兴科技参与者"],
+            "制造业": ["制造业领军企业", "工业技术专家", "质量标准制定者", "传统制造参与者"],
+            "金融服务": ["金融科技领导者", "数字金融创新者", "金融服务专家", "传统金融机构"],
+            "零售电商": ["零售革新领导者", "消费体验创新者", "商业模式开拓者", "传统零售商"],
+            "汽车": ["汽车科技领导者", "智能出行创新者", "传统汽车制造商", "汽车服务提供商"],
+            "教育培训": ["教育科技领导者", "在线教育创新者", "教育服务专家", "传统教育机构"]
+        }
+        
+        category_archetypes = archetypes.get(industry, ["行业创新领导者", "市场重要参与者", "专业服务提供商", "行业新兴力量"])
+        
+        if score >= 85:
             return category_archetypes[0]
-        elif score >= 65:
+        elif score >= 70:
             return category_archetypes[1]
-        elif score >= 50:
+        elif score >= 55:
             return category_archetypes[2]
         else:
             return category_archetypes[3]
