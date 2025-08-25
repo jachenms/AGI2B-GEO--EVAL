@@ -278,7 +278,7 @@ class IntelligentBrandScorer:
         final_share = base_share + scale_bonus
         return min(85, max(15, final_share))
     
-    def get_personalized_themes(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence]) -> List[str]:
+    def get_personalized_themes(self, request, company_intel: Optional[CompanyIntelligence]) -> List[str]:
         """生成个性化的叙事主题"""
         themes = []
         
