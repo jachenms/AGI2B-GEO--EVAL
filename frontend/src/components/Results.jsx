@@ -21,11 +21,19 @@ import {
 } from 'lucide-react';
 import { mockAnalysisResults, mockCompetitors } from '../data/mockData';
 
-const Results = ({ brandName, onNewAnalysis, onDownloadReport }) => {
+const Results = ({ analysisData, onNewAnalysis, onDownloadReport }) => {
   const [activeTab, setActiveTab] = useState("overview");
   
-  // Get mock results for the brand (default to first brand if not found)
-  const results = mockAnalysisResults[brandName] || mockAnalysisResults["华为技术"];
+  if (!analysisData) {
+    return (
+      <div className="min-h-screen bg-gradient-to-br from-slate-50 to-blue-50 py-12 flex items-center justify-center">
+        <div className="text-center">
+          <h2 className="text-2xl font-bold text-slate-900 mb-4">没有分析数据</h2>
+          <Button onClick={onNewAnalysis}>返回分析页面</Button>
+        </div>
+      </div>
+    );
+  }
   
   const getScoreColor = (score) => {
     if (score >= 80) return "text-green-600";
