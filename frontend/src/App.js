@@ -38,6 +38,11 @@ function App() {
         location: formData.location,
         products: formData.products,
         industry: formData.industry
+      }, {
+        timeout: 120000, // 2 minutes timeout
+        headers: {
+          'Content-Type': 'application/json',
+        }
       });
 
       if (response.data.success) {
