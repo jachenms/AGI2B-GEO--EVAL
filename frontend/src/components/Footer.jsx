@@ -81,11 +81,11 @@ const Footer = () => {
             <div className="space-y-3 text-sm text-slate-400">
               <div className="flex items-center">
                 <Mail className="h-4 w-4 mr-2" />
-                support@brandai.com
+                jachenmsavaya@msn.com
               </div>
               <div className="flex items-center">
                 <Phone className="h-4 w-4 mr-2" />
-                400-123-4567
+                微信：jachenms
               </div>
               <div className="flex items-center">
                 <MapPin className="h-4 w-4 mr-2" />
