@@ -17,9 +17,11 @@ import {
   Award,
   AlertCircle,
   CheckCircle,
-  ArrowRight
+  ArrowRight,
+  Network
 } from 'lucide-react';
 import { mockAnalysisResults, mockCompetitors } from '../data/mockData';
+import KnowledgeGraph from './KnowledgeGraph';
 
 const Results = ({ analysisData, onNewAnalysis, onDownloadReport, onOptimizationPlan }) => {
   const [activeTab, setActiveTab] = useState("overview");
