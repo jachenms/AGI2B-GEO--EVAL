@@ -2217,5 +2217,49 @@
     "create_time": 1756192856,
     "update_time": 1756192856,
     "_id": "default:extract:7f056f2165ac6a0e2a285af7e9081fb5"
+  },
+  "hybrid:keywords:31bacc0fb8650af45f9ed82b60b2b444": {
+    "return": "{\"high_level_keywords\": [\"\\u65f6\\u5e8f\\u56fe\\u8c31\\u6d1e\\u5bdf\\u5f15\\u64ce\", \"\\u54c1\\u724c\\u7279\\u5f81\", \"\\u5e02\\u573a\\u5730\\u4f4d\", \"\\u7ade\\u4e89\\u4f18\\u52bf\", \"\\u53d1\\u5c55\\u8d8b\\u52bf\"], \"low_level_keywords\": [\"\\u6570\\u636e\\u5206\\u6790\", \"\\u54c1\\u724c\\u5f62\\u8c61\", \"\\u5e02\\u573a\\u7ade\\u4e89\", \"\\u6280\\u672f\\u521b\\u65b0\", \"\\u884c\\u4e1a\\u8d8b\\u52bf\"]}",
+    "cache_type": "keywords",
+    "chunk_id": null,
+    "original_prompt": "分析时序图谱洞察引擎的品牌特征、市场地位、竞争优势和发展趋势",
+    "queryparam": {
+      "mode": "hybrid",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756192942,
+    "update_time": 1756192942,
+    "_id": "hybrid:keywords:31bacc0fb8650af45f9ed82b60b2b444"
+  },
+  "hybrid:query:631f5f418e16e32623108235084f674c": {
+    "return": "## 时序图谱洞察引擎的品牌特征\n\n时序图谱洞察引擎作为一家科技互联网公司，主要提供AI生成引擎优化服务。它被定位为行业内的技术创新领导者，整体评分为86分，显示出其在市场中的良好影响力和品牌知名度。此外，该公司的市场声量达到了85%，这表明其品牌在用户中受到了广泛的关注和认可。\n\n## 市场地位\n\n在市场竞争中，时序图谱洞察引擎被视为领导者地位，其存在不仅提升了公司的市场地位，也反映出其在科技互联网行业中的主导作用。与其他行业领导者如华为、腾讯和阿里巴巴等相比，时序图谱洞察引擎展现出强大的竞争优势。\n\n## 竞争优势\n\n时序图谱洞察引擎的竞争优势主要体现在以下几个方面：\n1. **技术创新能力**：其在AI技术创新上的专注，使其能够提供高质量的产品和服务，满足市场需求。\n2. **品牌知名度**：作为科技创新的领导者，时序图谱洞察引擎的品牌知名度和市场认知度极高，能够吸引大量客户使用其服务。\n3. **有效的市场动态**：公司在数字化转型领域的积极表现，能够适应市场变化并抓住新的商机。\n\n## 发展趋势\n\n未来，时序图谱洞察引擎有望继续巩固其行业领导地位，并通过以下几方面实现进一步发展：\n- **持续创新**：公司计划通过技术创新保持竞争优势，推动新的业务模式和市场机会的探索。\n- **国际化发展**：提升品牌国际化水平，增强全球影响力，探索拓展国际市场的机会。\n- **优化品牌传播**：通过强化数字化营销与品牌传播渠道，进一步提升市场认知度和客户体验。\n\n综上所述，时序图谱洞察引擎在拥有强大品牌特征和竞争优势的基础上，具备良好的发展前景。\n\n## References\n- [KG] 时序图谱洞察引擎\n- [KG] 竞争洞察\n- [DC] unknown_source",
+    "cache_type": "query",
+    "chunk_id": null,
+    "original_prompt": "分析时序图谱洞察引擎的品牌特征、市场地位、竞争优势和发展趋势",
+    "queryparam": {
+      "mode": "hybrid",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756192952,
+    "update_time": 1756192952,
+    "_id": "hybrid:query:631f5f418e16e32623108235084f674c"
   }
 }
