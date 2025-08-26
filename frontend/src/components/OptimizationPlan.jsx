@@ -43,7 +43,12 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
     setGenerating(true);
     setError(null);
     try {
-      const response = await axios.post(`${API}/generate-optimization-plan/${analysisId}`);
+      const response = await axios.post(`${API}/generate-optimization-plan/${analysisId}`, {}, {
+        timeout: 120000, // 2 minutes timeout
+        headers: {
+          'Content-Type': 'application/json',
+        }
+      });
       
       if (response.data.success) {
         setPlanData(response.data.data);
@@ -52,7 +57,18 @@ const OptimizationPlan = ({ analysisId, onBack }) => {
       }
     } catch (error) {
       console.error("生成优化方案失败:", error);
-      setError(error.response?.data?.detail || "生成优化方案时发生错误，请稍后重试");
+      
+      let errorMessage = "生成优化方案时发生错误，请稍后重试";
+      
+      if (error.code === 'ECONNABORTED') {
+        errorMessage = "请求超时，请检查网络连接后重试";
+      } else if (error.code === 'ERR_NETWORK') {
+        errorMessage = "网络连接错误，请检查网络设置";
+      } else if (error.response?.data?.detail) {
+        errorMessage = error.response.data.detail;
+      }
+      
+      setError(errorMessage);
     } finally {
       setGenerating(false);
       setLoading(false);
