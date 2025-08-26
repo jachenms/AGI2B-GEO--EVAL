@@ -83,6 +83,14 @@ async def analyze_brand(request: BrandAnalysisRequest):
         
         await db.brand_analyses.insert_one(analysis_dict)
         
+        # Insert brand knowledge into knowledge graph
+        try:
+            await knowledge_graph_service.insert_brand_knowledge(analysis_dict)
+            logging.info(f"Brand knowledge inserted into knowledge graph: {request.companyName}")
+        except Exception as kg_error:
+            logging.warning(f"Failed to insert brand knowledge into knowledge graph: {str(kg_error)}")
+            # Don't fail the analysis if knowledge graph insert fails
+        
         logging.info(f"品牌分析完成: {request.companyName}, 评分: {analysis_result.overall_score}")
         
         return BrandAnalysisResponse(
