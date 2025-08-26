@@ -332,6 +332,95 @@ async def get_optimization_plan(plan_id: str):
         logging.error(f"获取优化方案失败: {str(e)}")
         raise HTTPException(status_code=500, detail="获取优化方案时发生错误")
 
+@api_router.post("/knowledge-graph/query")
+async def query_knowledge_graph(query: KnowledgeGraphQuery):
+    """查询知识图谱"""
+    try:
+        result = await knowledge_graph_service.query_knowledge_graph(query)
+        
+        return {
+            "success": True,
+            "message": "知识图谱查询成功",
+            "data": {
+                "query": result.query,
+                "mode": result.mode,
+                "result": result.result,
+                "insights": result.insights,
+                "entities": result.entities,
+                "relationships": result.relationships,
+                "createdAt": result.created_at.isoformat()
+            }
+        }
+        
+    except Exception as e:
+        logging.error(f"知识图谱查询失败: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"知识图谱查询时发生错误: {str(e)}")
+
+@api_router.get("/knowledge-graph/insights/{analysis_id}")
+async def get_knowledge_graph_insights(analysis_id: str):
+    """获取基于知识图谱的品牌洞察"""
+    try:
+        # 获取分析数据
+        analysis = await db.brand_analyses.find_one({"_id": analysis_id})
+        
+        if not analysis:
+            raise HTTPException(status_code=404, detail="分析结果未找到")
+        
+        # 生成知识图谱洞察
+        insights = await knowledge_graph_service.generate_brand_insights(
+            analysis_id, 
+            analysis.get('company_name', 'Unknown')
+        )
+        
+        # 存储洞察到数据库
+        insights_dict = insights.dict()
+        insights_dict['_id'] = insights.id
+        
+        await db.knowledge_graph_insights.replace_one(
+            {"_id": insights.id},
+            insights_dict,
+            upsert=True
+        )
+        
+        return {
+            "success": True,
+            "message": "知识图谱洞察生成成功",
+            "data": {
+                "id": insights.id,
+                "companyName": insights.company_name,
+                "analysisId": insights.analysis_id,
+                "knowledgeSummary": insights.knowledge_summary,
+                "keyEntities": insights.key_entities,
+                "keyRelationships": insights.key_relationships,
+                "marketInsights": insights.market_insights,
+                "competitiveIntelligence": insights.competitive_intelligence,
+                "strategicRecommendations": insights.strategic_recommendations,
+                "createdAt": insights.created_at.isoformat()
+            }
+        }
+        
+    except HTTPException:
+        raise
+    except Exception as e:
+        logging.error(f"生成知识图谱洞察失败: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"生成知识图谱洞察时发生错误: {str(e)}")
+
+@api_router.get("/knowledge-graph/stats")
+async def get_knowledge_graph_stats():
+    """获取知识图谱统计信息"""
+    try:
+        stats = await knowledge_graph_service.get_knowledge_graph_stats()
+        
+        return {
+            "success": True,
+            "message": "知识图谱统计信息获取成功",
+            "stats": stats
+        }
+        
+    except Exception as e:
+        logging.error(f"获取知识图谱统计信息失败: {str(e)}")
+        raise HTTPException(status_code=500, detail=f"获取知识图谱统计信息时发生错误: {str(e)}")
+
 # Legacy status endpoints
 @api_router.post("/status", response_model=StatusCheck)
 async def create_status_check(input: StatusCheckCreate):
