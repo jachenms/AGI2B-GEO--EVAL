@@ -338,5 +338,21 @@
       "processing_start_time": 1756192577,
       "processing_end_time": 1756192616
     }
+  },
+  "doc-71b85d2f9dabb19cb4f27eb4ad65b9c3": {
+    "status": "processing",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3"
+    ],
+    "content_summary": "# 时序图谱洞察引擎 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 时序图谱洞察引擎\n- 所在地区: 中国\n- 行业分类: 科技互联网\n- 主要产品/服务: AI生成引擎优化\n- 总体评分: 86分\n- 品牌原型: 科技创新领导者\n- 竞争地位: 领导者\n- 市场声量: 85%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.8\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创...",
+    "content_length": 829,
+    "created_at": "2025-08-26T07:17:53.346436+00:00",
+    "updated_at": "2025-08-26T07:17:53.349533+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_071753_cc89dc86",
+    "metadata": {
+      "processing_start_time": 1756192673
+    }
   }
 }
