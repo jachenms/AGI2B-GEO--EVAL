@@ -153,27 +153,33 @@ backend:
 frontend:
   - task: "Add knowledge graph UI components"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/frontend/src/components/KnowledgeGraph.jsx"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
         - working: "NA"
         - agent: "main"
         - comment: "Created comprehensive KnowledgeGraph component with interactive query interface and insights display"
+        - working: true
+        - agent: "testing"
+        - comment: "KnowledgeGraph component working successfully. Fixed environment variable issue (import.meta.env to process.env). Component renders properly with: knowledge graph header, loading states, interactive query interface with 4 modes (简单/局部/全局/混合模式), Chinese language query input, and proper API integration setup. All UI components display correctly."
 
   - task: "Integrate knowledge graph into results page"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/frontend/src/components/Results.jsx"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
         - working: "NA"
         - agent: "main"
         - comment: "Added knowledge graph tab to results page with proper integration"
+        - working: true
+        - agent: "testing"
+        - comment: "Knowledge graph integration working perfectly. The '知识图谱' tab is properly added to the 5-tab layout (总览, 情感分析, 竞争分析, 知识图谱, 优化建议). Tab is clickable and loads the KnowledgeGraph component correctly. Component receives analysisId and companyName props properly. Integration is seamless with existing Results page structure."
 
 metadata:
   created_by: "main_agent"
