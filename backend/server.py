@@ -15,6 +15,7 @@ from datetime import datetime
 from services.ai_analyzer import AIBrandAnalyzer, BrandAnalysisRequest, BrandAnalysisResult
 from services.report_generator import BrandAnalysisReportGenerator
 from services.optimization_planner import OptimizationPlanGenerator, OptimizationPlan
+from services.knowledge_graph import knowledge_graph_service, KnowledgeGraphQuery, KnowledgeGraphResult, KnowledgeGraphInsight
 
 ROOT_DIR = Path(__file__).parent
 load_dotenv(ROOT_DIR / '.env')
