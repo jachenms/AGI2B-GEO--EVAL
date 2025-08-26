@@ -1,0 +1,97 @@
+{
+  "total_tests": 7,
+  "passed_tests": 0,
+  "failed_tests": 7,
+  "success_rate": 0.0,
+  "all_tests_passed": false,
+  "test_results": [
+    {
+      "test": "Backend Health Check",
+      "success": false,
+      "message": "Backend returned status 502",
+      "details": {
+        "status_code": 502,
+        "response": ""
+      },
+      "timestamp": "2025-08-26T05:32:27.877830"
+    },
+    {
+      "test": "Brand Analysis with Knowledge Graph",
+      "success": false,
+      "message": "Brand analysis failed with status 502",
+      "details": {
+        "status_code": 502,
+        "response": ""
+      },
+      "timestamp": "2025-08-26T05:32:27.931121"
+    },
+    {
+      "test": "Knowledge Graph Query 1 (hybrid)",
+      "success": false,
+      "message": "Query failed with status 502",
+      "details": {
+        "status_code": 502,
+        "response": ""
+      },
+      "timestamp": "2025-08-26T05:32:27.985561"
+    },
+    {
+      "test": "Knowledge Graph Query 2 (global)",
+      "success": false,
+      "message": "Query failed with status 502",
+      "details": {
+        "status_code": 502,
+        "response": ""
+      },
+      "timestamp": "2025-08-26T05:32:28.038814"
+    },
+    {
+      "test": "Knowledge Graph Query 3 (local)",
+      "success": false,
+      "message": "Query failed with status 502",
+      "details": {
+        "status_code": 502,
+        "response": ""
+      },
+      "timestamp": "2025-08-26T05:32:28.088248"
+    },
+    {
+      "test": "Knowledge Graph Insights",
+      "success": false,
+      "message": "No analysis_id available for insights test",
+      "details": {},
+      "timestamp": "2025-08-26T05:32:28.090286"
+    },
+    {
+      "test": "Knowledge Graph Statistics",
+      "success": false,
+      "message": "Stats request failed with status 502",
+      "details": {
+        "status_code": 502,
+        "response": ""
+      },
+      "timestamp": "2025-08-26T05:32:28.142186"
+    },
+    {
+      "test": "Chinese Language Support",
+      "success": false,
+      "message": "Chinese query failed with status 502",
+      "details": {
+        "status_code": 502,
+        "response": ""
+      },
+      "timestamp": "2025-08-26T05:32:28.192663"
+    },
+    {
+      "test": "Error Handling",
+      "success": false,
+      "message": "Unexpected status code for invalid query: 502",
+      "details": {
+        "status_code": 502,
+        "response": ""
+      },
+      "timestamp": "2025-08-26T05:32:28.244753"
+    }
+  ],
+  "timestamp": "2025-08-26T05:32:28.246210"
+}
