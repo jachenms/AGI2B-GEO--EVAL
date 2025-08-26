@@ -436,5 +436,30 @@
     "create_time": 1756192616,
     "update_time": 1756192616,
     "_id": "doc-65b7836b7cc7023eb643454488ad8a22"
+  },
+  "doc-71b85d2f9dabb19cb4f27eb4ad65b9c3": {
+    "entity_names": [
+      "腾讯",
+      "科技互联网",
+      "技术创新",
+      "市场领导地位",
+      "时序图谱洞察引擎",
+      "百度",
+      "华为",
+      "阿里巴巴",
+      "小米",
+      "Gemini",
+      "数字化转型",
+      "情感评分",
+      "中国",
+      "品牌情感分析",
+      "AI技术创新",
+      "Perplexity",
+      "ChatGPT"
+    ],
+    "count": 17,
+    "create_time": 1756192777,
+    "update_time": 1756192777,
+    "_id": "doc-71b85d2f9dabb19cb4f27eb4ad65b9c3"
   }
 }
