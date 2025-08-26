@@ -76,7 +76,7 @@ const Footer = () => {
               <span className="text-2xl font-bold">AGI2B 品牌AI分析专家</span>
             </div>
             <p className="text-slate-300 mb-6 leading-relaxed">
-              专业的AI引擎优化分析平台，帮助品牌在ChatGPT、Perplexity和Gemini等AI引擎中获得更好的可见性和表现。
+              AGI2B专业的AI引擎优化分析平台，帮助品牌在ChatGPT、Perplexity和Gemini等AI引擎中获得更好的可见性和表现。
             </p>
             <div className="space-y-3 text-sm text-slate-400">
               <div className="flex items-center">
