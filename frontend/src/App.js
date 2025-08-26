@@ -87,12 +87,15 @@ function App() {
       }
       
       console.log("Final error message:", errorMessage);
+      console.log("Calling toast with error...");
       
       toast({
         title: "分析失败",
         description: errorMessage,
         variant: "destructive"
       });
+      
+      console.log("Toast called successfully");
     } finally {
       setIsAnalyzing(false);
     }
