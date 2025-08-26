@@ -188,10 +188,24 @@ const Footer = () => {
           
           {/* Additional Information */}
           <div className="mt-4 pt-4 border-t border-slate-800">
-            <p className="text-xs text-slate-500 text-center leading-relaxed">
+            <p className="text-xs text-slate-500 text-center leading-relaxed mb-3">
               本平台受相关使用条款管辖。AI分析结果由机器学习算法生成，仅供参考，不构成专业建议。
               我们致力于保护用户隐私和数据安全，严格遵守相关法律法规。
             </p>
+            
+            {/* Copyright and Legal Notice */}
+            <div className="bg-slate-800/50 rounded-lg p-4 border border-slate-700">
+              <p className="text-xs text-slate-300 text-center leading-relaxed font-medium">
+                <span className="text-orange-400 font-semibold">重要声明：</span>
+                本平台由 <span className="text-blue-400 font-semibold">JACKSON CHEN</span> 开发，
+                所有专利及知识产权归属于 <span className="text-cyan-400 font-semibold">AGI2B</span>。
+                <br />
+                <span className="text-red-400 font-semibold">严禁任何形式的抄袭、复制或未授权使用，违者将面临法律诉讼。</span>
+              </p>
+              <p className="text-xs text-slate-400 text-center mt-2">
+                Platform developed by JACKSON CHEN | Patents owned by AGI2B | Unauthorized copying prohibited
+              </p>
+            </div>
           </div>
         </div>
       </div>
