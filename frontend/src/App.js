@@ -40,7 +40,7 @@ function App() {
         products: formData.products,
         industry: formData.industry
       }, {
-        timeout: 120000, // 2 minutes timeout
+        timeout: 30000, // 30 seconds timeout for testing
         headers: {
           'Content-Type': 'application/json',
         }
