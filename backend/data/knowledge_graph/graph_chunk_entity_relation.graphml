@@ -1,0 +1,230 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d11" for="edge" attr.name="created_at" attr.type="long"/>
+<key id="d10" for="edge" attr.name="file_path" attr.type="string"/>
+<key id="d9" for="edge" attr.name="source_id" attr.type="string"/>
+<key id="d8" for="edge" attr.name="keywords" attr.type="string"/>
+<key id="d7" for="edge" attr.name="description" attr.type="string"/>
+<key id="d6" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d5" for="node" attr.name="created_at" attr.type="long"/>
+<key id="d4" for="node" attr.name="file_path" attr.type="string"/>
+<key id="d3" for="node" attr.name="source_id" attr.type="string"/>
+<key id="d2" for="node" attr.name="description" attr.type="string"/>
+<key id="d1" for="node" attr.name="entity_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="entity_id" attr.type="string"/>
+<graph edgedefault="undirected"><node id="苹果公司">
+  <data key="d0">苹果公司</data>
+  <data key="d1">organization</data>
+  <data key="d2">苹果公司是一家位于美国加利福尼亚州的消费电子公司，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="美国加利福尼亚州">
+  <data key="d0">美国加利福尼亚州</data>
+  <data key="d1">geo</data>
+  <data key="d2">美国加利福尼亚州是苹果公司的总部所在地。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="消费者电子">
+  <data key="d0">消费者电子</data>
+  <data key="d1">category</data>
+  <data key="d2">消费者电子是苹果公司的行业分类，包括其主要的电子产品。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="市场重要参与者">
+  <data key="d0">市场重要参与者</data>
+  <data key="d1">category</data>
+  <data key="d2">市场重要参与者是苹果公司的品牌原型，体现其在行业中的关键角色。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="挑战者">
+  <data key="d0">挑战者</data>
+  <data key="d1">category</data>
+  <data key="d2">挑战者是苹果公司的竞争地位，表示其在市场中与其他主要品牌竞争。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="竞争对手A">
+  <data key="d0">竞争对手A</data>
+  <data key="d1">organization</data>
+  <data key="d2">竞争对手A是苹果公司的竞争对手，评分为79，地位为领导者。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="竞争对手B">
+  <data key="d0">竞争对手B</data>
+  <data key="d1">organization</data>
+  <data key="d2">竞争对手B是苹果公司的竞争对手，评分为71，地位为挑战者。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="竞争对手C">
+  <data key="d0">竞争对手C</data>
+  <data key="d1">organization</data>
+  <data key="d2">竞争对手C是苹果公司的竞争对手，评分为66，地位为利基玩家。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="品牌情感分析">
+  <data key="d0">品牌情感分析</data>
+  <data key="d1">event</data>
+  <data key="d2">品牌情感分析展示了苹果公司整体情感倾向为积极，情感评分为3.8。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="行业专长">
+  <data key="d0">行业专长</data>
+  <data key="d1">category</data>
+  <data key="d2">行业专长是品牌叙事主题之一，彰显苹果公司的专业领域。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186446</data>
+</node>
+<node id="服务质量">
+  <data key="d0">服务质量</data>
+  <data key="d1">category</data>
+  <data key="d2">服务质量是品牌叙事主题之一，强调苹果公司的客户服务水平。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186447</data>
+</node>
+<node id="AI引擎分析">
+  <data key="d0">AI引擎分析</data>
+  <data key="d1">event</data>
+  <data key="d2">AI引擎分析是对苹果公司品牌的情感和内容质量的评估，包括多个AI模型的分析结果。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186447</data>
+</node>
+<node id="ChatGPT分析">
+  <data key="d0">ChatGPT分析</data>
+  <data key="d1">event</data>
+  <data key="d2">ChatGPT分析是关于苹果公司品牌的情感评分为4.0，并分析了其叙事主题和竞争洞察的模型结果。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186447</data>
+</node>
+<node id="Perplexity分析">
+  <data key="d0">Perplexity分析</data>
+  <data key="d1">event</data>
+  <data key="d2">Perplexity分析展示了苹果公司品牌的情感评分为3.8，包括提及次数和内容质量的评估。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186447</data>
+</node>
+<node id="Gemini分析">
+  <data key="d0">Gemini分析</data>
+  <data key="d1">event</data>
+  <data key="d2">Gemini分析提供了关于苹果公司情感评分3.5及其品牌知名度的评估信息。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186447</data>
+</node>
+<node id="品牌优势">
+  <data key="d0">品牌优势</data>
+  <data key="d1">category</data>
+  <data key="d2">品牌优势指苹果公司在市场中具有的强竞争优势和良好的品牌声誉。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186447</data>
+</node>
+<edge source="苹果公司" target="美国加利福尼亚州">
+  <data key="d6">8.0</data>
+  <data key="d7">苹果公司总部位于美国加利福尼亚州，体现其地理位置。</data>
+  <data key="d8">公司位置</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186447</data>
+</edge>
+<edge source="苹果公司" target="市场重要参与者">
+  <data key="d6">9.0</data>
+  <data key="d7">苹果公司被视为市场重要参与者，反映其在行业中的重要性。</data>
+  <data key="d8">品牌角色</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186447</data>
+</edge>
+<edge source="苹果公司" target="消费者电子">
+  <data key="d6">9.0</data>
+  <data key="d7">苹果公司专注于消费电子产品，属于该行业分类。</data>
+  <data key="d8">行业分类</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186448</data>
+</edge>
+<edge source="苹果公司" target="挑战者">
+  <data key="d6">9.0</data>
+  <data key="d7">苹果公司在市场中的竞争地位被定义为挑战者，表明其与其他品牌的竞争。</data>
+  <data key="d8">竞争地位</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186448</data>
+</edge>
+<edge source="苹果公司" target="竞争对手A">
+  <data key="d6">7.0</data>
+  <data key="d7">竞争对手A是苹果公司在市场中的领导者，具备直接竞争关系。</data>
+  <data key="d8">竞争关系</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186448</data>
+</edge>
+<edge source="苹果公司" target="竞争对手B">
+  <data key="d6">7.0</data>
+  <data key="d7">竞争对手B作为挑战者，与苹果公司形成竞争关系。</data>
+  <data key="d8">竞争关系</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186449</data>
+</edge>
+<edge source="苹果公司" target="竞争对手C">
+  <data key="d6">6.0</data>
+  <data key="d7">竞争对手C为苹果公司提供了利基市场的竞争环境。</data>
+  <data key="d8">竞争关系</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186449</data>
+</edge>
+<edge source="苹果公司" target="AI引擎分析">
+  <data key="d6">8.0</data>
+  <data key="d7">苹果公司的品牌受到AI引擎分析的评估，展示了其品牌情感和市场表现。</data>
+  <data key="d8">品牌分析</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186449</data>
+</edge>
+<edge source="苹果公司" target="ChatGPT分析">
+  <data key="d6">9.0</data>
+  <data key="d7">ChatGPT分析对苹果公司进行情感评分，并提供了行业相关的竞争洞察。</data>
+  <data key="d8">情感分析</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186449</data>
+</edge>
+<edge source="苹果公司" target="Perplexity分析">
+  <data key="d6">8.0</data>
+  <data key="d7">Perplexity分析结果显示了苹果公司在品牌认知和情感评分方面的重要信息。</data>
+  <data key="d8">情感分析</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186450</data>
+</edge>
+<edge source="苹果公司" target="Gemini分析">
+  <data key="d6">7.0</data>
+  <data key="d7">Gemini分析为苹果公司提供了具体的情感评分及品牌知名度的评估。</data>
+  <data key="d8">情感分析</data>
+  <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186450</data>
+</edge>
+</graph></graphml>

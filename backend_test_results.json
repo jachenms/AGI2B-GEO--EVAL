@@ -1,97 +1,126 @@
 {
   "total_tests": 7,
-  "passed_tests": 0,
-  "failed_tests": 7,
-  "success_rate": 0.0,
+  "passed_tests": 5,
+  "failed_tests": 2,
+  "success_rate": 71.42857142857143,
   "all_tests_passed": false,
   "test_results": [
     {
       "test": "Backend Health Check",
-      "success": false,
-      "message": "Backend returned status 502",
+      "success": true,
+      "message": "Backend is running and accessible",
       "details": {
-        "status_code": 502,
-        "response": ""
+        "status_code": 200,
+        "response": {
+          "message": "品牌AI分析工具 API 服务正常运行"
+        }
       },
-      "timestamp": "2025-08-26T05:32:27.877830"
+      "timestamp": "2025-08-26T05:33:03.385750"
     },
     {
       "test": "Brand Analysis with Knowledge Graph",
       "success": false,
-      "message": "Brand analysis failed with status 502",
+      "message": "Brand analysis test failed: HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=60)",
       "details": {
-        "status_code": 502,
-        "response": ""
+        "error": "HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=60)"
       },
-      "timestamp": "2025-08-26T05:32:27.931121"
+      "timestamp": "2025-08-26T05:34:03.486135"
     },
     {
       "test": "Knowledge Graph Query 1 (hybrid)",
-      "success": false,
-      "message": "Query failed with status 502",
+      "success": true,
+      "message": "Query executed successfully in hybrid mode",
       "details": {
-        "status_code": 502,
-        "response": ""
+        "query": "苹果公司的品牌特征和竞争优势是什么？",
+        "mode": "hybrid",
+        "result_length": 70,
+        "insights_count": 1,
+        "entities_count": 0,
+        "relationships_count": 0
       },
-      "timestamp": "2025-08-26T05:32:27.985561"
+      "timestamp": "2025-08-26T05:34:06.313301"
     },
     {
       "test": "Knowledge Graph Query 2 (global)",
-      "success": false,
-      "message": "Query failed with status 502",
+      "success": true,
+      "message": "Query executed successfully in global mode",
       "details": {
-        "status_code": 502,
-        "response": ""
+        "query": "分析苹果公司在消费电子行业的市场地位",
+        "mode": "global",
+        "result_length": 753,
+        "insights_count": 3,
+        "entities_count": 6,
+        "relationships_count": 2
       },
-      "timestamp": "2025-08-26T05:32:28.038814"
+      "timestamp": "2025-08-26T05:34:17.814052"
     },
     {
       "test": "Knowledge Graph Query 3 (local)",
-      "success": false,
-      "message": "Query failed with status 502",
+      "success": true,
+      "message": "Query executed successfully in local mode",
       "details": {
-        "status_code": 502,
-        "response": ""
+        "query": "苹果公司的产品创新能力如何？",
+        "mode": "local",
+        "result_length": 556,
+        "insights_count": 1,
+        "entities_count": 5,
+        "relationships_count": 1
       },
-      "timestamp": "2025-08-26T05:32:28.088248"
+      "timestamp": "2025-08-26T05:34:26.014821"
     },
     {
       "test": "Knowledge Graph Insights",
       "success": false,
       "message": "No analysis_id available for insights test",
       "details": {},
-      "timestamp": "2025-08-26T05:32:28.090286"
+      "timestamp": "2025-08-26T05:34:26.017010"
     },
     {
       "test": "Knowledge Graph Statistics",
-      "success": false,
-      "message": "Stats request failed with status 502",
+      "success": true,
+      "message": "Knowledge graph statistics retrieved successfully",
       "details": {
-        "status_code": 502,
-        "response": ""
+        "total_entities": "正在统计中",
+        "total_relationships": "正在统计中",
+        "knowledge_coverage": "正在分析中",
+        "last_updated": "2025-08-26T05:34:26.087187"
       },
-      "timestamp": "2025-08-26T05:32:28.142186"
+      "timestamp": "2025-08-26T05:34:26.089916"
     },
     {
       "test": "Chinese Language Support",
-      "success": false,
-      "message": "Chinese query failed with status 502",
+      "success": true,
+      "message": "Chinese language query processed successfully",
       "details": {
-        "status_code": 502,
-        "response": ""
+        "query": "请分析中国科技公司的发展趋势和市场机会",
+        "response_has_chinese": true,
+        "response_length": 72
       },
-      "timestamp": "2025-08-26T05:32:28.192663"
+      "timestamp": "2025-08-26T05:34:30.585706"
     },
     {
       "test": "Error Handling",
-      "success": false,
-      "message": "Unexpected status code for invalid query: 502",
+      "success": true,
+      "message": "Invalid query handled with fallback response",
       "details": {
-        "status_code": 502,
-        "response": ""
+        "response": {
+          "success": true,
+          "message": "知识图谱查询成功",
+          "data": {
+            "query": "",
+            "mode": "invalid_mode",
+            "result": "知识图谱查询暂时不可用。错误: Unknown mode invalid_mode",
+            "insights": [
+              "系统正在学习中，请稍后再试"
+            ],
+            "entities": [],
+            "relationships": [],
+            "createdAt": "2025-08-26T05:34:30.641612"
+          }
+        }
       },
-      "timestamp": "2025-08-26T05:32:28.244753"
+      "timestamp": "2025-08-26T05:34:30.644374"
     }
   ],
-  "timestamp": "2025-08-26T05:32:28.246210"
+  "timestamp": "2025-08-26T05:34:30.646932"
 }
