@@ -14,10 +14,10 @@
 <graph edgedefault="undirected"><node id="苹果公司">
   <data key="d0">苹果公司</data>
   <data key="d1">organization</data>
-  <data key="d2">苹果公司是一家位于中国的科技互联网公司，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods，具有科技创新领导者的品牌原型和领导者的竞争地位。&lt;SEP&gt;苹果公司是一家位于美国加利福尼亚州的消费电子公司，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods。</data>
-  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">苹果公司是一个科技互联网行业的领导者，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods，总体评分为95分。&lt;SEP&gt;苹果公司是一家位于中国的科技互联网公司，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods，具有科技创新领导者的品牌原型和领导者的竞争地位。&lt;SEP&gt;苹果公司是一家位于美国加利福尼亚州的消费电子公司，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756187539</data>
+  <data key="d5">1756187705</data>
 </node>
 <node id="美国加利福尼亚州">
   <data key="d0">美国加利福尼亚州</data>
@@ -77,11 +77,11 @@
 </node>
 <node id="品牌情感分析">
   <data key="d0">品牌情感分析</data>
-  <data key="d1">event</data>
-  <data key="d2">品牌情感分析is an analysis of the emotional sentiment towards the小米brand, indicating a positive overall sentiment.&lt;SEP&gt;品牌情感分析展示了苹果公司整体情感倾向为积极，情感评分为3.8。</data>
-  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d1">category</data>
+  <data key="d2">品牌情感分析is an analysis of the emotional sentiment towards the小米brand, indicating a positive overall sentiment.&lt;SEP&gt;品牌情感分析展示了苹果公司整体情感倾向为积极，情感评分为3.8。&lt;SEP&gt;品牌情感分析涉及对品牌情感倾向进行评估，并提供相应的情感评分，反映品牌的市场表现。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186561</data>
+  <data key="d5">1756187706</data>
 </node>
 <node id="行业专长">
   <data key="d0">行业专长</data>
@@ -142,10 +142,10 @@
 <node id="小米">
   <data key="d0">小米</data>
   <data key="d1">organization</data>
-  <data key="d2">小米is a consumer electronics company based in Beijing, China, known for its innovative smart hardware and product offerings, such as smartphones and smart home devices.&lt;SEP&gt;小米是一家评分为72的公司，市场地位为挑战者，显示出其在智能设备市场的竞争力。</data>
-  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d2">小米is a consumer electronics company based in Beijing, China, known for its innovative smart hardware and product offerings, such as smartphones and smart home devices.&lt;SEP&gt;小米是一家评分为72的公司，市场地位为挑战者，显示出其在智能设备市场的竞争力。&lt;SEP&gt;小米也是苹果公司的竞争对手，其评分为72，属于挑战者类型。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756187540</data>
+  <data key="d5">1756187705</data>
 </node>
 <node id="中国北京">
   <data key="d0">中国北京</data>
@@ -182,26 +182,26 @@
 <node id="ChatGPT">
   <data key="d0">ChatGPT</data>
   <data key="d1">organization</data>
-  <data key="d2">ChatGPT is one of the AI engines that analyzed小米, providing sentiment and narrative themes related to the brand.</data>
-  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d2">ChatGPT is one of the AI engines that analyzed小米, providing sentiment and narrative themes related to the brand.&lt;SEP&gt;ChatGPT是一个分析工具，提供情感评分和市场洞察，分析主题包括AI技术创新和市场领导地位。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186562</data>
+  <data key="d5">1756187706</data>
 </node>
 <node id="Perplexity">
   <data key="d0">Perplexity</data>
   <data key="d1">organization</data>
-  <data key="d2">Perplexity is another AI engine that conducted an analysis on小米, yielding insights about brand recognition and market position.</data>
-  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d2">Perplexity is another AI engine that conducted an analysis on小米, yielding insights about brand recognition and market position.&lt;SEP&gt;Perplexity是一种分析工具，用于评估品牌情感和内容质量，提供关于品牌认知的洞察。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186562</data>
+  <data key="d5">1756187706</data>
 </node>
 <node id="Gemini">
   <data key="d0">Gemini</data>
   <data key="d1">organization</data>
-  <data key="d2">Gemini is an AI engine that provided analysis results on小米, focusing on product quality and market influence.</data>
-  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d2">Gemini is an AI engine that provided analysis results on小米, focusing on product quality and market influence.&lt;SEP&gt;Gemini是一种分析工具，提供情感评分和市场表现的分析，评估品牌在行业中的知名度。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186562</data>
+  <data key="d5">1756187706</data>
 </node>
 <node id="移动技术优势">
   <data key="d0">移动技术优势</data>
@@ -278,34 +278,82 @@
 <node id="华为">
   <data key="d0">华为</data>
   <data key="d1">organization</data>
-  <data key="d2">华为是一家评分为85的科技公司，在市场上被视为领导者，显示出其在技术和品牌方面的竞争力。</data>
-  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d2">华为是一家与苹果公司竞争的科技公司，评分为85分，地位为领导者。&lt;SEP&gt;华为是一家评分为85的科技公司，在市场上被视为领导者，显示出其在技术和品牌方面的竞争力。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756187539</data>
+  <data key="d5">1756187705</data>
 </node>
 <node id="腾讯">
   <data key="d0">腾讯</data>
   <data key="d1">organization</data>
-  <data key="d2">腾讯是一家评分为82的科技公司，地位为领导者，表明其在数字领域的强大存在。</data>
-  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d2">腾讯是一家评分为82的科技公司，地位为领导者，表明其在数字领域的强大存在。&lt;SEP&gt;腾讯是科技行业内的另一家竞争者，评分为82分，地位为领导者。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756187540</data>
+  <data key="d5">1756187705</data>
 </node>
 <node id="阿里巴巴">
   <data key="d0">阿里巴巴</data>
   <data key="d1">organization</data>
-  <data key="d2">阿里巴巴是一家评分为80的公司，其市场地位为领导者，展现出在电子商务领域的影响力。</data>
-  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d2">阿里巴巴作为苹果公司的竞争对手，评分为80分，地位为领导者。&lt;SEP&gt;阿里巴巴是一家评分为80的公司，其市场地位为领导者，展现出在电子商务领域的影响力。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756187540</data>
+  <data key="d5">1756187705</data>
 </node>
 <node id="百度">
   <data key="d0">百度</data>
   <data key="d1">organization</data>
-  <data key="d2">百度是一家评分为76的科技公司，其市场地位为挑战者，暗示在搜索引擎市场面临竞争。</data>
-  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d2">百度是一家评分为76的挑战者类型科技公司，处于市场竞争中。&lt;SEP&gt;百度是一家评分为76的科技公司，其市场地位为挑战者，暗示在搜索引擎市场面临竞争。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756187540</data>
+  <data key="d5">1756187705</data>
+</node>
+<node id="全球">
+  <data key="d0">全球</data>
+  <data key="d1">geo</data>
+  <data key="d2">全球是苹果公司的运营地区，表明其市场覆盖范围广泛。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187705</data>
+</node>
+<node id="技术创新">
+  <data key="d0">技术创新</data>
+  <data key="d1">category</data>
+  <data key="d2">技术创新是苹果公司的品牌叙事主题，展示其在行业中的领导地位和科技实力。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187705</data>
+</node>
+<node id="数字化转型">
+  <data key="d0">数字化转型</data>
+  <data key="d1">category</data>
+  <data key="d2">数字化转型也是苹果公司品牌叙事的一部分，强调其适应市场变化的能力。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187706</data>
+</node>
+<node id="全球市场影响力">
+  <data key="d0">全球市场影响力</data>
+  <data key="d1">category</data>
+  <data key="d2">全球市场影响力突出表明苹果公司在全球范围内的品牌知名度和市场认知度。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187706</data>
+</node>
+<node id="AI引擎">
+  <data key="d0">AI引擎</data>
+  <data key="d1">category</data>
+  <data key="d2">AI引擎是用于分析品牌情感和市场表现的工具，为企业提供竞争洞察和情感评分。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187706</data>
+</node>
+<node id="竞争洞察">
+  <data key="d0">竞争洞察</data>
+  <data key="d1">category</data>
+  <data key="d2">竞争洞察提供了关于品牌在市场中的表现和竞争对手的分析，帮助理解市场动态。</data>
+  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187706</data>
 </node>
 <edge source="苹果公司" target="美国加利福尼亚州">
   <data key="d6">8.0</data>
@@ -452,28 +500,124 @@
   <data key="d11">1756187543</data>
 </edge>
 <edge source="苹果公司" target="华为">
-  <data key="d6">9.0</data>
-  <data key="d7">苹果公司和华为在科技领域中存在直接竞争关系，都被认为是市场领导者。</data>
-  <data key="d8">industry competition</data>
-  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d6">17.0</data>
+  <data key="d7">华为与苹果公司在科技行业内竞争，双方都是该领域的领导者。&lt;SEP&gt;苹果公司和华为在科技领域中存在直接竞争关系，都被认为是市场领导者。</data>
+  <data key="d8">industry competition,industry leadership,market competition</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756187543</data>
+  <data key="d11">1756187707</data>
 </edge>
 <edge source="苹果公司" target="腾讯">
-  <data key="d6">8.0</data>
-  <data key="d7">苹果公司与腾讯在科技产品和服务上存在竞争关系，两者在市场中相互影响。</data>
-  <data key="d8">industry competition</data>
-  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d6">16.0</data>
+  <data key="d7">腾讯与苹果公司竞争，双方在科技领域中占据重要领导地位。&lt;SEP&gt;苹果公司与腾讯在科技产品和服务上存在竞争关系，两者在市场中相互影响。</data>
+  <data key="d8">industry competition,industry leadership,market competition</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756187544</data>
+  <data key="d11">1756187707</data>
 </edge>
 <edge source="苹果公司" target="阿里巴巴">
-  <data key="d6">8.0</data>
-  <data key="d7">苹果公司与阿里巴巴在各自的市场中竞争，尤其是在数字和科技领域。</data>
-  <data key="d8">industry competition</data>
-  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d6">15.0</data>
+  <data key="d7">苹果公司与阿里巴巴在各自的市场中竞争，尤其是在数字和科技领域。&lt;SEP&gt;阿里巴巴作为竞争对手，强化了苹果公司在市场中的领导地位。</data>
+  <data key="d8">industry competition,industry leadership,market competition</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756187544</data>
+  <data key="d11">1756187707</data>
+</edge>
+<edge source="苹果公司" target="全球">
+  <data key="d6">9.0</data>
+  <data key="d7">苹果公司在全球范围内运营，显示其广泛的市场覆盖能力。</data>
+  <data key="d8">global presence,market reach</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187707</data>
+</edge>
+<edge source="苹果公司" target="百度">
+  <data key="d6">6.0</data>
+  <data key="d7">百度作为挑战者，在科技行业的竞争中与苹果公司形成对比。</data>
+  <data key="d8">competitor analysis,market dynamics</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187708</data>
+</edge>
+<edge source="苹果公司" target="小米">
+  <data key="d6">6.0</data>
+  <data key="d7">小米是苹果公司的竞争者之一，反映了市场的多样性。</data>
+  <data key="d8">competitor analysis,market dynamics</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187708</data>
+</edge>
+<edge source="苹果公司" target="技术创新">
+  <data key="d6">9.0</data>
+  <data key="d7">技术创新作为苹果公司的核心主题，展示了其在科技领域的领导地位。</data>
+  <data key="d8">innovation leadership,strategic focus</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187708</data>
+</edge>
+<edge source="苹果公司" target="数字化转型">
+  <data key="d6">8.0</data>
+  <data key="d7">数字化转型是苹果公司成功适应市场的重要策略之一。</data>
+  <data key="d8">market adaptation,strategic focus</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187709</data>
+</edge>
+<edge source="苹果公司" target="全球市场影响力">
+  <data key="d6">9.0</data>
+  <data key="d7">全球市场影响力是苹果公司持续发展的关键因素。</data>
+  <data key="d8">brand recognition,global strategy</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187709</data>
+</edge>
+<edge source="苹果公司" target="AI引擎">
+  <data key="d6">8.0</data>
+  <data key="d7">苹果公司使用AI引擎来分析品牌情感和市场表现，以优化其品牌策略。</data>
+  <data key="d8">brand strategy,data analysis</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187709</data>
+</edge>
+<edge source="苹果公司" target="ChatGPT">
+  <data key="d6">8.0</data>
+  <data key="d7">ChatGPT为苹果公司提供了情感评分和市场洞察，帮助其理解品牌认知。</data>
+  <data key="d8">analytics,brand insight</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187710</data>
+</edge>
+<edge source="苹果公司" target="Perplexity">
+  <data key="d6">7.0</data>
+  <data key="d7">Perplexity提供品牌情感评估支持，让苹果公司增强其市场影响力。</data>
+  <data key="d8">brand evaluation,market analysis</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187710</data>
+</edge>
+<edge source="苹果公司" target="Gemini">
+  <data key="d6">7.0</data>
+  <data key="d7">Gemini分析苹果公司的品牌表现及其在行业中的认知度。</data>
+  <data key="d8">brand awareness,performance assessment</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187710</data>
+</edge>
+<edge source="苹果公司" target="品牌情感分析">
+  <data key="d6">8.0</data>
+  <data key="d7">品牌情感分析帮助苹果公司理解其市场情感倾向与消费者反馈之间的关系。</data>
+  <data key="d8">brand perception,customer feedback</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187710</data>
+</edge>
+<edge source="苹果公司" target="竞争洞察">
+  <data key="d6">8.0</data>
+  <data key="d7">竞争洞察分析使苹果公司明确其在市场中的领先地位和技术实力。</data>
+  <data key="d8">competitive strength,market position</data>
+  <data key="d9">chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187711</data>
 </edge>
 <edge source="竞争对手A" target="小米">
   <data key="d6">7.0</data>
