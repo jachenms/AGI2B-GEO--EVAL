@@ -2261,5 +2261,92 @@
     "create_time": 1756192952,
     "update_time": 1756192952,
     "_id": "hybrid:query:631f5f418e16e32623108235084f674c"
+  },
+  "global:keywords:a137af28d1eb9fcd036588007cad4892": {
+    "return": "{\"high_level_keywords\": [\"\\u65f6\\u5e8f\\u56fe\\u8c31\\u6d1e\\u5bdf\\u5f15\\u64ce\", \"\\u7ade\\u4e89\\u73af\\u5883\", \"\\u4e3b\\u8981\\u7ade\\u4e89\\u5bf9\\u624b\"], \"low_level_keywords\": [\"\\u7ade\\u4e89\\u5bf9\\u624b\\u5206\\u6790\", \"\\u5e02\\u573a\\u8d8b\\u52bf\", \"\\u6280\\u672f\\u5bf9\\u6bd4\", \"\\u6570\\u636e\\u53ef\\u89c6\\u5316\"]}",
+    "cache_type": "keywords",
+    "chunk_id": null,
+    "original_prompt": "分析时序图谱洞察引擎的竞争环境和主要竞争对手",
+    "queryparam": {
+      "mode": "global",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756192954,
+    "update_time": 1756192954,
+    "_id": "global:keywords:a137af28d1eb9fcd036588007cad4892"
+  },
+  "global:query:3bf1fc2da8478e1aba457b0a6db0785b": {
+    "return": "## 时序图谱洞察引擎的竞争环境\n\n时序图谱洞察引擎是一家位于中国的科技互联网公司，专注于AI生成引擎优化，并在行业中被认为是技术创新的领导者，其总体评分为86分，市场声量为85%[DC]。\n\n在当前竞争激烈的市场环境中，时序图谱洞察引擎面临来自多个主要竞争对手的挑战，包括华为、腾讯、阿里巴巴、百度和小米等。它们在技术创新和市场影响力方面都具有较强的优势，促使时序图谱洞察引擎需要不断优化技术以保持其竞争地位。\n\n## 主要竞争对手分析\n\n1. **华为**:\n   - 总体评分: 85分\n   - 竞争地位: 领导者\n   - 业务方向: 云服务和通信网络\n\n2. **腾讯**:\n   - 总体评分: 82分\n   - 竞争地位: 领导者\n   - 业务方向: 在线游戏和云服务\n\n3. **阿里巴巴**:\n   - 总体评分: 80分\n   - 竞争地位: 领导者\n   - 业务方向: 电子商务和云服务\n\n4. **百度**:\n   - 总体评分: 76分\n   - 竞争地位: 挑战者\n   - 业务方向: 搜索引擎和云服务\n\n5. **小米**:\n   - 总体评分: 72分\n   - 竞争地位: 挑战者\n   - 业务方向: 消费电子和智能硬件\n\n这些竞争对手的存在，不仅影响了时序图谱洞察引擎的市场策略，也在一定程度上推动了该公司的创新和产品优化，以适应快速变化的市场需求。\n\n## 结论\n\n综上所述，时序图谱洞察引擎需要聚焦于技术创新和市场扩展，同时注重强化与主要竞争对手的差异化竞争，以维持和提升其市场地位。\n\n## References\n- [KG] 时序图谱洞察引擎\n- [KG] 时序图谱洞察引擎 - 华为\n- [KG] 时序图谱洞察引擎 - 腾讯\n- [KG] 时序图谱洞察引擎 - 阿里巴巴\n- [KG] 时序图谱洞察引擎 - 百度\n- [KG] 时序图谱洞察引擎 - 小米\n- [DC] unknown_source",
+    "cache_type": "query",
+    "chunk_id": null,
+    "original_prompt": "分析时序图谱洞察引擎的竞争环境和主要竞争对手",
+    "queryparam": {
+      "mode": "global",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "update_time": 1756192971,
+    "_id": "global:query:3bf1fc2da8478e1aba457b0a6db0785b"
+  },
+  "local:keywords:49f4a753819e22af035fb36c48d09f3f": {
+    "return": "{\"high_level_keywords\": [\"\\u65f6\\u5e8f\\u56fe\\u8c31\\u6d1e\\u5bdf\\u5f15\\u64ce\", \"\\u6218\\u7565\\u53d1\\u5c55\\u5efa\\u8bae\", \"\\u5e02\\u573a\\u673a\\u4f1a\\u5206\\u6790\"], \"low_level_keywords\": [\"\\u6570\\u636e\\u5206\\u6790\", \"\\u5e02\\u573a\\u7814\\u7a76\", \"\\u884c\\u4e1a\\u8d8b\\u52bf\", \"\\u7ade\\u4e89\\u5206\\u6790\", \"\\u6280\\u672f\\u521b\\u65b0\"]}",
+    "cache_type": "keywords",
+    "chunk_id": null,
+    "original_prompt": "为时序图谱洞察引擎提供战略发展建议和市场机会分析",
+    "queryparam": {
+      "mode": "local",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756192966,
+    "update_time": 1756192966,
+    "_id": "local:keywords:49f4a753819e22af035fb36c48d09f3f"
+  },
+  "local:query:c92345123bb866dd6f2049521e8431af": {
+    "return": "## 战略发展建议\n\n1. **巩固行业领导地位**：时序图谱洞察引擎应专注于不断创新和优化其产品和服务，以进一步巩固其在科技互联网行业中的领导地位。技术创新不仅是提升市场竞争力的关键，也是加强品牌价值的核心。\n\n2. **探索新兴市场机会**：鉴于当前市场的快速变化，时序图谱洞察引擎可以考虑拓展至新兴市场，通过多元化的产品和服务满足不同地区用户的需求。尤其是在对数据分析和AI引擎优化需求日益增加的市场中，这将是一个重要的战略方向。\n\n3. **提升品牌国际化水平**：随着全球化的深入，提升品牌的国际化水平将有助于吸引更多的国际客户，并增强品牌在全球市场的影响力。可以采取积极的市场营销活动以及通过合作和联盟来实现这一目标。\n\n4. **加强AI引擎优化**：为提升市场竞争力，时序图谱洞察引擎应着重提升其AI引擎的性能与优化，确保提供高效的引擎输出和准确的市场分析。这将有助于改善客户的搜索可见性及其市场表现。\n\n## 市场机会分析\n\n- **技术创新和数字化转型**：在当今科技快速发展的背景下，技术创新和数字化转型正成为各行业普遍关注的重点。时序图谱洞察引擎可以通过提供相关服务和产品，满足客户在这些领域的需求，从而拓宽市场机会。\n\n- **增强市场声量**：根据当前市场数据，时序图谱洞察引擎在市场声量上达到85%的管理可见性。这为品牌提供了良好的宣传和推广机会，利用这一点可以更有效地吸引潜在客户并提升市场份额。\n\n- **竞争分析强化市场定位**：通过持续进行竞争对手分析，时序图谱洞察引擎能够更清晰地识别市场份额、行业趋势及客户需求动态，进而调调整其市场策略，以增强市场定位和竞争力。\n\n- **关注消费者体验**：不断提升消费者体验是保持竞争优势的另一重要战略。包括对客户反馈的敏感度提升以及产品服务的优化，都是增加客户黏性、提升品牌忠诚度的有效方式。\n\n通过以上的战略发展建议和市场机会分析，时序图谱洞察引擎能够进一步增强其市场竞争力并实现长期的可持续发展。\n\n## References\n- [KG] 时序图谱洞察引擎\n- [KG] AI技术创新 - 时序图谱洞察引擎\n- [KG] 市场表现 - 时序图谱洞察引擎\n- [DC] unknown_source\n- [DC] unknown_source",
+    "cache_type": "query",
+    "chunk_id": null,
+    "original_prompt": "为时序图谱洞察引擎提供战略发展建议和市场机会分析",
+    "queryparam": {
+      "mode": "local",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756192978,
+    "update_time": 1756192978,
+    "_id": "local:query:c92345123bb866dd6f2049521e8431af"
   }
 }
