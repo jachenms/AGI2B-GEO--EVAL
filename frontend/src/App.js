@@ -46,6 +46,7 @@ function App() {
       });
 
       if (response.data.success) {
+        console.log("Analysis successful, data:", response.data.data);
         setAnalysisData(response.data.data);
         setCurrentView("results");
         
@@ -54,6 +55,7 @@ function App() {
           description: `${formData.companyName} 的品牌分析报告已生成！综合评分：${response.data.data.overallScore}/100`,
         });
       } else {
+        console.error("Analysis failed, response:", response.data);
         throw new Error(response.data.message || "分析失败");
       }
       
