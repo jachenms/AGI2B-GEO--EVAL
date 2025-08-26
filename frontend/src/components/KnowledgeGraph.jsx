@@ -13,7 +13,7 @@ const KnowledgeGraph = ({ analysisId, companyName }) => {
   const [loading, setLoading] = useState(false);
   const [insightsLoading, setInsightsLoading] = useState(false);
 
-  const backendUrl = process.env.REACT_APP_BACKEND_URL;
+  const backendUrl = process.env.REACT_APP_BACKEND_URL || 'http://localhost:8001';
 
   // Load insights when component mounts
   useEffect(() => {
