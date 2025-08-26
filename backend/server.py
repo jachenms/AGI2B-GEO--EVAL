@@ -66,7 +66,7 @@ class BrandAnalysisResponse(BaseModel):
 # Add your routes to the router instead of directly to app
 @api_router.get("/")
 async def root():
-    return {"message": "品牌AI分析工具 API 服务正常运行"}
+    return {"message": "AGI2B 品牌AI分析专家 API 服务正常运行"}
 
 @api_router.post("/analyze-brand", response_model=BrandAnalysisResponse)
 async def analyze_brand(request: BrandAnalysisRequest):
