@@ -283,6 +283,14 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport, onOptimization
             </Card>
           </TabsContent>
 
+          {/* Knowledge Graph Tab */}
+          <TabsContent value="knowledge-graph" className="space-y-6">
+            <KnowledgeGraph 
+              analysisId={analysisData.id} 
+              companyName={analysisData.companyName}
+            />
+          </TabsContent>
+
           {/* Recommendations Tab */}
           <TabsContent value="recommendations" className="space-y-6">
             <Card className="shadow-lg">
