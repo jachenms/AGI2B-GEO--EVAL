@@ -73,7 +73,7 @@ const Footer = () => {
               <div className="w-10 h-10 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
                 <BarChart3 className="h-6 w-6 text-white" />
               </div>
-              <span className="text-2xl font-bold">品牌AI分析工具</span>
+              <span className="text-2xl font-bold">AGI2B 品牌AI分析专家</span>
             </div>
             <p className="text-slate-300 mb-6 leading-relaxed">
               专业的AI引擎优化分析平台，帮助品牌在ChatGPT、Perplexity和Gemini等AI引擎中获得更好的可见性和表现。
