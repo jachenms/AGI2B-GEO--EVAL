@@ -583,5 +583,28 @@
     "create_time": 1756193434,
     "update_time": 1756193434,
     "_id": "doc-8fbba423fb760f320f4faa85777d7cd8"
+  },
+  "doc-8267f30ede1d4afb365baf09d6b3d433": {
+    "entity_names": [
+      "竞争对手A",
+      "竞争对手B",
+      "专业服务提供商",
+      "品牌发展潜力",
+      "ChatGPT分析",
+      "Perplexity分析",
+      "英伟达",
+      "Gemini分析",
+      "竞争对手C",
+      "市场声量",
+      "品牌原型分析",
+      "服务质量",
+      "北京",
+      "行业专长",
+      "品牌情感分析"
+    ],
+    "count": 15,
+    "create_time": 1756193571,
+    "update_time": 1756193571,
+    "_id": "doc-8267f30ede1d4afb365baf09d6b3d433"
   }
 }
