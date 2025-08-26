@@ -3,7 +3,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from './ui/
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Badge } from './ui/badge';
-import { Textarea } from './ui/textarea';
 import { Loader2, Search, Network, Brain, TrendingUp, Users, Target } from 'lucide-react';
 
 const KnowledgeGraph = ({ analysisId, companyName }) => {
