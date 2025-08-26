@@ -474,5 +474,175 @@
       "processing_start_time": 1756193531,
       "processing_end_time": 1756193571
     }
+  },
+  "doc-b12b1ba61f12916187dadb4f6b05e163": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-b12b1ba61f12916187dadb4f6b05e163"
+    ],
+    "content_summary": "# 英伟达 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 英伟达\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: 显存芯片 具身智能体\n- 总体评分: 68分\n- 品牌原型: 专业服务提供商\n- 竞争地位: 挑战者\n- 市场声量: 68%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.8\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n-...",
+    "content_length": 738,
+    "created_at": "2025-08-26T08:34:02.956459+00:00",
+    "updated_at": "2025-08-26T08:34:24.411760+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_083402_0a034003",
+    "metadata": {
+      "processing_start_time": 1756197242,
+      "processing_end_time": 1756197264
+    }
+  },
+  "doc-a0d686bbc6caab5d27fa278ad35b464b": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a0d686bbc6caab5d27fa278ad35b464b"
+    ],
+    "content_summary": "# 英特尔 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 英特尔\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: CPU\n- 总体评分: 66分\n- 品牌原型: 专业服务提供商\n- 竞争地位: 挑战者\n- 市场声量: 66%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 4.0\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n- 竞争洞察: ...",
+    "content_length": 726,
+    "created_at": "2025-08-26T08:44:00.099997+00:00",
+    "updated_at": "2025-08-26T08:44:29.291180+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_084400_7fdf8fba",
+    "metadata": {
+      "processing_start_time": 1756197840,
+      "processing_end_time": 1756197869
+    }
+  },
+  "doc-dcc6a0ca627966eecd59bb974cd32f97": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-dcc6a0ca627966eecd59bb974cd32f97"
+    ],
+    "content_summary": "# 英特尔 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 英特尔\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: CPU\n- 总体评分: 66分\n- 品牌原型: 专业服务提供商\n- 竞争地位: 挑战者\n- 市场声量: 66%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.8\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n- 竞争洞察: ...",
+    "content_length": 726,
+    "created_at": "2025-08-26T08:45:19.012441+00:00",
+    "updated_at": "2025-08-26T08:45:52.985597+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_084519_b225652e",
+    "metadata": {
+      "processing_start_time": 1756197919,
+      "processing_end_time": 1756197952
+    }
+  },
+  "doc-1e743f3c74edec10581239b106a34ead": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-1e743f3c74edec10581239b106a34ead"
+    ],
+    "content_summary": "# IBM 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: IBM\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: 软件，硬件服务\n- 总体评分: 66分\n- 品牌原型: 专业服务提供商\n- 竞争地位: 挑战者\n- 市场声量: 66%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.6\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n- 竞争...",
+    "content_length": 730,
+    "created_at": "2025-08-26T09:00:40.867895+00:00",
+    "updated_at": "2025-08-26T09:01:23.490145+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_090040_29ee1892",
+    "metadata": {
+      "processing_start_time": 1756198840,
+      "processing_end_time": 1756198883
+    }
+  },
+  "doc-f9eb6a74f14f0e6da78dfc35e99ce8dc": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc"
+    ],
+    "content_summary": "# 微软 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 微软\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: 云服务， 365 CRM\n- 总体评分: 74分\n- 品牌原型: 市场重要参与者\n- 竞争地位: 挑战者\n- 市场声量: 74%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.8\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n-...",
+    "content_length": 744,
+    "created_at": "2025-08-26T10:33:53.166737+00:00",
+    "updated_at": "2025-08-26T10:35:33.710243+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_103353_16d2a557",
+    "metadata": {
+      "processing_start_time": 1756204433,
+      "processing_end_time": 1756204533
+    }
+  },
+  "doc-1b99cff4dc2f134a35853b400c59380d": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-1b99cff4dc2f134a35853b400c59380d"
+    ],
+    "content_summary": "# 微软 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 微软\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: 云服务， 365 CRM\n- 总体评分: 74分\n- 品牌原型: 市场重要参与者\n- 竞争地位: 挑战者\n- 市场声量: 74%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.7\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n-...",
+    "content_length": 745,
+    "created_at": "2025-08-26T10:34:32.573746+00:00",
+    "updated_at": "2025-08-26T10:36:23.490214+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_103432_0fd2f53d",
+    "metadata": {
+      "processing_start_time": 1756204533,
+      "processing_end_time": 1756204583
+    }
+  },
+  "doc-1a79be4c30c174dd7ee376a6734ae4ea": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-1a79be4c30c174dd7ee376a6734ae4ea"
+    ],
+    "content_summary": "# 微软 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 微软\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: 云服务， 365 CRM\n- 总体评分: 74分\n- 品牌原型: 市场重要参与者\n- 竞争地位: 挑战者\n- 市场声量: 74%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.7\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n-...",
+    "content_length": 744,
+    "created_at": "2025-08-26T10:35:23.271374+00:00",
+    "updated_at": "2025-08-26T10:36:18.502658+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_103523_54fea608",
+    "metadata": {
+      "processing_start_time": 1756204533,
+      "processing_end_time": 1756204578
+    }
+  },
+  "doc-5127f3f47f21d5628bb8c70e0b46bf42": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5127f3f47f21d5628bb8c70e0b46bf42"
+    ],
+    "content_summary": "# 协创数据 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 协创数据\n- 所在地区: 中国\n- 行业分类: 科技互联网\n- 主要产品/服务: 云手机\n- 总体评分: 83分\n- 品牌原型: 数字化转型先锋\n- 竞争地位: 领导者\n- 市场声量: 83%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.9\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n- 竞...",
+    "content_length": 812,
+    "created_at": "2025-08-26T10:55:06.458960+00:00",
+    "updated_at": "2025-08-26T10:55:37.551862+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_105506_5f932028",
+    "metadata": {
+      "processing_start_time": 1756205706,
+      "processing_end_time": 1756205737
+    }
+  },
+  "doc-52d8174e974cb391f5954121f079e055": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-52d8174e974cb391f5954121f079e055"
+    ],
+    "content_summary": "# 微软 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 微软\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: 365 CRM, 微软云， 大模型\n- 总体评分: 74分\n- 品牌原型: 市场重要参与者\n- 竞争地位: 挑战者\n- 市场声量: 74%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.7\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领...",
+    "content_length": 749,
+    "created_at": "2025-08-26T13:36:51.511883+00:00",
+    "updated_at": "2025-08-26T13:37:24.704521+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_133651_5a093214",
+    "metadata": {
+      "processing_start_time": 1756215411,
+      "processing_end_time": 1756215444
+    }
+  },
+  "doc-10da2bef391033ba16fa0f075398ad5f": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-10da2bef391033ba16fa0f075398ad5f"
+    ],
+    "content_summary": "# 微软 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 微软\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: 云计算， 365 office, CRM, 大模型\n- 总体评分: 77分\n- 品牌原型: 市场重要参与者\n- 竞争地位: 领导者\n- 市场声量: 77%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.8\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技...",
+    "content_length": 782,
+    "created_at": "2025-08-26T13:55:55.633399+00:00",
+    "updated_at": "2025-08-26T13:56:38.026045+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_135555_1bf19d1b",
+    "metadata": {
+      "processing_start_time": 1756216555,
+      "processing_end_time": 1756216598
+    }
   }
 }

@@ -606,5 +606,209 @@
     "create_time": 1756193571,
     "update_time": 1756193571,
     "_id": "doc-8267f30ede1d4afb365baf09d6b3d433"
+  },
+  "doc-b12b1ba61f12916187dadb4f6b05e163": {
+    "entity_names": [
+      "竞争对手B",
+      "竞争对手A",
+      "具身智能体",
+      "北美",
+      "英伟达",
+      "竞争对手C",
+      "显存芯片",
+      "品牌情感分析"
+    ],
+    "count": 8,
+    "create_time": 1756197264,
+    "update_time": 1756197264,
+    "_id": "doc-b12b1ba61f12916187dadb4f6b05e163"
+  },
+  "doc-a0d686bbc6caab5d27fa278ad35b464b": {
+    "entity_names": [
+      "竞争对手B",
+      "英特尔",
+      "竞争对手A",
+      "北美",
+      "竞争对手C",
+      "市场声量",
+      "其他",
+      "情感倾向",
+      "服务质量",
+      "行业专长",
+      "品牌情感评分",
+      "品牌原型"
+    ],
+    "count": 12,
+    "create_time": 1756197869,
+    "update_time": 1756197869,
+    "_id": "doc-a0d686bbc6caab5d27fa278ad35b464b"
+  },
+  "doc-dcc6a0ca627966eecd59bb974cd32f97": {
+    "entity_names": [
+      "竞争对手A",
+      "英特尔",
+      "竞争对手B",
+      "挑战者",
+      "北美",
+      "市场领导地位",
+      "竞争对手C",
+      "市场声量",
+      "情感评分",
+      "品牌原型",
+      "AI技术创新"
+    ],
+    "count": 11,
+    "create_time": 1756197952,
+    "update_time": 1756197952,
+    "_id": "doc-dcc6a0ca627966eecd59bb974cd32f97"
+  },
+  "doc-1e743f3c74edec10581239b106a34ead": {
+    "entity_names": [
+      "分析时间",
+      "竞争对手A",
+      "Perplexity",
+      "叙事主题",
+      "品牌分析知识图谱",
+      "竞争对手C",
+      "Gemini",
+      "北美",
+      "情感评分",
+      "AI引擎分析结果",
+      "ChatGPT",
+      "竞争洞察",
+      "竞争对手B",
+      "IBM"
+    ],
+    "count": 14,
+    "create_time": 1756198883,
+    "update_time": 1756198883,
+    "_id": "doc-1e743f3c74edec10581239b106a34ead"
+  },
+  "doc-f9eb6a74f14f0e6da78dfc35e99ce8dc": {
+    "entity_names": [
+      "情感评分",
+      "云服务",
+      "Gemini",
+      "微软",
+      "竞争对手A",
+      "品牌情感分析",
+      "叙事主题",
+      "竞争对手B",
+      "竞争对手C",
+      "365 CRM",
+      "北美",
+      "ChatGPT",
+      "Perplexity"
+    ],
+    "count": 13,
+    "create_time": 1756204533,
+    "update_time": 1756204533,
+    "_id": "doc-f9eb6a74f14f0e6da78dfc35e99ce8dc"
+  },
+  "doc-1a79be4c30c174dd7ee376a6734ae4ea": {
+    "entity_names": [
+      "情感评分",
+      "云服务",
+      "微软",
+      "竞争对手A",
+      "品牌情感分析",
+      "竞争对手B",
+      "竞争对手C",
+      "竞争对手分析",
+      "365 CRM",
+      "北美"
+    ],
+    "count": 10,
+    "create_time": 1756204578,
+    "update_time": 1756204578,
+    "_id": "doc-1a79be4c30c174dd7ee376a6734ae4ea"
+  },
+  "doc-1b99cff4dc2f134a35853b400c59380d": {
+    "entity_names": [
+      "情感评分",
+      "云服务",
+      "AI引擎分析",
+      "微软",
+      "竞争对手A",
+      "竞争对手B",
+      "竞争对手C",
+      "品牌优势",
+      "分析时间",
+      "365 CRM",
+      "北美",
+      "ChatGPT分析",
+      "品牌叙事主题",
+      "Gemini分析",
+      "Perplexity分析"
+    ],
+    "count": 15,
+    "create_time": 1756204583,
+    "update_time": 1756204583,
+    "_id": "doc-1b99cff4dc2f134a35853b400c59380d"
+  },
+  "doc-5127f3f47f21d5628bb8c70e0b46bf42": {
+    "entity_names": [
+      "云手机",
+      "数字化转型先锋",
+      "技术互联网",
+      "技术创新",
+      "协创数据",
+      "阿里巴巴",
+      "腾讯",
+      "华为",
+      "中国",
+      "百度",
+      "移动技术优势",
+      "小米"
+    ],
+    "count": 12,
+    "create_time": 1756205737,
+    "update_time": 1756205737,
+    "_id": "doc-5127f3f47f21d5628bb8c70e0b46bf42"
+  },
+  "doc-52d8174e974cb391f5954121f079e055": {
+    "entity_names": [
+      "竞争对手C",
+      "挑战者",
+      "Gemini分析",
+      "北美",
+      "品牌优势",
+      "市场重要参与者",
+      "微软",
+      "市场声量",
+      "Perplexity分析",
+      "竞争对手B",
+      "品牌情感分析",
+      "ChatGPT分析",
+      "竞争对手A"
+    ],
+    "count": 13,
+    "create_time": 1756215444,
+    "update_time": 1756215444,
+    "_id": "doc-52d8174e974cb391f5954121f079e055"
+  },
+  "doc-10da2bef391033ba16fa0f075398ad5f": {
+    "entity_names": [
+      "竞争对手C",
+      "Perplexity",
+      "ChatGPT",
+      "大模型",
+      "AI引擎分析",
+      "北美",
+      "Gemini",
+      "市场重要参与者",
+      "云计算",
+      "微软",
+      "365 office",
+      "CRM",
+      "竞争对手B",
+      "品牌情感分析",
+      "情感评分",
+      "竞争对手A"
+    ],
+    "count": 16,
+    "create_time": 1756216598,
+    "update_time": 1756216598,
+    "_id": "doc-10da2bef391033ba16fa0f075398ad5f"
   }
 }
