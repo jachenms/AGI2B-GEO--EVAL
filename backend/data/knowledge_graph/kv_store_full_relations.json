@@ -902,5 +902,61 @@
     "create_time": 1756192161,
     "update_time": 1756192161,
     "_id": "doc-157e7723203902ce2cb1e25b76c0cf71"
+  },
+  "doc-bef791f02f2bce0277178e1d5fade23c": {
+    "relation_pairs": [
+      [
+        "Perplexity",
+        "英伟达"
+      ],
+      [
+        "品牌情感分析",
+        "英伟达"
+      ],
+      [
+        "竞争对手A",
+        "英伟达"
+      ],
+      [
+        "AI引擎分析",
+        "Perplexity"
+      ],
+      [
+        "ChatGPT",
+        "英伟达"
+      ],
+      [
+        "AI引擎分析",
+        "Gemini"
+      ],
+      [
+        "Gemini",
+        "英伟达"
+      ],
+      [
+        "数字化营销",
+        "英伟达"
+      ],
+      [
+        "竞争对手C",
+        "英伟达"
+      ],
+      [
+        "北美",
+        "英伟达"
+      ],
+      [
+        "AI引擎分析",
+        "ChatGPT"
+      ],
+      [
+        "竞争对手B",
+        "英伟达"
+      ]
+    ],
+    "count": 12,
+    "create_time": 1756192490,
+    "update_time": 1756192490,
+    "_id": "doc-bef791f02f2bce0277178e1d5fade23c"
   }
 }

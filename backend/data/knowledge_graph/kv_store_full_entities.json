@@ -346,5 +346,25 @@
     "create_time": 1756192161,
     "update_time": 1756192161,
     "_id": "doc-157e7723203902ce2cb1e25b76c0cf71"
+  },
+  "doc-bef791f02f2bce0277178e1d5fade23c": {
+    "entity_names": [
+      "竞争对手B",
+      "竞争对手A",
+      "竞争对手C",
+      "北美",
+      "英伟达",
+      "数字化营销",
+      "Gemini",
+      "AI引擎分析",
+      "市场表现",
+      "品牌情感分析",
+      "Perplexity",
+      "ChatGPT"
+    ],
+    "count": 12,
+    "create_time": 1756192490,
+    "update_time": 1756192490,
+    "_id": "doc-bef791f02f2bce0277178e1d5fade23c"
   }
 }

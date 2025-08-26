@@ -53,35 +53,35 @@
 </node>
 <node id="竞争对手A">
   <data key="d0">竞争对手A</data>
-  <data key="d1">person</data>
-  <data key="d2">竞争对手A is a prominent competitor in the technology market, recognized for its strong leadership position against major brands such as 小米 and 苹果公司. It has consistently scored ratings of 76, 78, and 79, which affirm its status as a market leader. Although there have been instances where it received a lower rating of 70, these variations do not diminish its overall influence and competitiveness within the industry. In summary, 竞争对手A is classified as a market leader, maintaining its stronghold among competitors, including 神州数码.&lt;SEP&gt;竞争对手A在评分中为79，属于市场领导者地位，是微软的主要竞争对手之一。&lt;SEP&gt;竞争对手A的评分为79，是市场中的领导者。</data>
-  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d1">organization</data>
+  <data key="d2">竞争对手A is a prominent competitor in the technology market, recognized for its strong leadership position against major brands such as 小米 and 苹果公司. It has consistently achieved high ratings, with scores of 76, 78, and 79, affirming its status as a market leader. Although there have been instances where it received a lower rating of 70 and another rating of 71, these variations do not diminish its overall influence and competitiveness within the industry. In summary, 竞争对手A is classified as a market leader, maintaining its stronghold among competitors, including 神州数码, and is notably a major competitor of Microsoft.</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192153</data>
+  <data key="d5">1756192482</data>
 </node>
 <node id="竞争对手B">
   <data key="d0">竞争对手B</data>
-  <data key="d1">person</data>
-  <data key="d2">竞争对手B is a recognized challenger in the market, maintaining a notable presence among its peers. It has been rated with scores of 68, 70, 71, and 62 in various evaluations, reflecting its competitive stance against established brands such as Xiaomi, Apple, and 神州数码. Despite the variations in its ratings, 竞争对手B is consistently classified as a challenger, indicating its robust role in competing within the industry. Overall, 竞争对手B is a prominent competitor, continually striving to distinguish itself in a competitive landscape.&lt;SEP&gt;竞争对手B的评分为71，处于挑战者地位，是微软的一个竞争对手。&lt;SEP&gt;竞争对手B的评分为71，地位为挑战者。</data>
-  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d1">organization</data>
+  <data key="d2">竞争对手B is a recognized challenger in the market, maintaining a notable presence among its peers. It has demonstrated its competitive stance through various evaluations, receiving scores of 68, 70, 71, and 63. While the scores indicate some variability, the consistent classification of 竞争对手B as a challenger highlights its robust role in competing within the industry against established brands such as Xiaomi, Apple, and 神州数码, as well as being identified as a competitor to Microsoft. Overall, 竞争对手B is a prominent competitor that continually strives to distinguish itself in a competitive landscape, demonstrating resilience and adaptability despite the challenges it faces.</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192154</data>
+  <data key="d5">1756192482</data>
 </node>
 <node id="竞争对手C">
   <data key="d0">竞争对手C</data>
-  <data key="d1">person</data>
-  <data key="d2">竞争对手C is a competitor in the market, consistently identified as a niche player. The entity has various ratings reported, including scores of 63, 65, 66, and 57, highlighting some discrepancies among the descriptions. However, it is generally accepted that 竞争对手C maintains a specialized market position that allows it to compete against larger companies such as 小米 and 苹果公司, as well as 神州数码. Overall, 竞争对手C is recognized for its unique positioning within the competitive landscape, specializing in a specific segment of the market.&lt;SEP&gt;竞争对手C的评分为66，属于利基玩家地位，表明其在市场中的特定定位。&lt;SEP&gt;竞争对手C的评分为66，地位为利基玩家。</data>
-  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d1">organization</data>
+  <data key="d2">竞争对手C is identified as a niche player in the market, demonstrating a specialized position that enables it to effectively compete with larger companies such as 小米, 苹果公司, and 神州数码. The entity’s ratings vary, with reported scores of 63, 65, 66, and 58; however, the most consistently mentioned score is 66, which underscores its status as a niche player. Overall, 竞争对手C is recognized for its unique positioning within the competitive landscape, focusing on a specific segment of the market, which distinguishes it from its larger competitors.</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192154</data>
+  <data key="d5">1756192482</data>
 </node>
 <node id="品牌情感分析">
   <data key="d0">品牌情感分析</data>
   <data key="d1">event</data>
-  <data key="d2">品牌情感分析 is a comprehensive analysis that evaluates the emotional sentiment towards various brands, specifically highlighting the 小米 (Xiaomi), 苹果 (Apple), and 百度 (Baidu) brands. The analysis indicates a positive overall sentiment towards the 小米 brand but does not specify a numerical sentiment score. In the case of 苹果, the emotional sentiment is also assessed to be positive, with a specific sentiment score of 3.8. Furthermore, the 品牌情感分析 involves assessing the emotional inclinations associated with these brands and provides corresponding sentiment scores to reflect their market performance. Overall, the analysis illustrates a generally favorable perception of both 小米 and 苹果, while also acknowledging the emotional sentiment linked to 百度.&lt;SEP&gt;品牌情感分析是一种评估品牌情感倾向和情感评分的过程，用于理解品牌形象和消费者态度。&lt;SEP&gt;品牌情感分析involves assessing the overall sentiment and emotional score of the微软brand, which is generally positive.</data>
-  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c</data>
+  <data key="d2">品牌情感分析 is a comprehensive evaluation that assesses the emotional sentiment associated with various brands, specifically focusing on 小米 (Xiaomi), 苹果 (Apple), 百度 (Baidu), and also mentioning 微软 (Microsoft). The analysis reveals a generally positive sentiment towards the 小米 brand, though it does not provide a specific numerical sentiment score for it. In contrast, the emotional sentiment towards the 苹果 brand is measured and recorded with a sentiment score of 3.8, indicating a favorable consumer perception. Additionally, the 品牌情感分析 highlights that the overall sentiment towards 百度 is also acknowledged, although specific details regarding its score are not provided. The analysis serves to understand brand image and consumer attitudes by evaluating emotional inclinations and their corresponding sentiment scores. Overall, the findings illustrate a positive emotional sentiment towards both 小米 and 苹果, while recognizing the emotional sentiment associated with 百度 and generally positive perceptions regarding 微软.</data>
+  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191753</data>
+  <data key="d5">1756192483</data>
 </node>
 <node id="行业专长">
   <data key="d0">行业专长</data>
@@ -102,10 +102,10 @@
 <node id="AI引擎分析">
   <data key="d0">AI引擎分析</data>
   <data key="d1">event</data>
-  <data key="d2">AI引擎分析 refers to a comprehensive evaluation process conducted by various AI engines to analyze the sentiment and market position of brands, specifically focusing on the Apple company's branding. This analysis incorporates multiple AI models and involves assessing brand sentiment, content quality, emotional scoring, and the frequency of mentions across different platforms. Through the employment of diverse artificial intelligence tools and methods, AI引擎分析 aims to provide detailed insights into the brand's performance and public perception.&lt;SEP&gt;AI引擎分析refers to the analysis of artificial intelligence engines to evaluate brand sentiment and market position as related to微软.</data>
-  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d2">AI引擎分析 refers to a comprehensive evaluation process conducted by various AI engines to analyze the sentiment and market position of brands, specifically focusing on the Apple company's branding. This analysis incorporates multiple AI models and involves assessing brand sentiment, content quality, emotional scoring, and the frequency of mentions across different platforms. Through the employment of diverse artificial intelligence tools and methods, AI引擎分析 aims to provide detailed insights into the brand's performance and public perception.&lt;SEP&gt;AI引擎分析refers to the analysis of artificial intelligence engines to evaluate brand sentiment and market position as related to微软.&lt;SEP&gt;AI引擎分析展示了不同分析工具的情感评分和竞争洞察，为品牌情感提供多维分析视角。</data>
+  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191753</data>
+  <data key="d5">1756192479</data>
 </node>
 <node id="ChatGPT分析">
   <data key="d0">ChatGPT分析</data>
@@ -182,26 +182,26 @@
 <node id="ChatGPT">
   <data key="d0">ChatGPT</data>
   <data key="d1">organization</data>
-  <data key="d2">ChatGPT is an AI engine that conducted sentiment analysis for微软, scoring it 4.0 and noting an overall positive sentiment.&lt;SEP&gt;ChatGPT is an advanced AI tool that excels in sentiment analysis and market performance evaluation. It has been utilized to assess various entities, including 汉得信息 and 小米, delivering sentiment scores and insights regarding brand themes and market impact. For 汉得信息, ChatGPT provided a sentiment score, emphasizing its performance and influence in the market. In the case of 小米, ChatGPT analyzed the brand's sentiment and narrative themes, focusing on aspects such as AI technology innovation and market leadership status. Overall, ChatGPT offers a sentiment score of 4.0, demonstrating its capability to analyze brand themes and competitive insights effectively, thus serving as a valuable analytical tool in the realm of AI-driven market analysis.&lt;SEP&gt;ChatGPT是一种AI引擎分析工具，评估品牌情感并提供相关见解。</data>
-  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d2">ChatGPT is an advanced AI engine recognized for its expertise in sentiment analysis and market performance evaluation. It has been effectively utilized to assess various entities, including Microsoft (微软), Han's Information (汉得信息), and Xiaomi (小米), delivering valuable insights and sentiment scores. For Microsoft, ChatGPT assigned a sentiment score of 4.0, indicating an overall positive sentiment. In its analysis of Han's Information, ChatGPT emphasized the brand's performance and influence in the market, while for Xiaomi, it focused on themes related to AI technology innovation and the brand's leadership status. Overall, ChatGPT serves as a powerful analytical tool, providing comprehensive sentiment evaluations and competitive insights that highlight brand narratives and market impact. With its consistent performance, exemplified by a sentiment score of 4.0, ChatGPT demonstrates its capability in the realm of AI-driven market analysis.</data>
+  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191753</data>
+  <data key="d5">1756192485</data>
 </node>
 <node id="Perplexity">
   <data key="d0">Perplexity</data>
   <data key="d1">organization</data>
-  <data key="d2">Perplexity is an AI engine and analytical tool that conducts assessments of brand sentiment and recognition. It provides sentiment scores, such as a score of 3.8 for its own brand, and has analyzed the brand recognition and market position of various entities, including Xiaomi (小米) and Hand Information Technology (汉得信息). Perplexity serves as a resource for gaining insights into brand perception and content quality, helping to illuminate how different brands are positioned in the market. Through its multifaceted analyses, Perplexity aims to enhance understanding of consumer sentiment and brand dynamics.&lt;SEP&gt;Perplexity是一种AI引擎分析工具，用于评估品牌情感和理解品牌在市场中的认知。&lt;SEP&gt;Perplexity is another AI engine that analyzed微软's brand sentiment, scoring it 3.8 and contributing to the review of brand awareness.</data>
-  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d2">Perplexity is an AI engine and analytical tool designed to assess brand sentiment and recognition. It provides various metrics, including sentiment scores, such as a score of 3.8 for its own brand. Perplexity has conducted analyses on the brand recognition and market positions of several entities, including Xiaomi (小米), Hand Information Technology (汉得信息), and Microsoft (微软). By offering insights into brand perception and content quality, Perplexity helps illuminate how various brands are positioned in the market. Through its multifaceted analyses, Perplexity aims to enhance the understanding of consumer sentiment and brand dynamics. Additionally, it serves as a valuable resource for evaluating brand performance in terms of sentiment and awareness.</data>
+  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191754</data>
+  <data key="d5">1756192487</data>
 </node>
 <node id="Gemini">
   <data key="d0">Gemini</data>
   <data key="d1">organization</data>
-  <data key="d2">Gemini is an AI engine that provided sentiment analysis for微软, reporting a score of 3.7 in relation to brand recognition and market performance.&lt;SEP&gt;Gemini is an advanced AI analysis tool that provides insights into brand performance and recognition. It has been utilized to evaluate various entities, including 汉得信息 and 小米. For 汉得信息, Gemini highlighted the company's industry presence and innovation. In the case of 小米, Gemini focused on the product quality and market influence of the brand. Additionally, Gemini offers sentiment analysis and market performance assessments, scoring brand sentiment at 3.3 and analyzing multiple aspects of brand recognition. Overall, Gemini serves as a vital tool for understanding and enhancing brand awareness and performance in the marketplace.&lt;SEP&gt;Gemini是一种AI引擎分析工具，专注于品牌在行业中的表现和消费者认知。</data>
-  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d2">Gemini is an advanced AI engine designed for sentiment analysis and brand performance evaluations. It has been utilized to assess various entities, including major brands such as 微软 (Microsoft), 汉得信息 (Hand Information), and 小米 (Xiaomi). In the context of 微软, Gemini reported a sentiment score of 3.7 regarding brand recognition and market performance. For 汉得信息, the tool identified the company's strong industry presence and innovation, while for 小米, it focused on product quality and market influence. Furthermore, Gemini provides additional sentiment analysis with a score of 3.3, evaluating multiple aspects of brand recognition and offering insights into how brands can enhance their awareness and performance in the competitive marketplace. This comprehensive analytical tool is critical for understanding consumer perception and improving brand strategies.</data>
+  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191754</data>
+  <data key="d5">1756192485</data>
 </node>
 <node id="移动技术优势">
   <data key="d0">移动技术优势</data>
@@ -518,10 +518,10 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
 <node id="市场表现">
   <data key="d0">市场表现</data>
   <data key="d1">category</data>
-  <data key="d2">市场表现refers to汉得信息's overall performance and effectiveness within its market context as evaluated by various AIs.&lt;SEP&gt;市场表现reflects Tencent's performance in the market relative to its competitors.</data>
-  <data key="d3">chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d2">市场表现refers to汉得信息's overall performance and effectiveness within its market context as evaluated by various AIs.&lt;SEP&gt;市场表现reflects Tencent's performance in the market relative to its competitors.&lt;SEP&gt;市场表现显示了品牌在行业中的表现和知名度。</data>
+  <data key="d3">chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756190248</data>
+  <data key="d5">1756192479</data>
 </node>
 <node id="神州数码">
   <data key="d0">神州数码</data>
@@ -678,10 +678,10 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
 <node id="北美">
   <data key="d0">北美</data>
   <data key="d1">geo</data>
-  <data key="d2">North America is the geographical region where Microsoft is located, serving as the company's headquarters. This region provides a critical geographical foundation for Microsoft's development and is one of its primary markets.</data>
-  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+  <data key="d2">North America is the geographical region where Microsoft is located, serving as the company's headquarters. This region provides a critical geographical foundation for Microsoft's development and is one of its primary markets.&lt;SEP&gt;北美是英伟达公司的所在地区。</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192155</data>
+  <data key="d5">1756192479</data>
 </node>
 <node id="365 OA">
   <data key="d0">365 OA</data>
@@ -762,6 +762,22 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d4">unknown_source</data>
   <data key="d5">1756192154</data>
+</node>
+<node id="英伟达">
+  <data key="d0">英伟达</data>
+  <data key="d1">organization</data>
+  <data key="d2">英伟达是一家位于北美的公司，主要提供CPU和机器人产品，评分为66分，定位为专业服务提供商，市场声量为66%。</data>
+  <data key="d3">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756192479</data>
+</node>
+<node id="数字化营销">
+  <data key="d0">数字化营销</data>
+  <data key="d1">category</data>
+  <data key="d2">数字化营销是推荐的改进建议之一，旨在提升品牌传播渠道。</data>
+  <data key="d3">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756192479</data>
 </node>
 <edge source="苹果公司" target="美国加利福尼亚州">
   <data key="d6">8.0</data>
@@ -1091,6 +1107,14 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d10">unknown_source</data>
   <data key="d11">1756192159</data>
 </edge>
+<edge source="竞争对手A" target="英伟达">
+  <data key="d6">8.0</data>
+  <data key="d7">英伟达的市场竞争地位面临竞争对手A的挑战，竞争对手A被视为领导者。</data>
+  <data key="d8">leadership challenge,market competition</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192488</data>
+</edge>
 <edge source="竞争对手B" target="小米">
   <data key="d6">6.0</data>
   <data key="d7">竞争对手B is identified as a challenger to小米, showing competitive dynamics in the market.</data>
@@ -1138,6 +1162,14 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d9">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756192159</data>
+</edge>
+<edge source="竞争对手B" target="英伟达">
+  <data key="d6">7.0</data>
+  <data key="d7">英伟达与竞争对手B同为挑战者，存在市场竞争关系。</data>
+  <data key="d8">challenger,market competition</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192488</data>
 </edge>
 <edge source="竞争对手C" target="小米">
   <data key="d6">5.0</data>
@@ -1187,6 +1219,14 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d10">unknown_source</data>
   <data key="d11">1756192159</data>
 </edge>
+<edge source="竞争对手C" target="英伟达">
+  <data key="d6">6.0</data>
+  <data key="d7">英伟达的市场地位受到竞争对手C的挑战，其被定位为利基玩家。</data>
+  <data key="d8">market competition,niche player</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192489</data>
+</edge>
 <edge source="品牌情感分析" target="小米">
   <data key="d6">8.0</data>
   <data key="d7">The emotional sentiment analysis indicates a positive outlook towards小米, reflecting consumer perceptions.</data>
@@ -1227,6 +1267,14 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d10">unknown_source</data>
   <data key="d11">1756191756</data>
 </edge>
+<edge source="品牌情感分析" target="英伟达">
+  <data key="d6">8.0</data>
+  <data key="d7">品牌情感分析展示了英伟达的情感评分和市场表现，反映出品牌的情感倾向。</data>
+  <data key="d8">analysis,brand sentiment</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192489</data>
+</edge>
 <edge source="行业专长" target="小米">
   <data key="d6">8.0</data>
   <data key="d7">行业专长highlights小米's expertise within the consumer electronics sector, showing its competitive edge.</data>
@@ -1244,28 +1292,28 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d11">1756186565</data>
 </edge>
 <edge source="AI引擎分析" target="ChatGPT">
-  <data key="d6">30.0</data>
-  <data key="d7">AI引擎分析 is a comprehensive analytical tool that includes insights generated by ChatGPT. This tool is utilized to assess various aspects of brand sentiment, including evaluations of Microsoft's brand performance and emotional themes related to HanDe Information. ChatGPT's role in AI引擎分析 is significant, as it provides expert analysis and insights that inform the understanding of these brands' emotional narratives. Additionally, ChatGPT acts as one of the tools used for conducting brand sentiment analysis, specifically evaluating brand sentiment scores. Through these combined efforts, AI引擎分析 offers a detailed overview of the emotional and narrative dimensions of the brands it analyzes.</data>
+  <data key="d6">38.0</data>
+  <data key="d7">AI引擎分析 is a comprehensive analytical tool that includes insights generated by ChatGPT. This tool is utilized to assess various aspects of brand sentiment, including evaluations of Microsoft's brand performance and emotional themes related to HanDe Information. ChatGPT's role in AI引擎分析 is significant, as it provides expert analysis and insights that inform the understanding of these brands' emotional narratives. Additionally, ChatGPT acts as one of the tools used for conducting brand sentiment analysis, specifically evaluating brand sentiment scores. Through these combined efforts, AI引擎分析 offers a detailed overview of the emotional and narrative dimensions of the brands it analyzes.&lt;SEP&gt;AI引擎分析中包含ChatGPT作为分析工具之一，并提供情感评分和分析内容。</data>
   <data key="d8">AI technology,analysis,analysis tool,brand evaluation,emotional analysis,sentiment analysis,sentiment evaluation</data>
-  <data key="d9">chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+  <data key="d9">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191759</data>
+  <data key="d11">1756192488</data>
 </edge>
 <edge source="AI引擎分析" target="Perplexity">
-  <data key="d6">30.0</data>
-  <data key="d7">AI引擎分析 is an analytical framework that encompasses evaluations performed by Perplexity, particularly focused on brand sentiment. It incorporates results from Perplexity, which provides sentiment scoring related to 汉得信息. Perplexity plays a significant role in AI引擎分析 by contributing sentiment scores and insights regarding brand positioning. Additionally, it is recognized as one of the AI tools used for evaluating brand sentiment and brand recognition, further highlighting its importance in the analysis of brand perceptions.</data>
+  <data key="d6">38.0</data>
+  <data key="d7">AI引擎分析 is an analytical framework that encompasses evaluations performed by Perplexity, particularly focused on brand sentiment. It incorporates results from Perplexity, which provides sentiment scoring related to 汉得信息. Perplexity plays a significant role in AI引擎分析 by contributing sentiment scores and insights regarding brand positioning. Additionally, it is recognized as one of the AI tools used for evaluating brand sentiment and brand recognition, further highlighting its importance in the analysis of brand perceptions.&lt;SEP&gt;AI引擎分析中包含Perplexity作为分析工具，并贡献情感评分和市场表现分析。</data>
   <data key="d8">AI technology,analysis,analysis tool,brand evaluation,emotional analysis,sentiment analysis,sentiment evaluation</data>
-  <data key="d9">chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+  <data key="d9">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191761</data>
+  <data key="d11">1756192488</data>
 </edge>
 <edge source="AI引擎分析" target="Gemini">
-  <data key="d6">30.0</data>
-  <data key="d7">AI引擎分析 is a comprehensive analytical tool that incorporates insights from Gemini to assess various brands' performance and emotional perceptions. It utilizes Gemini not only for analyzing Microsoft's brand performance but also for evaluating 汉得信息's market dynamics. Gemini plays a significant role in the AI引擎分析 framework by providing additional analytical support that focuses on brand recognition and sentiment. As one of the key tools in AI引擎分析, Gemini emphasizes the evaluation of brands within their respective industries, thereby enriching the overall analysis.</data>
+  <data key="d6">38.0</data>
+  <data key="d7">AI引擎分析 is a comprehensive analytical tool that incorporates insights from Gemini to assess various brands' performance and emotional perceptions. It utilizes Gemini not only for analyzing Microsoft's brand performance but also for evaluating 汉得信息's market dynamics. Gemini plays a significant role in the AI引擎分析 framework by providing additional analytical support that focuses on brand recognition and sentiment. As one of the key tools in AI引擎分析, Gemini emphasizes the evaluation of brands within their respective industries, thereby enriching the overall analysis.&lt;SEP&gt;AI引擎分析中包含Gemini作为分析工具，提供品牌知名度的情感评分和内容质量分析。</data>
   <data key="d8">AI technology,analysis,analysis tool,brand analysis,brand evaluation,market evaluation,sentiment analysis,sentiment evaluation</data>
-  <data key="d9">chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+  <data key="d9">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191764</data>
+  <data key="d11">1756192488</data>
 </edge>
 <edge source="品牌优势" target="明途科技">
   <data key="d6">8.0</data>
@@ -1371,6 +1419,14 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d10">unknown_source</data>
   <data key="d11">1756191759</data>
 </edge>
+<edge source="ChatGPT" target="英伟达">
+  <data key="d6">7.0</data>
+  <data key="d7">ChatGPT的分析工具用于评估英伟达的品牌情感，提供重要的数据支持。</data>
+  <data key="d8">brand sentiment analysis,data support</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192490</data>
+</edge>
 <edge source="Perplexity" target="情感评分">
   <data key="d6">7.0</data>
   <data key="d7">Perplexity's情感评分for微软was 3.8, which is part of the comparative analysis of the brand's sentiment.</data>
@@ -1379,6 +1435,14 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d10">unknown_source</data>
   <data key="d11">1756191757</data>
 </edge>
+<edge source="Perplexity" target="英伟达">
+  <data key="d6">7.0</data>
+  <data key="d7">Perplexity分析工具同样用于评估英伟达的品牌情感，展现市场表现。</data>
+  <data key="d8">brand sentiment analysis,market performance</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192490</data>
+</edge>
 <edge source="Gemini" target="情感评分">
   <data key="d6">7.0</data>
   <data key="d7">Gemini's情感评分for微软was 3.7, contributing to the overall sentiment assessment of the brand.</data>
@@ -1386,6 +1450,14 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d9">chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756191757</data>
+</edge>
+<edge source="Gemini" target="英伟达">
+  <data key="d6">7.0</data>
+  <data key="d7">Gemini分析用于检视英伟达的品牌知名度，进行情感评分和质量分析。</data>
+  <data key="d8">brand recognition,sentiment evaluation</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192490</data>
 </edge>
 <edge source="科技互联网" target="凯英信业">
   <data key="d6">8.0</data>
@@ -2010,5 +2082,21 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d9">chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756192160</data>
+</edge>
+<edge source="北美" target="英伟达">
+  <data key="d6">9.0</data>
+  <data key="d7">英伟达公司位于北美，这是其地理位置的描述.</data>
+  <data key="d8">company presence,location</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192488</data>
+</edge>
+<edge source="英伟达" target="数字化营销">
+  <data key="d6">7.0</data>
+  <data key="d7">数字化营销作为改进建议，指向英伟达提升品牌影响力的方向。</data>
+  <data key="d8">improvement,marketing strategy</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192489</data>
 </edge>
 </graph></graphml>
