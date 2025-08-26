@@ -33,6 +33,17 @@ optimization_planner = OptimizationPlanGenerator()
 # Create the main app without a prefix
 app = FastAPI(title="品牌AI分析工具 API", description="Brand AI Analysis Tool API")
 
+# Initialize knowledge graph service on startup
+@app.on_event("startup")
+async def startup_event():
+    """Initialize services on startup"""
+    try:
+        await knowledge_graph_service.initialize()
+        logging.info("Knowledge graph service initialized successfully")
+    except Exception as e:
+        logging.error(f"Failed to initialize knowledge graph service: {str(e)}")
+        # Don't fail startup if knowledge graph fails
+
 # Create a router with the /api prefix
 api_router = APIRouter(prefix="/api")
 
