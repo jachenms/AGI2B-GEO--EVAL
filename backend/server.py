@@ -31,7 +31,7 @@ report_generator = BrandAnalysisReportGenerator()
 optimization_planner = OptimizationPlanGenerator()
 
 # Create the main app without a prefix
-app = FastAPI(title="品牌AI分析工具 API", description="Brand AI Analysis Tool API")
+app = FastAPI(title="AGI2B 品牌AI分析专家 API", description="AGI2B Brand AI Analysis Expert API")
 
 # Initialize knowledge graph service on startup
 @app.on_event("startup")
