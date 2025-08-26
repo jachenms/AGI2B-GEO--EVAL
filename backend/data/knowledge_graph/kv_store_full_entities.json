@@ -499,5 +499,27 @@
     "create_time": 1756192860,
     "update_time": 1756192860,
     "_id": "doc-43d7a7005f864f88bab9cace8ae9b8c7"
+  },
+  "doc-dfc51c5e6cea9e93a0be02c854f0e86d": {
+    "entity_names": [
+      "品牌认知",
+      "竞争对手B",
+      "竞争对手A",
+      "整体情感倾向",
+      "分析时间",
+      "竞争地位",
+      "行业分类",
+      "竞争对手C",
+      "英伟达",
+      "情感分析",
+      "市场声量",
+      "北京",
+      "品牌原型",
+      "AI技术创新"
+    ],
+    "count": 14,
+    "create_time": 1756193089,
+    "update_time": 1756193089,
+    "_id": "doc-dfc51c5e6cea9e93a0be02c854f0e86d"
   }
 }
