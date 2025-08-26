@@ -54,50 +54,50 @@
 <node id="竞争对手A">
   <data key="d0">竞争对手A</data>
   <data key="d1">organization</data>
-  <data key="d2">竞争对手A是苹果公司的竞争对手，评分为79，地位为领导者。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">竞争对手A is a competitor of小米, rated 78 and classified as a market leader.&lt;SEP&gt;竞争对手A是苹果公司的竞争对手，评分为79，地位为领导者。</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186446</data>
+  <data key="d5">1756186561</data>
 </node>
 <node id="竞争对手B">
   <data key="d0">竞争对手B</data>
   <data key="d1">organization</data>
-  <data key="d2">竞争对手B是苹果公司的竞争对手，评分为71，地位为挑战者。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">竞争对手B is a competitor of小米, rated 70 and classified as a challenger in the market.&lt;SEP&gt;竞争对手B是苹果公司的竞争对手，评分为71，地位为挑战者。</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186446</data>
+  <data key="d5">1756186561</data>
 </node>
 <node id="竞争对手C">
   <data key="d0">竞争对手C</data>
   <data key="d1">organization</data>
-  <data key="d2">竞争对手C是苹果公司的竞争对手，评分为66，地位为利基玩家。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">竞争对手C is a competitor of小米, rated 65 and classified as a niche player.&lt;SEP&gt;竞争对手C是苹果公司的竞争对手，评分为66，地位为利基玩家。</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186446</data>
+  <data key="d5">1756186561</data>
 </node>
 <node id="品牌情感分析">
   <data key="d0">品牌情感分析</data>
   <data key="d1">event</data>
-  <data key="d2">品牌情感分析展示了苹果公司整体情感倾向为积极，情感评分为3.8。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">品牌情感分析is an analysis of the emotional sentiment towards the小米brand, indicating a positive overall sentiment.&lt;SEP&gt;品牌情感分析展示了苹果公司整体情感倾向为积极，情感评分为3.8。</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186446</data>
+  <data key="d5">1756186561</data>
 </node>
 <node id="行业专长">
   <data key="d0">行业专长</data>
   <data key="d1">category</data>
-  <data key="d2">行业专长是品牌叙事主题之一，彰显苹果公司的专业领域。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">行业专长refers to the expertise and specialization within the consumer electronics industry as highlighted in the brand narrative analysis.&lt;SEP&gt;行业专长是品牌叙事主题之一，彰显苹果公司的专业领域。</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186446</data>
+  <data key="d5">1756186562</data>
 </node>
 <node id="服务质量">
   <data key="d0">服务质量</data>
   <data key="d1">category</data>
-  <data key="d2">服务质量是品牌叙事主题之一，强调苹果公司的客户服务水平。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">服务质量denotes the quality of service provided by小米to its consumers and is emphasized in brand analysis.&lt;SEP&gt;服务质量是品牌叙事主题之一，强调苹果公司的客户服务水平。</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186447</data>
+  <data key="d5">1756186562</data>
 </node>
 <node id="AI引擎分析">
   <data key="d0">AI引擎分析</data>
@@ -138,6 +138,78 @@
   <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
   <data key="d5">1756186447</data>
+</node>
+<node id="小米">
+  <data key="d0">小米</data>
+  <data key="d1">organization</data>
+  <data key="d2">小米is a consumer electronics company based in Beijing, China, known for its innovative smart hardware and product offerings, such as smartphones and smart home devices.</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186561</data>
+</node>
+<node id="中国北京">
+  <data key="d0">中国北京</data>
+  <data key="d1">geo</data>
+  <data key="d2">中国北京is the geographic location where the organization小米is based.</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186561</data>
+</node>
+<node id="消费电子">
+  <data key="d0">消费电子</data>
+  <data key="d1">category</data>
+  <data key="d2">消费电子refers to the industry classification that includes products like smartphones and smart home devices, which are offered by小米.</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186561</data>
+</node>
+<node id="产品质量">
+  <data key="d0">产品质量</data>
+  <data key="d1">category</data>
+  <data key="d2">产品质量refers to the quality of the products offered by小米and is a theme in market analysis reporting.</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186561</data>
+</node>
+<node id="AI引擎分析结果">
+  <data key="d0">AI引擎分析结果</data>
+  <data key="d1">event</data>
+  <data key="d2">AI引擎分析结果refers to the results obtained from different AI engines regarding the sentiment and performance metrics of小米.</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186562</data>
+</node>
+<node id="ChatGPT">
+  <data key="d0">ChatGPT</data>
+  <data key="d1">organization</data>
+  <data key="d2">ChatGPT is one of the AI engines that analyzed小米, providing sentiment and narrative themes related to the brand.</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186562</data>
+</node>
+<node id="Perplexity">
+  <data key="d0">Perplexity</data>
+  <data key="d1">organization</data>
+  <data key="d2">Perplexity is another AI engine that conducted an analysis on小米, yielding insights about brand recognition and market position.</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186562</data>
+</node>
+<node id="Gemini">
+  <data key="d0">Gemini</data>
+  <data key="d1">organization</data>
+  <data key="d2">Gemini is an AI engine that provided analysis results on小米, focusing on product quality and market influence.</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186562</data>
+</node>
+<node id="移动技术优势">
+  <data key="d0">移动技术优势</data>
+  <data key="d1">category</data>
+  <data key="d2">移动技术优势indicates the advantages in mobile technology that小米possesses, noted in the brand's narrative themes.</data>
+  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756186562</data>
 </node>
 <edge source="苹果公司" target="美国加利福尼亚州">
   <data key="d6">8.0</data>
@@ -226,5 +298,109 @@
   <data key="d9">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756186450</data>
+</edge>
+<edge source="竞争对手A" target="小米">
+  <data key="d6">7.0</data>
+  <data key="d7">竞争对手A is a competing entity against小米, rated higher indicating a market competitive relationship.</data>
+  <data key="d8">business rivalry,market competition</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186564</data>
+</edge>
+<edge source="竞争对手B" target="小米">
+  <data key="d6">6.0</data>
+  <data key="d7">竞争对手B is identified as a challenger to小米, showing competitive dynamics in the market.</data>
+  <data key="d8">competition,market rivalry</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186564</data>
+</edge>
+<edge source="竞争对手C" target="小米">
+  <data key="d6">5.0</data>
+  <data key="d7">竞争对手C is classified as a niche player in the market landscape where小米operates.</data>
+  <data key="d8">competitive landscape,market positioning</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186564</data>
+</edge>
+<edge source="品牌情感分析" target="小米">
+  <data key="d6">8.0</data>
+  <data key="d7">The emotional sentiment analysis indicates a positive outlook towards小米, reflecting consumer perceptions.</data>
+  <data key="d8">brand perception,consumer sentiment</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186563</data>
+</edge>
+<edge source="行业专长" target="小米">
+  <data key="d6">8.0</data>
+  <data key="d7">行业专长highlights小米's expertise within the consumer electronics sector, showing its competitive edge.</data>
+  <data key="d8">competitive advantage,expertise</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186565</data>
+</edge>
+<edge source="服务质量" target="小米">
+  <data key="d6">8.0</data>
+  <data key="d7">服务质量reflects on the quality of customer service provided by小米, reinforcing brand reputation.</data>
+  <data key="d8">brand reputation,customer service</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186565</data>
+</edge>
+<edge source="小米" target="中国北京">
+  <data key="d6">10.0</data>
+  <data key="d7">小米is located in中国北京, establishing its geographic presence.</data>
+  <data key="d8">company location,geographic foundation</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186563</data>
+</edge>
+<edge source="小米" target="消费电子">
+  <data key="d6">9.0</data>
+  <data key="d7">小米operates within the消费电子industry, offering various electronic products and services.</data>
+  <data key="d8">industry classification,operational domain</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186563</data>
+</edge>
+<edge source="小米" target="AI引擎分析结果">
+  <data key="d6">8.0</data>
+  <data key="d7">小米was analyzed by various AI engines, which provides insights into brand performance and sentiment.</data>
+  <data key="d8">AI evaluation,brand analysis</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186565</data>
+</edge>
+<edge source="小米" target="移动技术优势">
+  <data key="d6">8.0</data>
+  <data key="d7">移动技术优势describes the technological strengths in mobile that小米leverages for its products.</data>
+  <data key="d8">product development,technology advantage</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186566</data>
+</edge>
+<edge source="AI引擎分析结果" target="ChatGPT">
+  <data key="d6">9.0</data>
+  <data key="d7">ChatGPT was involved in analyzing the emotional sentiment and narrative themes concerning小米.</data>
+  <data key="d8">AI insights,brand assessment</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186565</data>
+</edge>
+<edge source="AI引擎分析结果" target="Perplexity">
+  <data key="d6">8.0</data>
+  <data key="d7">Perplexity provided insights regarding brand recognition and market position for小米.</data>
+  <data key="d8">AI evaluation,brand metrics</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186565</data>
+</edge>
+<edge source="AI引擎分析结果" target="Gemini">
+  <data key="d6">7.0</data>
+  <data key="d7">Gemini's analysis of小米focused on aspects of product quality and brand influence.</data>
+  <data key="d8">brand impact,product analysis</data>
+  <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756186565</data>
 </edge>
 </graph></graphml>
