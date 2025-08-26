@@ -169,7 +169,7 @@ const Footer = () => {
         <div className="container mx-auto px-6 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-slate-400 text-sm mb-4 md:mb-0">
-              © 2025 品牌AI分析工具. 保留所有权利.
+              © 2025 AGI2B 品牌AI分析专家. 保留所有权利.
             </div>
             
             {/* Social Links */}
