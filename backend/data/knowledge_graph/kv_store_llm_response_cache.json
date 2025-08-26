@@ -280,5 +280,49 @@
     "create_time": 1756186591,
     "update_time": 1756186591,
     "_id": "global:query:b77fa4633b6d5ed71b3b42667a59a962"
+  },
+  "local:keywords:d24d567a814573df13b9d787a54bb9b7": {
+    "return": "{\"high_level_keywords\": [\"\\u6218\\u7565\\u53d1\\u5c55\\u5efa\\u8bae\", \"\\u5e02\\u573a\\u673a\\u4f1a\\u5206\\u6790\", \"\\u5c0f\\u7c73\"], \"low_level_keywords\": [\"\\u4ea7\\u54c1\\u5b9a\\u4f4d\", \"\\u7ade\\u4e89\\u5206\\u6790\", \"\\u5e02\\u573a\\u8d8b\\u52bf\", \"\\u6d88\\u8d39\\u8005\\u9700\\u6c42\", \"\\u589e\\u957f\\u6f5c\\u529b\"]}",
+    "cache_type": "keywords",
+    "chunk_id": null,
+    "original_prompt": "为小米提供战略发展建议和市场机会分析",
+    "queryparam": {
+      "mode": "local",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756186593,
+    "update_time": 1756186593,
+    "_id": "local:keywords:d24d567a814573df13b9d787a54bb9b7"
+  },
+  "local:query:3c349d74a6102906bc5e2c00df8bd52d": {
+    "return": "## 战略发展建议\n\n1. **巩固行业领导地位**: 小米应继续 invest in innovation to enhance its product offerings, particularly in the smart home and smartphone segments. Maintaining its reputation for high-quality smart hardware will reinforce its position as a market leader.\n\n2. **探索新兴市场机会**: Expand operations into emerging markets to capitalize on growing consumer bases, particularly in regions where disposable income is on the rise. Tailoring products to meet local preferences can enhance market penetration.\n\n3. **提升品牌国际化水平**: Focus on increasing brand awareness globally to attract a broader customer base. This could include strategic partnerships or marketing campaigns to highlight Xiaomi's technological innovations and competitive strengths.\n\n4. **考虑拓展国际市场**: Evaluate and consider international expansion to strengthen its global footprint. By assessing markets that match its product offerings, Xiaomi can diversify its revenue streams and reduce dependency on domestic sales.\n\n## 市场机会分析\n\n- **产品质量和服务质量**: 小米在消费者电子行业内拥有较强的竞争优势，主要体现在产品质量和客户服务方面。继续提升产品质量和服务水平，有助于建立良好的品牌口碑。\n\n- **移动技术优势**: 随着移动技术的不断进步，小米可以利用其在移动技术的优势，进一步开发智能设备和个性化产品，以满足不同消费者的需求。\n\n- **积极的品牌情感分析**: 根据品牌情感分析，小米的整体情感倾向为积极，情感评分为3.7。这表明消费者对小米的认可度高，品牌影响力稳定，为进一步挖掘市场机会提供良好的基础。\n\n- **竞争环境**: 小米在面对竞争对手A（评分78，领导者）、竞争对手B（评分70，挑战者）和竞争对手C（评分65，利基玩家）时，应定期分析竞争对手的动态，及时调整市场策略，以保持竞争优势。\n\n通过以上建议和分析，小米能够有效应对市场挑战，发掘新的商业机会，持续保持其在消费者电子行业内的强势地位。\n\n## 参考文献\n- [KG] 小姐\n- [KG] 消费电子 - 小米\n- [KG] 服务质量 - 小米\n- [DC] unknown_source\n- [DC] unknown_source",
+    "cache_type": "query",
+    "chunk_id": null,
+    "original_prompt": "为小米提供战略发展建议和市场机会分析",
+    "queryparam": {
+      "mode": "local",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756186605,
+    "update_time": 1756186605,
+    "_id": "local:query:3c349d74a6102906bc5e2c00df8bd52d"
   }
 }
