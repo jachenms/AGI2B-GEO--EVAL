@@ -14,10 +14,10 @@
 <graph edgedefault="undirected"><node id="苹果公司">
   <data key="d0">苹果公司</data>
   <data key="d1">organization</data>
-  <data key="d2">苹果公司是一家位于美国加利福尼亚州的消费电子公司，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">苹果公司是一家位于中国的科技互联网公司，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods，具有科技创新领导者的品牌原型和领导者的竞争地位。&lt;SEP&gt;苹果公司是一家位于美国加利福尼亚州的消费电子公司，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186446</data>
+  <data key="d5">1756187539</data>
 </node>
 <node id="美国加利福尼亚州">
   <data key="d0">美国加利福尼亚州</data>
@@ -142,10 +142,10 @@
 <node id="小米">
   <data key="d0">小米</data>
   <data key="d1">organization</data>
-  <data key="d2">小米is a consumer electronics company based in Beijing, China, known for its innovative smart hardware and product offerings, such as smartphones and smart home devices.</data>
-  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d2">小米is a consumer electronics company based in Beijing, China, known for its innovative smart hardware and product offerings, such as smartphones and smart home devices.&lt;SEP&gt;小米是一家评分为72的公司，市场地位为挑战者，显示出其在智能设备市场的竞争力。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186561</data>
+  <data key="d5">1756187540</data>
 </node>
 <node id="中国北京">
   <data key="d0">中国北京</data>
@@ -210,6 +210,102 @@
   <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53</data>
   <data key="d4">unknown_source</data>
   <data key="d5">1756186562</data>
+</node>
+<node id="中国">
+  <data key="d0">中国</data>
+  <data key="d1">geo</data>
+  <data key="d2">中国是苹果公司的所在地区，市场潜力巨大。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187539</data>
+</node>
+<node id="科技互联网">
+  <data key="d0">科技互联网</data>
+  <data key="d1">category</data>
+  <data key="d2">科技互联网是苹果公司的行业分类，表明其市场的技术背景和业务范围。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187539</data>
+</node>
+<node id="iPhone">
+  <data key="d0">iPhone</data>
+  <data key="d1">category</data>
+  <data key="d2">iPhone是苹果公司的一款主要产品，代表其在智能手机市场的领导地位。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187539</data>
+</node>
+<node id="iPad">
+  <data key="d0">iPad</data>
+  <data key="d1">category</data>
+  <data key="d2">iPad是苹果公司另一款主要产品，在平板电脑市场中占有重要份额。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187539</data>
+</node>
+<node id="Mac">
+  <data key="d0">Mac</data>
+  <data key="d1">category</data>
+  <data key="d2">Mac是苹果公司生产的个人计算机系列产品，强调其在计算机市场的影响力。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187539</data>
+</node>
+<node id="Apple Watch">
+  <data key="d0">Apple Watch</data>
+  <data key="d1">category</data>
+  <data key="d2">Apple Watch是苹果公司推出的智能手表产品，体现了其在可穿戴设备领域的创新。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187539</data>
+</node>
+<node id="AirPods">
+  <data key="d0">AirPods</data>
+  <data key="d1">category</data>
+  <data key="d2">AirPods是苹果公司的无线耳机，突显了其在音频产品的技术领先。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187539</data>
+</node>
+<node id="品牌分析知识图谱">
+  <data key="d0">品牌分析知识图谱</data>
+  <data key="d1">event</data>
+  <data key="d2">品牌分析知识图谱是一项对苹果公司品牌进行综合评估和分析的研究活动。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187539</data>
+</node>
+<node id="华为">
+  <data key="d0">华为</data>
+  <data key="d1">organization</data>
+  <data key="d2">华为是一家评分为85的科技公司，在市场上被视为领导者，显示出其在技术和品牌方面的竞争力。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187539</data>
+</node>
+<node id="腾讯">
+  <data key="d0">腾讯</data>
+  <data key="d1">organization</data>
+  <data key="d2">腾讯是一家评分为82的科技公司，地位为领导者，表明其在数字领域的强大存在。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187540</data>
+</node>
+<node id="阿里巴巴">
+  <data key="d0">阿里巴巴</data>
+  <data key="d1">organization</data>
+  <data key="d2">阿里巴巴是一家评分为80的公司，其市场地位为领导者，展现出在电子商务领域的影响力。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187540</data>
+</node>
+<node id="百度">
+  <data key="d0">百度</data>
+  <data key="d1">organization</data>
+  <data key="d2">百度是一家评分为76的科技公司，其市场地位为挑战者，暗示在搜索引擎市场面临竞争。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756187540</data>
 </node>
 <edge source="苹果公司" target="美国加利福尼亚州">
   <data key="d6">8.0</data>
@@ -299,6 +395,86 @@
   <data key="d10">unknown_source</data>
   <data key="d11">1756186450</data>
 </edge>
+<edge source="苹果公司" target="中国">
+  <data key="d6">9.0</data>
+  <data key="d7">苹果公司位于中国，表明其在这一市场的布局和发展。</data>
+  <data key="d8">location</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187541</data>
+</edge>
+<edge source="苹果公司" target="科技互联网">
+  <data key="d6">8.0</data>
+  <data key="d7">苹果公司在科技互联网行业中运营，其产品和服务与该行业紧密相关。</data>
+  <data key="d8">industry</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187541</data>
+</edge>
+<edge source="苹果公司" target="iPhone">
+  <data key="d6">10.0</data>
+  <data key="d7">iPhone作为苹果公司的主要产品之一，直接影响公司的市场表现和声誉。</data>
+  <data key="d8">product impact</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187542</data>
+</edge>
+<edge source="苹果公司" target="iPad">
+  <data key="d6">9.0</data>
+  <data key="d7">iPad是苹果公司的另一重要产品，对其市场领导地位起着关键作用。</data>
+  <data key="d8">product impact</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187542</data>
+</edge>
+<edge source="苹果公司" target="Mac">
+  <data key="d6">8.0</data>
+  <data key="d7">Mac系列产品是苹果公司的重要组成部分，增强了其在计算机市场的竞争力。</data>
+  <data key="d8">product impact</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187542</data>
+</edge>
+<edge source="苹果公司" target="Apple Watch">
+  <data key="d6">8.0</data>
+  <data key="d7">Apple Watch是苹果公司在智能手表领域推动创新的重要产品。</data>
+  <data key="d8">product innovation</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187543</data>
+</edge>
+<edge source="苹果公司" target="AirPods">
+  <data key="d6">8.0</data>
+  <data key="d7">AirPods体现了苹果公司在音频产品领域的技术领先地位。</data>
+  <data key="d8">product innovation</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187543</data>
+</edge>
+<edge source="苹果公司" target="华为">
+  <data key="d6">9.0</data>
+  <data key="d7">苹果公司和华为在科技领域中存在直接竞争关系，都被认为是市场领导者。</data>
+  <data key="d8">industry competition</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187543</data>
+</edge>
+<edge source="苹果公司" target="腾讯">
+  <data key="d6">8.0</data>
+  <data key="d7">苹果公司与腾讯在科技产品和服务上存在竞争关系，两者在市场中相互影响。</data>
+  <data key="d8">industry competition</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187544</data>
+</edge>
+<edge source="苹果公司" target="阿里巴巴">
+  <data key="d6">8.0</data>
+  <data key="d7">苹果公司与阿里巴巴在各自的市场中竞争，尤其是在数字和科技领域。</data>
+  <data key="d8">industry competition</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187544</data>
+</edge>
 <edge source="竞争对手A" target="小米">
   <data key="d6">7.0</data>
   <data key="d7">竞争对手A is a competing entity against小米, rated higher indicating a market competitive relationship.</data>
@@ -379,6 +555,14 @@
   <data key="d10">unknown_source</data>
   <data key="d11">1756186566</data>
 </edge>
+<edge source="小米" target="百度">
+  <data key="d6">7.0</data>
+  <data key="d7">百度与小米在市场上存在挑战者与竞争者的关系，显示出技术与市场份额的争夺。</data>
+  <data key="d8">industry competition</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187543</data>
+</edge>
 <edge source="AI引擎分析结果" target="ChatGPT">
   <data key="d6">9.0</data>
   <data key="d7">ChatGPT was involved in analyzing the emotional sentiment and narrative themes concerning小米.</data>
@@ -402,5 +586,21 @@
   <data key="d9">chunk-b4d412b6587a7c85c8100d771b876a53</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756186565</data>
+</edge>
+<edge source="华为" target="腾讯">
+  <data key="d6">9.0</data>
+  <data key="d7">华为和腾讯是市場上的竞争对手，各自拥有强大技术实力和品牌影响力。</data>
+  <data key="d8">industry competition</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187544</data>
+</edge>
+<edge source="华为" target="阿里巴巴">
+  <data key="d6">8.0</data>
+  <data key="d7">华为与阿里巴巴在市场上存在竞争关系，突出各自的产品和技术实力。</data>
+  <data key="d8">industry competition</data>
+  <data key="d9">chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756187545</data>
 </edge>
 </graph></graphml>

@@ -45,5 +45,27 @@
     "create_time": 1756186566,
     "update_time": 1756186566,
     "_id": "doc-b4d412b6587a7c85c8100d771b876a53"
+  },
+  "doc-90f928d01b5308ecb2095205ff468876": {
+    "entity_names": [
+      "iPhone",
+      "小米",
+      "苹果公司",
+      "阿里巴巴",
+      "华为",
+      "中国",
+      "百度",
+      "Apple Watch",
+      "品牌分析知识图谱",
+      "AirPods",
+      "Mac",
+      "科技互联网",
+      "腾讯",
+      "iPad"
+    ],
+    "count": 14,
+    "create_time": 1756187545,
+    "update_time": 1756187545,
+    "_id": "doc-90f928d01b5308ecb2095205ff468876"
   }
 }
