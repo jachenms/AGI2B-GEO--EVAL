@@ -87,10 +87,6 @@ const Footer = () => {
                 <Phone className="h-4 w-4 mr-2" />
                 微信：jachenms
               </div>
-              <div className="flex items-center">
-                <MapPin className="h-4 w-4 mr-2" />
-                北京市朝阳区建国门外大街1号
-              </div>
             </div>
           </div>
 
