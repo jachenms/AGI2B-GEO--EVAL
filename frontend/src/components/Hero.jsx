@@ -65,9 +65,9 @@ const Hero = ({ onAnalyze, isAnalyzing }) => {
           <div className="space-y-8">
             <div className="space-y-6">
               <h1 className="text-5xl lg:text-6xl font-bold text-white leading-tight">
-                AI引擎优化
+                AGI2B 品牌AI
                 <span className="bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-                  分析工具
+                  分析专家
                 </span>
               </h1>
               <p className="text-xl text-slate-300 leading-relaxed">
