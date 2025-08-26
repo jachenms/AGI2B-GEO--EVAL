@@ -38,42 +38,42 @@
 <node id="市场重要参与者">
   <data key="d0">市场重要参与者</data>
   <data key="d1">category</data>
-  <data key="d2">市场重要参与者是微软的品牌原型，反映其在行业中的重要地位。&lt;SEP&gt;市场重要参与者是苹果公司的品牌原型，体现其在行业中的关键角色。</data>
-  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">市场重要参与者是微软的品牌原型，反映其在行业中的重要地位。&lt;SEP&gt;市场重要参与者是苹果公司的品牌原型，体现其在行业中的关键角色。&lt;SEP&gt;市场重要参与者是微软的品牌原型，表明其在行业中的重要性。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191854</data>
+  <data key="d5">1756192153</data>
 </node>
 <node id="挑战者">
   <data key="d0">挑战者</data>
   <data key="d1">category</data>
-  <data key="d2">挑战者是苹果公司的竞争地位，表示其在市场中与其他主要品牌竞争。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">挑战者是微软在竞争地位的描述，表明其在与其他公司竞争中的角色。&lt;SEP&gt;挑战者是苹果公司的竞争地位，表示其在市场中与其他主要品牌竞争。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186446</data>
+  <data key="d5">1756192153</data>
 </node>
 <node id="竞争对手A">
   <data key="d0">竞争对手A</data>
-  <data key="d1">organization</data>
-  <data key="d2">竞争对手A is a prominent competitor in the technology market, recognized for its strong leadership position against major brands such as 小米 and 苹果公司. It has consistently scored ratings of 76, 78, and 79, which affirm its status as a market leader. Although there have been instances where it received a lower rating of 70, these variations do not diminish its overall influence and competitiveness within the industry. In summary, 竞争对手A is classified as a market leader, maintaining its stronghold among competitors, including 神州数码.&lt;SEP&gt;竞争对手A在评分中为79，属于市场领导者地位，是微软的主要竞争对手之一。</data>
-  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d1">person</data>
+  <data key="d2">竞争对手A is a prominent competitor in the technology market, recognized for its strong leadership position against major brands such as 小米 and 苹果公司. It has consistently scored ratings of 76, 78, and 79, which affirm its status as a market leader. Although there have been instances where it received a lower rating of 70, these variations do not diminish its overall influence and competitiveness within the industry. In summary, 竞争对手A is classified as a market leader, maintaining its stronghold among competitors, including 神州数码.&lt;SEP&gt;竞争对手A在评分中为79，属于市场领导者地位，是微软的主要竞争对手之一。&lt;SEP&gt;竞争对手A的评分为79，是市场中的领导者。</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191854</data>
+  <data key="d5">1756192153</data>
 </node>
 <node id="竞争对手B">
   <data key="d0">竞争对手B</data>
-  <data key="d1">organization</data>
-  <data key="d2">竞争对手B is a recognized challenger in the market, maintaining a notable presence among its peers. It has been rated with scores of 68, 70, 71, and 62 in various evaluations, reflecting its competitive stance against established brands such as Xiaomi, Apple, and 神州数码. Despite the variations in its ratings, 竞争对手B is consistently classified as a challenger, indicating its robust role in competing within the industry. Overall, 竞争对手B is a prominent competitor, continually striving to distinguish itself in a competitive landscape.&lt;SEP&gt;竞争对手B的评分为71，处于挑战者地位，是微软的一个竞争对手。</data>
-  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d1">person</data>
+  <data key="d2">竞争对手B is a recognized challenger in the market, maintaining a notable presence among its peers. It has been rated with scores of 68, 70, 71, and 62 in various evaluations, reflecting its competitive stance against established brands such as Xiaomi, Apple, and 神州数码. Despite the variations in its ratings, 竞争对手B is consistently classified as a challenger, indicating its robust role in competing within the industry. Overall, 竞争对手B is a prominent competitor, continually striving to distinguish itself in a competitive landscape.&lt;SEP&gt;竞争对手B的评分为71，处于挑战者地位，是微软的一个竞争对手。&lt;SEP&gt;竞争对手B的评分为71，地位为挑战者。</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191854</data>
+  <data key="d5">1756192154</data>
 </node>
 <node id="竞争对手C">
   <data key="d0">竞争对手C</data>
-  <data key="d1">organization</data>
-  <data key="d2">竞争对手C is a competitor in the market, consistently identified as a niche player. The entity has various ratings reported, including scores of 63, 65, 66, and 57, highlighting some discrepancies among the descriptions. However, it is generally accepted that 竞争对手C maintains a specialized market position that allows it to compete against larger companies such as 小米 and 苹果公司, as well as 神州数码. Overall, 竞争对手C is recognized for its unique positioning within the competitive landscape, specializing in a specific segment of the market.&lt;SEP&gt;竞争对手C的评分为66，属于利基玩家地位，表明其在市场中的特定定位。</data>
-  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d1">person</data>
+  <data key="d2">竞争对手C is a competitor in the market, consistently identified as a niche player. The entity has various ratings reported, including scores of 63, 65, 66, and 57, highlighting some discrepancies among the descriptions. However, it is generally accepted that 竞争对手C maintains a specialized market position that allows it to compete against larger companies such as 小米 and 苹果公司, as well as 神州数码. Overall, 竞争对手C is recognized for its unique positioning within the competitive landscape, specializing in a specific segment of the market.&lt;SEP&gt;竞争对手C的评分为66，属于利基玩家地位，表明其在市场中的特定定位。&lt;SEP&gt;竞争对手C的评分为66，地位为利基玩家。</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191854</data>
+  <data key="d5">1756192154</data>
 </node>
 <node id="品牌情感分析">
   <data key="d0">品牌情感分析</data>
@@ -407,11 +407,11 @@ In addition, Huawei is identified as a strong competitor to Tencent and Baidu, b
 </node>
 <node id="AI技术创新">
   <data key="d0">AI技术创新</data>
-  <data key="d1">category</data>
-  <data key="d2">AI技术创新encompasses innovations in artificial intelligence technologies that enhance service delivery and competitiveness.&lt;SEP&gt;AI技术创新is a narrative theme highlighted in the brand analysis, representing Tencent's focus on innovation in artificial intelligence technology.&lt;SEP&gt;AI技术创新是微软在叙事主题中提到的关键领域，代表其技术方面的努力和发展。</data>
-  <data key="d3">chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
+  <data key="d1">event</data>
+  <data key="d2">AI技术创新 encompasses innovations in artificial intelligence technologies that enhance service delivery and competitiveness. This theme is prominently highlighted in the brand analysis of Tencent, reflecting its commitment to advancing artificial intelligence technology. Additionally, AI技术创新 is also identified as a key thematic focus for Microsoft, showcasing the company's dedication to technological advancements in the field of artificial intelligence. Both Tencent and Microsoft emphasize the importance of AI技术创新 in their narratives, underlining their efforts and developments in this critical area.</data>
+  <data key="d3">chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191854</data>
+  <data key="d5">1756192156</data>
 </node>
 <node id="品牌知名度">
   <data key="d0">品牌知名度</data>
@@ -462,10 +462,10 @@ For 百度, 云服务 represents a significant part of its main products and ser
 
 微软, on the other hand, identifies 云服务 as a crucial business segment that encompasses a variety of online services, including storage and computing resources. This highlights Microsoft's commitment to providing extensive cloud computing solutions, making it a major player in the industry.
 
-Together, these companies illustrate the diverse landscape of cloud services, showcasing how 云服务 plays a pivotal role in their respective portfolios and the broader technology market.</data>
-  <data key="d3">chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c</data>
+Together, these companies illustrate the diverse landscape of cloud services, showcasing how 云服务 plays a pivotal role in their respective portfolios and the broader technology market.&lt;SEP&gt;云服务指微软提供的一系列基于云计算的服务，满足多种业务需求。</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191858</data>
+  <data key="d5">1756192154</data>
 </node>
 <node id="通信网络">
   <data key="d0">通信网络</data>
@@ -662,26 +662,26 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
 <node id="市场声量">
   <data key="d0">市场声量</data>
   <data key="d1">category</data>
-  <data key="d2">市场声量represents a score of 85% reflecting the brand's market presence and visibility.</data>
-  <data key="d3">chunk-175ea0a2d77075b70a7c242a8be8b60c</data>
+  <data key="d2">市场声量represents a score of 85% reflecting the brand's market presence and visibility.&lt;SEP&gt;市场声量为74%，反映了微软在市场中的影响力。</data>
+  <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756190285</data>
+  <data key="d5">1756192153</data>
 </node>
 <node id="微软">
   <data key="d0">微软</data>
   <data key="d1">organization</data>
-  <data key="d2">微软is a leading tech company based in North America known for its innovative products and services including 365 OA, CRM, and cloud services.&lt;SEP&gt;微软是一个位于北美的科技互联网公司，主要产品包括365 OA、CRM和云服务，行业分类为科技创新领导者。&lt;SEP&gt;微软是位于北美的一家主要参与者公司，提供365 CRM、云服务和大模型等产品，整体评分为74分。</data>
-  <data key="d3">chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+  <data key="d2">微软 is a leading technology company based in North America, recognized for its innovative products and services. The company specializes in a range of offerings, including 365 Office Automation (OA), Customer Relationship Management (CRM) systems, cloud services, and large-scale models. Throughout the descriptions, it is emphasized that 微软 is categorized as a leader in technological innovation within the industry. Additionally, the company's overall performance has been rated quite favorably, with a score of 74. This comprehensive summary encapsulates 微软's position as a major player in the tech sector, highlighting its commitment to providing advanced technological solutions.</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191854</data>
+  <data key="d5">1756192156</data>
 </node>
 <node id="北美">
   <data key="d0">北美</data>
   <data key="d1">geo</data>
-  <data key="d2">北美is the geographical region where微软is located.&lt;SEP&gt;北美是微软的总部地区，提供了公司发展的地理基础。&lt;SEP&gt;北美是微软的所在地区，主要市场之一。</data>
-  <data key="d3">chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+  <data key="d2">North America is the geographical region where Microsoft is located, serving as the company's headquarters. This region provides a critical geographical foundation for Microsoft's development and is one of its primary markets.</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191854</data>
+  <data key="d5">1756192155</data>
 </node>
 <node id="365 OA">
   <data key="d0">365 OA</data>
@@ -693,11 +693,11 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
 </node>
 <node id="CRM">
   <data key="d0">CRM</data>
-  <data key="d1">product</data>
-  <data key="d2">CRM是微软的一项客户关系管理软件，帮助企业管理与客户的互动和关系。</data>
-  <data key="d3">chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+  <data key="d1">category</data>
+  <data key="d2">CRM是微软提供的一种客户关系管理系统，帮助企业管理客户交互和数据。&lt;SEP&gt;CRM是微软的一项客户关系管理软件，帮助企业管理与客户的互动和关系。</data>
+  <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191617</data>
+  <data key="d5">1756192154</data>
 </node>
 <node id="叙事主题">
   <data key="d0">叙事主题</data>
@@ -710,10 +710,10 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
 <node id="大模型">
   <data key="d0">大模型</data>
   <data key="d1">category</data>
-  <data key="d2">大模型是微软所提供的一种产品，涉及大型机器学习模型的应用。</data>
-  <data key="d3">chunk-079eacdd800369296c65268dd5129b90</data>
+  <data key="d2">大模型是微软在人工智能领域推出的一种先进的模型，用于处理复杂计算任务。&lt;SEP&gt;大模型是微软所提供的一种产品，涉及大型机器学习模型的应用。</data>
+  <data key="d3">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191854</data>
+  <data key="d5">1756192154</data>
 </node>
 <node id="其他">
   <data key="d0">其他</data>
@@ -746,6 +746,22 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d3">chunk-079eacdd800369296c65268dd5129b90</data>
   <data key="d4">unknown_source</data>
   <data key="d5">1756191854</data>
+</node>
+<node id="品牌认知">
+  <data key="d0">品牌认知</data>
+  <data key="d1">event</data>
+  <data key="d2">品牌认知是微软在市场中的一项叙事主题，指其知名度和影响力。</data>
+  <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756192153</data>
+</node>
+<node id="365办公">
+  <data key="d0">365办公</data>
+  <data key="d1">category</data>
+  <data key="d2">365办公是微软提供的办公软件产品，涵盖办公自动化的多种需求。</data>
+  <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756192154</data>
 </node>
 <edge source="苹果公司" target="美国加利福尼亚州">
   <data key="d6">8.0</data>
@@ -1019,6 +1035,14 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d10">unknown_source</data>
   <data key="d11">1756191858</data>
 </edge>
+<edge source="挑战者" target="微软">
+  <data key="d6">7.0</data>
+  <data key="d7">微软的市场地位被描述为挑战者，表明其在业务竞争中的角色。</data>
+  <data key="d8">公司角色,竞争地位</data>
+  <data key="d9">chunk-157e7723203902ce2cb1e25b76c0cf71</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192158</data>
+</edge>
 <edge source="竞争对手A" target="小米">
   <data key="d6">7.0</data>
   <data key="d7">竞争对手A is a competing entity against小米, rated higher indicating a market competitive relationship.</data>
@@ -1060,12 +1084,12 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d11">1756190049</data>
 </edge>
 <edge source="竞争对手A" target="微软">
-  <data key="d6">7.0</data>
-  <data key="d7">竞争对手A与微软在市场中直接竞争，两者的角色定位不同，影响市场动态。</data>
-  <data key="d8">competition,market dynamics</data>
-  <data key="d9">chunk-079eacdd800369296c65268dd5129b90</data>
+  <data key="d6">15.0</data>
+  <data key="d7">竞争对手A与微软在市场中具有直接竞争关系，评分高于微软。&lt;SEP&gt;竞争对手A与微软在市场中直接竞争，两者的角色定位不同，影响市场动态。</data>
+  <data key="d8">competition,market dynamics,同行业,市场竞争</data>
+  <data key="d9">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191859</data>
+  <data key="d11">1756192159</data>
 </edge>
 <edge source="竞争对手B" target="小米">
   <data key="d6">6.0</data>
@@ -1108,12 +1132,12 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d11">1756190049</data>
 </edge>
 <edge source="竞争对手B" target="微软">
-  <data key="d6">6.0</data>
-  <data key="d7">竞争对手B评级为挑战者，显示其与微软的直接竞争关系。</data>
-  <data key="d8">challengers,competition</data>
-  <data key="d9">chunk-079eacdd800369296c65268dd5129b90</data>
+  <data key="d6">13.0</data>
+  <data key="d7">竞争对手B的评分与微软相近，构成了对微软的直接挑战。&lt;SEP&gt;竞争对手B评级为挑战者，显示其与微软的直接竞争关系。</data>
+  <data key="d8">challengers,competition,同行业,市场竞争</data>
+  <data key="d9">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191860</data>
+  <data key="d11">1756192159</data>
 </edge>
 <edge source="竞争对手C" target="小米">
   <data key="d6">5.0</data>
@@ -1156,12 +1180,12 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d11">1756190049</data>
 </edge>
 <edge source="竞争对手C" target="微软">
-  <data key="d6">5.0</data>
-  <data key="d7">竞争对手C虽然是利基玩家，但仍与微软存在竞争关系。</data>
-  <data key="d8">competition,market positioning</data>
-  <data key="d9">chunk-079eacdd800369296c65268dd5129b90</data>
+  <data key="d6">11.0</data>
+  <data key="d7">竞争对手C的地位相对较低，与微软构成间接竞争关系。&lt;SEP&gt;竞争对手C虽然是利基玩家，但仍与微软存在竞争关系。</data>
+  <data key="d8">competition,market positioning,市场竞争,竞争者</data>
+  <data key="d9">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191860</data>
+  <data key="d11">1756192159</data>
 </edge>
 <edge source="品牌情感分析" target="小米">
   <data key="d6">8.0</data>
@@ -1772,12 +1796,12 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d11">1756188169</data>
 </edge>
 <edge source="AI技术创新" target="微软">
-  <data key="d6">9.0</data>
-  <data key="d7">AI技术创新是微软的重要叙事主题，突显其在技术创新领域的努力。</data>
-  <data key="d8">innovation focus,technology development</data>
-  <data key="d9">chunk-079eacdd800369296c65268dd5129b90</data>
+  <data key="d6">18.0</data>
+  <data key="d7">AI技术创新是微软的重要叙事主题，突显其在技术创新领域的努力。&lt;SEP&gt;微软在AI技术创新方面的叙事主题显示其在技术行业的领先地位。</data>
+  <data key="d8">innovation focus,technology development,技术创新,行业领导</data>
+  <data key="d9">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191859</data>
+  <data key="d11">1756192159</data>
 </edge>
 <edge source="情感评分" target="市场表现">
   <data key="d6">9.0</data>
@@ -1796,12 +1820,12 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d11">1756190203</data>
 </edge>
 <edge source="云服务" target="微软">
-  <data key="d6">17.0</data>
-  <data key="d7">云服务是微软核心产品之一，直接影响其市场竞争力。&lt;SEP&gt;云服务是微软的核心业务之一，强调了公司在云计算领域的领导地位。</data>
-  <data key="d8">cloud computing,market competitiveness,product,product offering</data>
-  <data key="d9">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+  <data key="d6">25.0</data>
+  <data key="d7">云服务是微软核心产品之一，直接影响其市场竞争力。&lt;SEP&gt;云服务是微软的核心业务之一，强调了公司在云计算领域的领导地位。&lt;SEP&gt;微软的云服务为企业提供灵活的解决方案，以支持现代化的运营模式。</data>
+  <data key="d8">cloud computing,market competitiveness,product,product offering,云计算,企业支持</data>
+  <data key="d9">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191860</data>
+  <data key="d11">1756192160</data>
 </edge>
 <edge source="汉得信息" target="上海">
   <data key="d6">10.0</data>
@@ -1907,13 +1931,21 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d10">unknown_source</data>
   <data key="d11">1756190203</data>
 </edge>
-<edge source="微软" target="北美">
-  <data key="d6">28.0</data>
-  <data key="d7">微软is located in北美, establishing its geographical context.&lt;SEP&gt;微软总部位于北美，这一地理位置为公司的运营和发展提供支持。&lt;SEP&gt;微软的总部位于北美，表明其主要市场和运营基地。</data>
-  <data key="d8">corporate presence,headquarters,location,organization base</data>
-  <data key="d9">chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+<edge source="市场声量" target="微软">
+  <data key="d6">8.0</data>
+  <data key="d7">微软的市场声量为74%，反映其在市场中的表现和影响力。</data>
+  <data key="d8">公司表现,市场影响</data>
+  <data key="d9">chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191858</data>
+  <data key="d11">1756192158</data>
+</edge>
+<edge source="微软" target="北美">
+  <data key="d6">37.0</data>
+  <data key="d7">Microsoft is headquartered in North America, which establishes its geographical context and serves as the primary market and operational base for the company. This location plays a crucial role in supporting Microsoft’s operations and development.</data>
+  <data key="d8">corporate presence,headquarters,location,organization base,公司位置,地理关系</data>
+  <data key="d9">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192158</data>
 </edge>
 <edge source="微软" target="365 OA">
   <data key="d6">8.0</data>
@@ -1924,20 +1956,20 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d11">1756191622</data>
 </edge>
 <edge source="微软" target="CRM">
-  <data key="d6">8.0</data>
-  <data key="d7">CRM是微软的一项产品，显示了公司在客户关系管理方面的影响力。</data>
-  <data key="d8">customer management,product</data>
-  <data key="d9">chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+  <data key="d6">15.0</data>
+  <data key="d7">CRM是微软的一项产品，显示了公司在客户关系管理方面的影响力。&lt;SEP&gt;微软的CRM产品作为客户关系管理的解决方案，有助于企业提升客户满意度。</data>
+  <data key="d8">customer management,product,产品提供,客户管理</data>
+  <data key="d9">chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191623</data>
+  <data key="d11">1756192160</data>
 </edge>
 <edge source="微软" target="大模型">
-  <data key="d6">9.0</data>
-  <data key="d7">大模型是微软技术发展的关键组成部分，表现其在AI领域的应用。</data>
-  <data key="d8">product feature,technology innovation</data>
-  <data key="d9">chunk-079eacdd800369296c65268dd5129b90</data>
+  <data key="d6">18.0</data>
+  <data key="d7">大模型是微软在AI技术领域的重要产品，表明其技术实力和创新能力。&lt;SEP&gt;大模型是微软技术发展的关键组成部分，表现其在AI领域的应用。</data>
+  <data key="d8">AI发展,product feature,technology innovation,技术创新</data>
+  <data key="d9">chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756191861</data>
+  <data key="d11">1756192161</data>
 </edge>
 <edge source="微软" target="其他">
   <data key="d6">7.0</data>
@@ -1970,5 +2002,13 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d9">chunk-079eacdd800369296c65268dd5129b90</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756191862</data>
+</edge>
+<edge source="微软" target="365办公">
+  <data key="d6">8.0</data>
+  <data key="d7">微软提供365办公作为其主要产品之一，满足市场对办公自动化的需求。</data>
+  <data key="d8">产品提供,市场需求</data>
+  <data key="d9">chunk-157e7723203902ce2cb1e25b76c0cf71</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756192160</data>
 </edge>
 </graph></graphml>
