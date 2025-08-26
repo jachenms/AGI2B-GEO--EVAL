@@ -114,7 +114,7 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport, onOptimization
 
         {/* Detailed Analysis Tabs */}
         <Tabs value={activeTab} onValueChange={setActiveTab} className="space-y-6">
-          <TabsList className="grid w-full grid-cols-4 bg-white shadow-lg rounded-lg p-1">
+          <TabsList className="grid w-full grid-cols-5 bg-white shadow-lg rounded-lg p-1">
             <TabsTrigger value="overview" className="flex items-center space-x-2">
               <BarChart3 className="h-4 w-4" />
               <span>总览</span>
@@ -126,6 +126,10 @@ const Results = ({ analysisData, onNewAnalysis, onDownloadReport, onOptimization
             <TabsTrigger value="competition" className="flex items-center space-x-2">
               <Users className="h-4 w-4" />
               <span>竞争分析</span>
+            </TabsTrigger>
+            <TabsTrigger value="knowledge-graph" className="flex items-center space-x-2">
+              <Network className="h-4 w-4" />
+              <span>知识图谱</span>
             </TabsTrigger>
             <TabsTrigger value="recommendations" className="flex items-center space-x-2">
               <Target className="h-4 w-4" />
