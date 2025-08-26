@@ -47,7 +47,7 @@ const Hero = ({ onAnalyze, isAnalyzing }) => {
               <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-lg flex items-center justify-center">
                 <BarChart3 className="h-5 w-5 text-white" />
               </div>
-              <span className="text-xl font-bold text-white">品牌AI分析工具</span>
+              <span className="text-xl font-bold text-white">AGI2B 品牌AI分析专家</span>
             </div>
             <nav className="flex items-center space-x-6">
               <a href="#features" className="text-slate-300 hover:text-white transition-colors">功能特点</a>
