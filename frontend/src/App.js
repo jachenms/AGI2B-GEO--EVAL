@@ -33,6 +33,7 @@ function App() {
 
     try {
       // 调用后端API进行真实的AI分析
+      console.log("Making API request to:", `${API}/analyze-brand`);
       const response = await axios.post(`${API}/analyze-brand`, {
         companyName: formData.companyName,
         location: formData.location,
@@ -44,6 +45,8 @@ function App() {
           'Content-Type': 'application/json',
         }
       });
+      
+      console.log("API response received:", response.data);
 
       if (response.data.success) {
         console.log("Analysis successful, data:", response.data.data);
