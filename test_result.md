@@ -152,7 +152,7 @@ backend:
 
 frontend:
   - task: "Add knowledge graph UI components"
-    implemented: false
+    implemented: true
     working: "NA"
     file: "/app/frontend/src/components/KnowledgeGraph.jsx"
     stuck_count: 0
@@ -161,10 +161,10 @@ frontend:
     status_history:
         - working: "NA"
         - agent: "main"
-        - comment: "Create UI components to display knowledge graph results"
+        - comment: "Created comprehensive KnowledgeGraph component with interactive query interface and insights display"
 
   - task: "Integrate knowledge graph into results page"
-    implemented: false
+    implemented: true
     working: "NA"
     file: "/app/frontend/src/components/Results.jsx"
     stuck_count: 0
@@ -173,7 +173,7 @@ frontend:
     status_history:
         - working: "NA"
         - agent: "main"
-        - comment: "Add knowledge graph display to the analysis results page"
+        - comment: "Added knowledge graph tab to results page with proper integration"
 
 metadata:
   created_by: "main_agent"
