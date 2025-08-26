@@ -234,7 +234,7 @@ const Hero = ({ onAnalyze, isAnalyzing }) => {
 
             {/* Disclaimer */}
             <p className="mt-4 text-xs text-slate-500 leading-relaxed">
-              此页面受品牌AI分析工具使用条款管辖。这些建议由AI工具生成，未经人工审查，
+              此页面受AGI2B品牌AI分析专家使用条款管辖。这些建议由AI工具生成，未经人工审查，
               结果不保证准确性，不能替代专业建议。
             </p>
           </div>
