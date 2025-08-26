@@ -68,13 +68,14 @@ function App() {
         message: error.message,
         response: error.response?.data,
         status: error.response?.status,
-        code: error.code
+        code: error.code,
+        config: error.config
       });
       
       let errorMessage = "分析过程中发生错误，请稍后重试";
       
       if (error.code === 'ECONNABORTED') {
-        errorMessage = "请求超时，请检查网络连接后重试";
+        errorMessage = "请求超时，分析时间较长，请稍后重试";
       } else if (error.code === 'ERR_NETWORK') {
         errorMessage = "网络连接错误，请检查网络设置";
       } else if (error.response?.status === 500) {
@@ -84,6 +85,8 @@ function App() {
       } else if (error.message) {
         errorMessage = error.message;
       }
+      
+      console.log("Final error message:", errorMessage);
       
       toast({
         title: "分析失败",

@@ -79,17 +79,17 @@
 </node>
 <node id="品牌情感分析">
   <data key="d0">品牌情感分析</data>
-  <data key="d1">category</data>
+  <data key="d1">event</data>
   <data key="d2">The 品牌情感分析, or Brand Sentiment Analysis, is a comprehensive evaluation that assesses the emotional sentiment associated with various brands, specifically focusing on 小米 (Xiaomi), 苹果 (Apple), 百度 (Baidu), and 微软 (Microsoft), along with a mention of 英伟达 (NVIDIA). 
 
 The analysis indicates a generally positive sentiment towards the 小米 brand, though a specific numerical sentiment score for it is not provided. In contrast, the emotional sentiment towards the 苹果手机 brand is measured with a sentiment score of 3.8, reflecting a favorable consumer perception. Additionally, while the overall sentiment towards 百度 is acknowledged, specific details regarding its sentiment score are not mentioned. 
 
 The analysis also highlights that the emotional sentiment associated with the 英伟达 brand shows a positive inclination, with a recorded sentiment score of 3.9. Overall, the findings illustrate a positive emotional sentiment towards both 小米 and 苹果, along with generally positive perceptions of 微软 and a recognition of emotional sentiment regarding 百度. 
 
-The 品牌情感分析 serves to understand brand image and consumer attitudes by evaluating emotional inclinations and their corresponding sentiment scores, underpinning the overall positive sentiment trend in the analyzed brands.</data>
-  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7</data>
+The 品牌情感分析 serves to understand brand image and consumer attitudes by evaluating emotional inclinations and their corresponding sentiment scores, underpinning the overall positive sentiment trend in the analyzed brands.&lt;SEP&gt;品牌情感分析represents the analysis of the sentiment associated with the brand, showing a positive inclination with a sentiment score of 3.8.</data>
+  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192856</data>
+  <data key="d5">1756193269</data>
 </node>
 <node id="行业专长">
   <data key="d0">行业专长</data>
@@ -120,26 +120,26 @@ The process aims to provide detailed insights into brand performance and public 
 <node id="ChatGPT分析">
   <data key="d0">ChatGPT分析</data>
   <data key="d1">event</data>
-  <data key="d2">ChatGPT分析是关于苹果公司品牌的情感评分为4.0，并分析了其叙事主题和竞争洞察的模型结果。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">ChatGPT分析represents the analysis conducted by ChatGPT, focusing on brand sentiment and content quality with a sentiment score of 4.0.&lt;SEP&gt;ChatGPT分析是关于苹果公司品牌的情感评分为4.0，并分析了其叙事主题和竞争洞察的模型结果。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186447</data>
+  <data key="d5">1756193270</data>
 </node>
 <node id="Perplexity分析">
   <data key="d0">Perplexity分析</data>
   <data key="d1">event</data>
-  <data key="d2">Perplexity分析展示了苹果公司品牌的情感评分为3.8，包括提及次数和内容质量的评估。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">Perplexity分析refers to the sentiment analysis performed by Perplexity, showing a sentiment score of 3.8, and insights into brand recognition.&lt;SEP&gt;Perplexity分析展示了苹果公司品牌的情感评分为3.8，包括提及次数和内容质量的评估。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186447</data>
+  <data key="d5">1756193270</data>
 </node>
 <node id="Gemini分析">
   <data key="d0">Gemini分析</data>
   <data key="d1">event</data>
-  <data key="d2">Gemini分析提供了关于苹果公司情感评分3.5及其品牌知名度的评估信息。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493</data>
+  <data key="d2">Gemini分析is an analysis conducted by Gemini, highlighting the brand's awareness with a sentiment score of 3.3.&lt;SEP&gt;Gemini分析提供了关于苹果公司情感评分3.5及其品牌知名度的评估信息。</data>
+  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756186447</data>
+  <data key="d5">1756193270</data>
 </node>
 <node id="品牌优势">
   <data key="d0">品牌优势</data>
@@ -452,10 +452,10 @@ In addition, Huawei is identified as a strong competitor to Tencent and Baidu, b
   <data key="d1">category</data>
   <data key="d2">情感评分 is a quantitative measure that evaluates the overall sentiment and emotional disposition towards various entities, including 明途科技, 汉得信息, 百度, 微软, and 英伟达. This scoring system quantifies the perceptions of these brands in the market, revealing insights into the emotional inclinations associated with each one. Specifically, it serves as an important tool for stakeholders to gain a clearer understanding of public sentiment and perception, integrating various analyses and metrics that provide a comprehensive view of sentiment across different contexts.
 
-For example, the 情感评分 for 英伟达 is attributed a score of 3.7, indicating a generally positive customer sentiment towards the brand. Although there may be variations in 情感评分 for 微软 from different sources, the overall context suggests that the scoring system effectively measures emotional sentiment across a range of brands, reinforcing its significance as a crucial indicator of brand perception. The 情感评分 system reflects the general emotional tendencies of consumers, promoting informed decisions based on consumer sentiment.&lt;SEP&gt;情感评分是对品牌整体情感倾向的量化评估，测试公司的情感评分为3.8。)</data>
-  <data key="d3">chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff</data>
+For example, the 情感评分 for 英伟达 is attributed a score of 3.7, indicating a generally positive customer sentiment towards the brand. Although there may be variations in 情感评分 for 微软 from different sources, the overall context suggests that the scoring system effectively measures emotional sentiment across a range of brands, reinforcing its significance as a crucial indicator of brand perception. The 情感评分 system reflects the general emotional tendencies of consumers, promoting informed decisions based on consumer sentiment.&lt;SEP&gt;情感评分是对品牌整体情感倾向的量化评估，测试公司的情感评分为3.8。)&lt;SEP&gt;情感评分provides a quantifiable measure of the positive or negative sentiment associated with the brand, with various scores provided by different analysis engines.</data>
+  <data key="d3">chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192851</data>
+  <data key="d5">1756193269</data>
 </node>
 <node id="深圳">
   <data key="d0">深圳</data>
@@ -546,10 +546,10 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
 <node id="北京">
   <data key="d0">北京</data>
   <data key="d1">geo</data>
-  <data key="d2">Beijing is a prominent city in China that serves as a major hub for technology firms. It is the operational base for several companies, including Baidu, a leading internet and AI services provider. Additionally, the city is home to 凯英信业, a notable player in the technology sector, and 神州数码, a well-known digital services firm. Furthermore, Beijing is also the location of Nvidia, a global leader in graphics processing technology. Overall, Beijing's concentration of technology companies highlights its significance in the industry.&lt;SEP&gt;北京是测试公司的所在地，作为中国的首都，也是一个重要的经济和文化中心。&lt;SEP&gt;北京是英伟达的所在地区，代表中国的首都，也是重要的商业中心。</data>
-  <data key="d3">chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff</data>
+  <data key="d2">Beijing is a prominent city in China, recognized as the capital and a significant economic and cultural center. The city serves as a major hub for technology firms, housing several influential companies in the sector. Notably, it is the operational base for Baidu, a leading provider of internet and AI services, and for 凯英信业, an important player in the technology industry. Additionally, Beijing is home to 神州数码, a well-known digital services firm, and it is where Nvidia, a global leader in graphics processing technology, is located. The presence of these companies underscores Beijing's vital role in fostering technology, innovation, and economic growth in the region.</data>
+  <data key="d3">chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756193080</data>
+  <data key="d5">1756193273</data>
 </node>
 <node id="金融服务">
   <data key="d0">金融服务</data>
@@ -625,11 +625,11 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
 </node>
 <node id="竞争对手分析">
   <data key="d0">竞争对手分析</data>
-  <data key="d1">category</data>
-  <data key="d2">竞争对手分析is a thematic section of the document that evaluates Tencent's competitors in the market.&lt;SEP&gt;竞争对手分析涉及对主要竞争对手的市场地位、评分和行业影响力的评估。</data>
-  <data key="d3">chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+  <data key="d1">event</data>
+  <data key="d2">竞争对手分析involves the evaluation of competitors, which includes insights on their brand scores and market positions such as leader or challenger.&lt;SEP&gt;竞争对手分析is a thematic section of the document that evaluates Tencent's competitors in the market.&lt;SEP&gt;竞争对手分析涉及对主要竞争对手的市场地位、评分和行业影响力的评估。</data>
+  <data key="d3">chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756191618</data>
+  <data key="d5">1756193269</data>
 </node>
 <node id="技术实力">
   <data key="d0">技术实力</data>
@@ -676,10 +676,10 @@ Together, these companies illustrate the diverse landscape of cloud services, sh
   <data key="d1">category</data>
   <data key="d2">市场声量 refers to the overall brand volume associated with both 英伟达 (NVIDIA) and 微软 (Microsoft). For 英伟达,市场声量 is rated at 66%, reflecting a score that denotes the brand's visibility and presence in the market. However, another description states that 英伟达's market visibility is rated at 60%, which suggests varying assessments of its brand strength. Despite the discrepancies, it is clear that 英伟达 maintains a notable presence in the market.
 
-On the other hand, 微软 has a市场声量 score of 74%, indicating its influence and visibility within its competitive landscape. In summary, while 英伟达's market volume ratings vary between 60% and 66%, 微软 holds a consistent rating of 74%, demonstrating a stronger position in terms of market influence compared to the varying perceptions of 英伟达.</data>
-  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c</data>
+On the other hand, 微软 has a市场声量 score of 74%, indicating its influence and visibility within its competitive landscape. In summary, while 英伟达's market volume ratings vary between 60% and 66%, 微软 holds a consistent rating of 74%, demonstrating a stronger position in terms of market influence compared to the varying perceptions of 英伟达.&lt;SEP&gt;市场声量refers to the brand's share of voice in the market, which indicates its visibility and presence among competitors with a score of 60%.</data>
+  <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756193085</data>
+  <data key="d5">1756193269</data>
 </node>
 <node id="微软">
   <data key="d0">微软</data>
@@ -780,10 +780,10 @@ On the other hand, 微软 has a市场声量 score of 74%, indicating its influen
 <node id="英伟达">
   <data key="d0">英伟达</data>
   <data key="d1">organization</data>
-  <data key="d2">英伟达 is a company based in North America that specializes in various industries, primarily focusing on products and services such as CPUs and robotics. The company is positioned as a challenger in the market and has an overall brand score of 66. It is classified under the category of other industries and is recognized for providing professional services. Additionally, it has a positive sentiment associated with its brand presence in the market.&lt;SEP&gt;英伟达是一家位于北京的公司，行业分类为其他，主要产品包括CPU和机器人，总体评分为63分，定位为专业服务提供商，并且在市场中处于挑战者地位。&lt;SEP&gt;英伟达是一家位于北京的专业服务提供商，公司主要产品包括CPU和机器人，并在行业中有一定市场地位。</data>
-  <data key="d3">chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff</data>
+  <data key="d2">英伟达 is a company based in Beijing that specializes in various industries, primarily focusing on products such as CPUs and robotics. The company is classified as a professional services provider and holds a challenging position in the market. Overall, it has a brand score of 63, reflecting its status and market presence. Recognized for its offerings in the realms of technology and innovation, 英伟达 continues to establish itself as a notable player in the industry, contributing to advancements in CPU and robotics.</data>
+  <data key="d3">chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756193080</data>
+  <data key="d5">1756193272</data>
 </node>
 <node id="数字化营销">
   <data key="d0">数字化营销</data>
@@ -796,18 +796,18 @@ On the other hand, 微软 has a市场声量 score of 74%, indicating its influen
 <node id="CPU">
   <data key="d0">CPU</data>
   <data key="d1">category</data>
-  <data key="d2">CPU is one of the main products provided by英伟达, indicating its involvement in computing technology.&lt;SEP&gt;CPU是英伟达公司的主要产品之一，属于计算机硬件，支持各种应用。</data>
-  <data key="d3">chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+  <data key="d2">CPU is one of the main products provided by英伟达, indicating its involvement in computing technology.&lt;SEP&gt;CPU是英伟达公司的主要产品之一，属于计算机硬件，支持各种应用。&lt;SEP&gt;CPU is one of the major products offered by英伟达, reflecting its involvement in the computing technology sector.</data>
+  <data key="d3">chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192598</data>
+  <data key="d5">1756193269</data>
 </node>
 <node id="机器人">
   <data key="d0">机器人</data>
   <data key="d1">category</data>
-  <data key="d2">机器人are another key product of英伟达, showcasing its commitment to robotics and advanced technology.&lt;SEP&gt;机器人是英伟达公司的主要产品之一，与人工智能技术密切相关。</data>
-  <data key="d3">chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+  <data key="d2">机器人are another key product of英伟达, showcasing its commitment to robotics and advanced technology.&lt;SEP&gt;机器人是英伟达公司的主要产品之一，与人工智能技术密切相关。&lt;SEP&gt;机器人is another key product of英伟达, indicating its expansion into robotics technology.</data>
+  <data key="d3">chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192598</data>
+  <data key="d5">1756193269</data>
 </node>
 <node id="总评分">
   <data key="d0">总评分</data>
@@ -1434,12 +1434,12 @@ On the other hand, 微软 has a市场声量 score of 74%, indicating its influen
   <data key="d11">1756191756</data>
 </edge>
 <edge source="品牌情感分析" target="英伟达">
-  <data key="d6">17.0</data>
-  <data key="d7">The brand sentiment analysis indicates a positive perception of英伟达, which is important for its market position.&lt;SEP&gt;品牌情感分析展示了英伟达的情感评分和市场表现，反映出品牌的情感倾向。</data>
-  <data key="d8">analysis,brand sentiment,market perception</data>
-  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+  <data key="d6">24.0</data>
+  <data key="d7">The brand sentiment analysis indicates a positive perception of英伟达, which is important for its market position.&lt;SEP&gt;品牌情感分析展示了英伟达的情感评分和市场表现，反映出品牌的情感倾向。&lt;SEP&gt;The sentiment analysis evaluates英伟达's brand sentiment, which is recorded as positive with a score of 3.8.</data>
+  <data key="d8">analysis,brand sentiment,evaluation,market perception</data>
+  <data key="d9">chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756192572</data>
+  <data key="d11">1756193274</data>
 </edge>
 <edge source="品牌情感分析" target="时序图谱洞察引擎">
   <data key="d6">8.0</data>
@@ -1520,6 +1520,30 @@ On the other hand, 微软 has a市场声量 score of 74%, indicating its influen
   <data key="d9">chunk-43d7a7005f864f88bab9cace8ae9b8c7</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756192858</data>
+</edge>
+<edge source="ChatGPT分析" target="英伟达">
+  <data key="d6">8.0</data>
+  <data key="d7">ChatGPT分析assesses英伟达's brand sentiment and content quality, indicating a positive outlook for the brand.</data>
+  <data key="d8">brand evaluation,sentiment analysis</data>
+  <data key="d9">chunk-5c67e2d71cf177b60157def201f1ae11</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756193275</data>
+</edge>
+<edge source="Perplexity分析" target="英伟达">
+  <data key="d6">7.0</data>
+  <data key="d7">Perplexity分析evaluates英伟达's sentiment and brand recognition, contributing to the understanding of its market position.</data>
+  <data key="d8">brand recognition,market insight</data>
+  <data key="d9">chunk-5c67e2d71cf177b60157def201f1ae11</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756193275</data>
+</edge>
+<edge source="Gemini分析" target="英伟达">
+  <data key="d6">7.0</data>
+  <data key="d7">Gemini分析focuses on brand awareness for英伟达and evaluates its performance in the market.</data>
+  <data key="d8">brand awareness,market performance</data>
+  <data key="d9">chunk-5c67e2d71cf177b60157def201f1ae11</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756193275</data>
 </edge>
 <edge source="品牌优势" target="明途科技">
   <data key="d6">8.0</data>
@@ -2250,12 +2274,12 @@ On the other hand, 微软 has a市场声量 score of 74%, indicating its influen
   <data key="d11">1756192574</data>
 </edge>
 <edge source="情感评分" target="英伟达">
-  <data key="d6">15.0</data>
-  <data key="d7">情感评分measures the sentiment towards英伟达, indicating a positive perception with a score of 3.7.&lt;SEP&gt;英伟达的情感评分为3.7，表明其在顾客心目中的品牌形象是积极的.</data>
-  <data key="d8">market perception,sentiment analysis,品牌形象,消费者情感</data>
-  <data key="d9">chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff</data>
+  <data key="d6">22.0</data>
+  <data key="d7">情感评分measures the sentiment towards英伟达, indicating a positive perception with a score of 3.7.&lt;SEP&gt;英伟达的情感评分为3.7，表明其在顾客心目中的品牌形象是积极的.&lt;SEP&gt;情感评分provides insights into how consumers feel about英伟达, which is essential for brand perception.</data>
+  <data key="d8">brand perception,consumer sentiment,market perception,sentiment analysis,品牌形象,消费者情感</data>
+  <data key="d9">chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756192818</data>
+  <data key="d11">1756193274</data>
 </edge>
 <edge source="情感评分" target="品牌情感">
   <data key="d6">9.0</data>
@@ -2394,12 +2418,12 @@ On the other hand, 微软 has a市场声量 score of 74%, indicating its influen
   <data key="d11">1756190201</data>
 </edge>
 <edge source="北京" target="英伟达">
-  <data key="d6">16.0</data>
-  <data key="d7">英伟达公司位于北京，表明其地理位置和总部设置.&lt;SEP&gt;英伟达是一家总部位于北京的公司，代表其地理和商业位置.</data>
-  <data key="d8">公司位置,地理</data>
-  <data key="d9">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff</data>
+  <data key="d6">25.0</data>
+  <data key="d7">英伟达is located in北京, which is significant for its business operations and market presence.&lt;SEP&gt;英伟达公司位于北京，表明其地理位置和总部设置.&lt;SEP&gt;英伟达是一家总部位于北京的公司，代表其地理和商业位置.</data>
+  <data key="d8">business presence,location,公司位置,地理</data>
+  <data key="d9">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756193085</data>
+  <data key="d11">1756193273</data>
 </edge>
 <edge source="北京" target="测试公司">
   <data key="d6">8.0</data>
@@ -2417,6 +2441,14 @@ On the other hand, 微软 has a市场声量 score of 74%, indicating its influen
   <data key="d10">unknown_source</data>
   <data key="d11">1756190203</data>
 </edge>
+<edge source="竞争对手分析" target="英伟达">
+  <data key="d6">7.0</data>
+  <data key="d7">竞争对手分析provides insights into英伟达's market position compared to its competitors, indicating its challenger status.</data>
+  <data key="d8">market competition,strategic assessment</data>
+  <data key="d9">chunk-5c67e2d71cf177b60157def201f1ae11</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756193274</data>
+</edge>
 <edge source="市场声量" target="微软">
   <data key="d6">8.0</data>
   <data key="d7">微软的市场声量为74%，反映其在市场中的表现和影响力。</data>
@@ -2426,12 +2458,12 @@ On the other hand, 微软 has a市场声量 score of 74%, indicating its influen
   <data key="d11">1756192158</data>
 </edge>
 <edge source="市场声量" target="英伟达">
-  <data key="d6">16.0</data>
-  <data key="d7">The market volume of 66% reflects the level of consumer awareness and engagement with the英伟达brand.&lt;SEP&gt;市场声量指标表明英伟达的品牌在市场上有一定的影响力和知名度.</data>
-  <data key="d8">consumer engagement,market presence,品牌影响力</data>
-  <data key="d9">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+  <data key="d6">22.0</data>
+  <data key="d7">The market volume of 66% reflects the level of consumer awareness and engagement with the英伟达brand.&lt;SEP&gt;市场声量指标表明英伟达的品牌在市场上有一定的影响力和知名度.&lt;SEP&gt;市场声量reflects the level of visibility that英伟达has in the market, indicated by its score of 60%.</data>
+  <data key="d8">brand visibility,consumer engagement,market presence,品牌影响力</data>
+  <data key="d9">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756193088</data>
+  <data key="d11">1756193274</data>
 </edge>
 <edge source="微软" target="北美">
   <data key="d6">37.0</data>
@@ -2570,20 +2602,20 @@ On the other hand, 微软 has a市场声量 score of 74%, indicating its influen
   <data key="d11">1756192576</data>
 </edge>
 <edge source="英伟达" target="CPU">
-  <data key="d6">8.0</data>
-  <data key="d7">CPU是英伟达的主要产品之一，反映其在计算机硬件领域的业务。</data>
-  <data key="d8">product association</data>
-  <data key="d9">chunk-65b7836b7cc7023eb643454488ad8a22</data>
+  <data key="d6">16.0</data>
+  <data key="d7">CPU is one of the main products offered by英伟达, highlighting its role in the technology industry.&lt;SEP&gt;CPU是英伟达的主要产品之一，反映其在计算机硬件领域的业务。</data>
+  <data key="d8">product association,product offering,technology</data>
+  <data key="d9">chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756192615</data>
+  <data key="d11">1756193273</data>
 </edge>
 <edge source="英伟达" target="机器人">
-  <data key="d6">8.0</data>
-  <data key="d7">机器人是英伟达公司的主要产品之一，与现代技术密切结合。</data>
-  <data key="d8">product association</data>
-  <data key="d9">chunk-65b7836b7cc7023eb643454488ad8a22</data>
+  <data key="d6">16.0</data>
+  <data key="d7">机器人is another significant product of英伟达, showcasing its diversification into robotics.&lt;SEP&gt;机器人是英伟达公司的主要产品之一，与现代技术密切结合。</data>
+  <data key="d8">innovation,product association,product offering</data>
+  <data key="d9">chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756192615</data>
+  <data key="d11">1756193273</data>
 </edge>
 <edge source="英伟达" target="情感分析">
   <data key="d6">9.0</data>
