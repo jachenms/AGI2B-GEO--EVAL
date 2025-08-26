@@ -183,15 +183,14 @@ metadata:
 
 test_plan:
   current_focus:
-    - "Install LightRAG dependencies"
-    - "Create LightRAG knowledge graph service"
-    - "Integrate LightRAG with brand analysis API"
+    - "Add knowledge graph UI components"
+    - "Integrate knowledge graph into results page"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
 
 agent_communication:
     - agent: "main"
-    - message: "LightRAG backend integration completed. Installed dependencies, created comprehensive knowledge graph service, and integrated 3 new API endpoints. Ready for backend testing."
+    - message: "LightRAG integration complete! Backend API working with 3 endpoints, comprehensive KnowledgeGraph component created, integrated into Results page. Ready for frontend testing."
     - agent: "testing"
     - message: "Backend testing completed successfully. Fixed missing json_repair dependency. All 3 LightRAG knowledge graph endpoints are working correctly: query endpoint supports multiple modes (hybrid, global, local) with Chinese language support, insights endpoint generates comprehensive brand insights from existing analyses, stats endpoint returns knowledge graph statistics. Brand analysis integration works - knowledge is automatically inserted into the graph during analysis. Error handling implemented with proper fallback responses. Backend ready for production use."
