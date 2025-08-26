@@ -30,7 +30,7 @@ const Footer = () => {
   };
 
   const socialLinks = [
-    { name: "微信", href: "#wechat" },
+    { name: "微信：jachenms", href: "#wechat" },
     { name: "微博", href: "#weibo" },
     { name: "领英", href: "#linkedin" },
     { name: "抖音", href: "#tiktok" }
