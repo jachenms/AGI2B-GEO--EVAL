@@ -324,5 +324,115 @@
     "create_time": 1756186605,
     "update_time": 1756186605,
     "_id": "local:query:3c349d74a6102906bc5e2c00df8bd52d"
+  },
+  "hybrid:keywords:5f3d6d5b650d802d240130377f7dec45": {
+    "return": "{\"high_level_keywords\": [\"\\u54c1\\u724c\\u7279\\u5f81\", \"\\u82f9\\u679c\\u516c\\u53f8\"], \"low_level_keywords\": [\"\\u521b\\u65b0\", \"\\u8bbe\\u8ba1\", \"\\u7528\\u6237\\u4f53\\u9a8c\", \"\\u5e02\\u573a\\u5b9a\\u4f4d\", \"\\u5fe0\\u8bda\\u5ea6\"]}",
+    "cache_type": "keywords",
+    "chunk_id": null,
+    "original_prompt": "分析苹果公司的品牌特征",
+    "queryparam": {
+      "mode": "hybrid",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756186665,
+    "update_time": 1756186665,
+    "_id": "hybrid:keywords:5f3d6d5b650d802d240130377f7dec45"
+  },
+  "hybrid:query:c0a83b5e35045763c3c7df2be898f20f": {
+    "return": "## 苹果公司的品牌特征分析\n\n### 基本信息\n苹果公司是一家位于美国加利福尼亚州的消费电子公司，主要产品包括iPhone、iPad、Mac、Apple Watch和AirPods。该公司在市场中的竞争地位被定义为“挑战者”，并被视为市场重要参与者，反映其在行业中的关键角色。苹果公司的总体评分为74分，市场声量为71%。\n\n### 品牌情感分析\n整体情感倾向为积极，情感评分为3.8，显示出消费者对苹果品牌的正面看法。进一步的分析表明，苹果在品牌情感方面具有较高的认可度，情感评分的数据来自多个AI引擎的分析结果：\n\n- **ChatGPT分析**：情感评分为4.0，显示品牌知名度高和技术实力强。\n- **Perplexity分析**：情感评分为3.8，强调品牌认知和市场表现良好。\n- **Gemini分析**：情感评分为3.5，关注品牌知名度和产品的市场认可度。\n\n### 品牌叙事主题及优势\n苹果公司的品牌叙事主题主要包括“行业专长”和“服务质量”。其品牌优势在于在目标市场中具有强竞争优势和良好品牌声誉。\n\n### 改进建议\n为了进一步巩固其领导地位，建议苹果公司持续创新、探索新市场机会，以及提升品牌的全球影响力。\n\n### 竞争对手分析\n苹果公司的主要竞争对手有：\n- 竞争对手A：评分79，地位为领导者。\n- 竞争对手B：评分71，地位为挑战者。\n- 竞争对手C：评分66，地位为利基玩家。\n\n通过这些分析，苹果公司在消费电子市场中保持了其重要地位，并具备良好的发展潜力。\n\n---\n\n## References\n- [KG] 苹果公司\n- [KG] 市场重要参与者 - 苹果公司\n- [KG] 挑战者 - 苹果公司\n- [DC] unknown_source\n- [DC] unknown_source",
+    "cache_type": "query",
+    "chunk_id": null,
+    "original_prompt": "分析苹果公司的品牌特征",
+    "queryparam": {
+      "mode": "hybrid",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756186678,
+    "update_time": 1756186678,
+    "_id": "hybrid:query:c0a83b5e35045763c3c7df2be898f20f"
+  },
+  "global:keywords:69aa896520432fe0594622507d1956e2": {
+    "return": "{\"high_level_keywords\": [\"\\u4e2d\\u56fd\\u79d1\\u6280\\u516c\\u53f8\", \"\\u5e02\\u573a\\u8d8b\\u52bf\"], \"low_level_keywords\": [\"\\u79d1\\u6280\\u884c\\u4e1a\", \"\\u5e02\\u573a\\u5206\\u6790\", \"\\u4f01\\u4e1a\\u8868\\u73b0\", \"\\u521b\\u65b0\\u6280\\u672f\"]}",
+    "cache_type": "keywords",
+    "chunk_id": null,
+    "original_prompt": "中国科技公司的市场趋势",
+    "queryparam": {
+      "mode": "global",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756186679,
+    "update_time": 1756186679,
+    "_id": "global:keywords:69aa896520432fe0594622507d1956e2"
+  },
+  "global:query:db753724f8833d912c270a4ed5a614c4": {
+    "return": "关于中国科技公司的市场趋势，目前的知识图谱并没有直接提供相关数据或分析信息。不过，我们可以看出一些相关的间接信息和趋势。\n\n### 市场中的主要参与者\n在消费电子行业中，像小米和苹果公司这样的品牌被视为重要的市场参与者。小米以其智能手机和智能家居设备在市场上具备一定的影响力，而苹果则以iPhone、iPad等产品占据了显著的市场份额。\n\n### 品牌情感分析\n根据品牌情感分析，小米的整体情感倾向是积极的，情感评分为3.7；而苹果公司的情感评价稍高，为3.8。这表明消费者对这些品牌的接受度和满意度较高，这在一定程度上反映了市场对它们的认可。\n\n### 竞争格局\n在竞争环境中，除了小米和苹果，还存在众多竞争对手，形成了具有挑战性的市场格局。例如，小米面临来自竞争对手A、B和C的竞争，分别被评为市场领导者、挑战者和利基玩家。\n\n### 未来展望\n中国科技公司正在不断探索新兴市场，以扩大其业务版图和提升全球影响力。因此，加强创新能力、提升品牌进行国际化发展是今后的趋势。\n\n在这些品牌的叙事主题中，行业专长、服务质量以及移动技术优势都是它们持续吸引消费者的重要因素。\n\n#### 参考\n- [KG] 小米\n- [KG] 苹果公司\n- [KG] 竞争对手A\n- [DC] unknown_source",
+    "cache_type": "query",
+    "chunk_id": null,
+    "original_prompt": "中国科技公司的市场趋势",
+    "queryparam": {
+      "mode": "global",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756186687,
+    "update_time": 1756186687,
+    "_id": "global:query:db753724f8833d912c270a4ed5a614c4"
+  },
+  "local:keywords:90c461294fe303e649f5ce3500299f58": {
+    "return": "{\"high_level_keywords\": [\"\\u667a\\u80fd\\u624b\\u673a\\u884c\\u4e1a\", \"\\u7ade\\u4e89\\u5206\\u6790\"], \"low_level_keywords\": [\"\\u5e02\\u573a\\u4efd\\u989d\", \"\\u4ea7\\u54c1\\u521b\\u65b0\", \"\\u4e3b\\u8981\\u54c1\\u724c\", \"\\u6d88\\u8d39\\u8005\\u9700\\u6c42\", \"\\u4ef7\\u683c\\u7b56\\u7565\"]}",
+    "cache_type": "keywords",
+    "chunk_id": null,
+    "original_prompt": "智能手机行业竞争分析",
+    "queryparam": {
+      "mode": "local",
+      "response_type": "Multiple Paragraphs",
+      "top_k": 40,
+      "chunk_top_k": 20,
+      "max_entity_tokens": 6000,
+      "max_relation_tokens": 8000,
+      "max_total_tokens": 30000,
+      "hl_keywords": [],
+      "ll_keywords": [],
+      "user_prompt": "",
+      "enable_rerank": true
+    },
+    "create_time": 1756186688,
+    "update_time": 1756186688,
+    "_id": "local:keywords:90c461294fe303e649f5ce3500299f58"
   }
 }
