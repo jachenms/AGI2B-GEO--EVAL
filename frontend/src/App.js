@@ -59,10 +59,30 @@ function App() {
       
     } catch (error) {
       console.error("分析错误:", error);
+      console.error("Error details:", {
+        message: error.message,
+        response: error.response?.data,
+        status: error.response?.status,
+        code: error.code
+      });
+      
+      let errorMessage = "分析过程中发生错误，请稍后重试";
+      
+      if (error.code === 'ECONNABORTED') {
+        errorMessage = "请求超时，请检查网络连接后重试";
+      } else if (error.code === 'ERR_NETWORK') {
+        errorMessage = "网络连接错误，请检查网络设置";
+      } else if (error.response?.status === 500) {
+        errorMessage = "服务器内部错误，请稍后重试";
+      } else if (error.response?.data?.detail) {
+        errorMessage = error.response.data.detail;
+      } else if (error.message) {
+        errorMessage = error.message;
+      }
       
       toast({
         title: "分析失败",
-        description: error.response?.data?.detail || error.message || "分析过程中发生错误，请稍后重试",
+        description: errorMessage,
         variant: "destructive"
       });
     } finally {
