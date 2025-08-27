@@ -604,7 +604,7 @@ class EnhancedCompanyResearcher:
             query = f"{company_name} 创始人 CEO 领导团队 高管 管理层"
             
             payload = {
-                "model": "llama-3.1-sonar-small-128k-online",
+                "model": "llama-3.1-sonar-large-32k-online",
                 "messages": [{"role": "user", "content": query}],
                 "max_tokens": 800,
                 "temperature": 0.2
