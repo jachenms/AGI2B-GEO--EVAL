@@ -828,24 +828,105 @@ class EnhancedCompanyResearcher:
         
         return news
     
-    def _extract_competitors(self, search_info: Dict[str, Any]) -> List[str]:
-        """提取竞争对手"""
+    def _extract_competitors(self, competitive_info: Dict[str, Any]) -> List[str]:
+        """从竞争分析中提取真实的竞争对手名称"""
         competitors = []
-        competitive_text = search_info.get('competitive_analysis', '')
         
-        # 使用正则表达式提取竞争对手
+        # 合并所有竞争分析内容
+        all_content = ' '.join([str(content) for content in competitive_info.values()])
+        
+        if not all_content.strip():
+            return ["暂未找到明确的竞争对手信息"]
+        
+        # 增强的竞争对手提取模式
         competitor_patterns = [
-            r'竞争对手[：:]([^。]+)',
-            r'主要竞品[：:]([^。]+)',
-            r'与([^、，。]+)竞争'
+            # 直接提及竞争对手的模式
+            r'主要竞争对手[包括是：:\s]*([^。，\n]+)',
+            r'竞品[包括有：:\s]*([^。，\n]+)', 
+            r'同行业[的]?公司[包括有：:\s]*([^。，\n]+)',
+            r'竞争者[包括：:\s]*([^。，\n]+)',
+            
+            # 对比模式
+            r'与([A-Za-z\u4e00-\u9fa5]{2,15})[相比竞争]',
+            r'([A-Za-z\u4e00-\u9fa5]{2,15})等[同行业]?[公司企业]',
+            r'领先[的]?([A-Za-z\u4e00-\u9fa5]{2,15})[公司企业]',
+            
+            # 排名模式
+            r'排名[前]?\d+[的]?([A-Za-z\u4e00-\u9fa5]{2,15})',
+            r'TOP\s?\d+[中的]?([A-Za-z\u4e00-\u9fa5]{2,15})',
+            
+            # 市场份额模式
+            r'市场份额[：:]\s*([A-Za-z\u4e00-\u9fa5]{2,15})',
+            r'([A-Za-z\u4e00-\u9fa5]{2,15})[占据拥有]\d+%',
         ]
         
-        for pattern in competitor_patterns:
-            matches = re.findall(pattern, competitive_text)
-            for match in matches:
-                competitors.extend([c.strip() for c in match.split('、') if c.strip()])
+        print(f"🔍 开始从竞争分析内容中提取竞争对手...")
         
-        return list(set(competitors))[:5]
+        for pattern in competitor_patterns:
+            matches = re.findall(pattern, all_content)
+            for match in matches:
+                # 处理匹配结果
+                competitor_text = match if isinstance(match, str) else match[0] if match else ""
+                
+                # 分割可能包含多个公司名的文本
+                potential_competitors = re.split(r'[、，,和与及]', competitor_text)
+                
+                for competitor in potential_competitors:
+                    competitor = competitor.strip()
+                    
+                    # 过滤条件
+                    if (len(competitor) >= 2 and len(competitor) <= 20 and
+                        not any(skip_word in competitor for skip_word in [
+                            '等', '其他', '包括', '主要', '领先', '知名', '著名', 
+                            '大型', '中型', '小型', '国内', '国外', '海外'
+                        ]) and
+                        not competitor.isdigit() and
+                        competitor not in competitors):
+                        
+                        competitors.append(competitor)
+                        print(f"  ✅ 发现竞争对手: {competitor}")
+        
+        # 如果通过模式匹配找不到竞争对手，尝试NLP方式提取
+        if len(competitors) < 2:
+            competitors.extend(self._extract_competitors_nlp(all_content))
+        
+        # 去重并限制数量
+        unique_competitors = list(dict.fromkeys(competitors))  # 保持顺序的去重
+        
+        if not unique_competitors:
+            print("❌ 未找到具体的竞争对手，返回通用信息")
+            return ["暂未找到明确的竞争对手信息"]
+        
+        print(f"🎯 最终识别出 {len(unique_competitors[:5])} 个竞争对手: {unique_competitors[:5]}")
+        return unique_competitors[:5]
+    
+    def _extract_competitors_nlp(self, content: str) -> List[str]:
+        """使用NLP方法提取竞争对手（简化版）"""
+        competitors = []
+        
+        # 寻找公司名称模式（中文公司名特征）
+        company_patterns = [
+            r'([A-Za-z\u4e00-\u9fa5]{2,8})[科技公司集团股份有限责任]',
+            r'([A-Za-z\u4e00-\u9fa5]{2,8})[Ltd有限公司]',
+            r'([A-Za-z\u4e00-\u9fa5]{2,8})[Corp Corporation Inc]',
+            r'([\u4e00-\u9fa5]{2,6})[科技]',
+        ]
+        
+        # 在包含竞争相关词汇的句子中查找
+        sentences = re.split(r'[。！？\n]', content)
+        competitive_sentences = [
+            s for s in sentences 
+            if any(keyword in s for keyword in ['竞争', '对手', '领先', '市场', '份额', '排名'])
+        ]
+        
+        for sentence in competitive_sentences:
+            for pattern in company_patterns:
+                matches = re.findall(pattern, sentence)
+                for match in matches:
+                    if len(match) >= 2 and match not in competitors:
+                        competitors.append(match)
+        
+        return competitors[:3]
     
     def _extract_financial_data(self, search_info: Dict[str, Any]) -> Dict[str, Any]:
         """提取财务数据"""
