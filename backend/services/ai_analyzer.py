@@ -568,32 +568,100 @@ class AIBrandAnalyzer:
         
         return improvements[:4]
     
-    def _generate_competitors(self, industry: str, score: int) -> List[Dict]:
-        """生成竞争对手数据"""
-        competitors_data = {
+    def _generate_competitors(self, industry: str, score: int, company_intel: Optional[CompanyIntelligence] = None) -> List[Dict]:
+        """基于真实数据生成竞争对手信息"""
+        competitors = []
+        
+        # 优先使用从公司情报中获得的真实竞争对手
+        if company_intel and company_intel.competitive_landscape:
+            print(f"🎯 使用真实竞争对手数据: {company_intel.competitive_landscape}")
+            
+            for i, competitor_name in enumerate(company_intel.competitive_landscape):
+                # 避免显示通用信息
+                if competitor_name and not competitor_name.startswith("暂未找到"):
+                    # 基于位置和得分动态生成竞争对手评分
+                    base_score = score + (5 - i * 3)  # 第一个竞争对手得分稍高
+                    competitor_score = max(30, min(95, base_score + (hash(competitor_name) % 20) - 10))
+                    
+                    # 基于得分确定市场地位
+                    if competitor_score >= 80:
+                        position = "领导者"
+                    elif competitor_score >= 65:
+                        position = "挑战者" 
+                    elif competitor_score >= 50:
+                        position = "跟随者"
+                    else:
+                        position = "利基玩家"
+                    
+                    competitors.append({
+                        "name": competitor_name,
+                        "score": competitor_score,
+                        "position": position
+                    })
+            
+            # 如果获得了真实竞争对手，直接返回
+            if competitors:
+                print(f"✅ 成功识别 {len(competitors)} 个真实竞争对手")
+                return competitors[:5]
+        
+        print("⚠️ 未找到具体竞争对手，使用行业通用数据")
+        
+        # 如果没有具体竞争对手，使用行业代表性公司
+        industry_leaders = {
             "科技互联网": [
-                {"name": "华为", "score": 85, "position": "领导者"},
+                {"name": "华为技术", "score": 85, "position": "领导者"},
                 {"name": "腾讯", "score": 82, "position": "领导者"},
                 {"name": "阿里巴巴", "score": 80, "position": "领导者"},
                 {"name": "百度", "score": 76, "position": "挑战者"},
-                {"name": "小米", "score": 72, "position": "挑战者"}
+                {"name": "小米科技", "score": 72, "position": "挑战者"}
             ],
             "制造业": [
                 {"name": "中国中车", "score": 78, "position": "领导者"},
-                {"name": "海尔", "score": 75, "position": "挑战者"},
-                {"name": "美的", "score": 73, "position": "挑战者"},
-                {"name": "格力", "score": 71, "position": "挑战者"},
+                {"name": "海尔集团", "score": 75, "position": "挑战者"},
+                {"name": "美的集团", "score": 73, "position": "挑战者"},
+                {"name": "格力电器", "score": 71, "position": "挑战者"},
                 {"name": "比亚迪", "score": 69, "position": "挑战者"}
+            ],
+            "金融服务": [
+                {"name": "中国平安", "score": 88, "position": "领导者"},
+                {"name": "招商银行", "score": 85, "position": "领导者"},
+                {"name": "中国工商银行", "score": 82, "position": "领导者"},
+                {"name": "蚂蚁金服", "score": 78, "position": "挑战者"},
+                {"name": "微众银行", "score": 72, "position": "挑战者"}
+            ],
+            "零售电商": [
+                {"name": "阿里巴巴", "score": 90, "position": "领导者"},
+                {"name": "京东", "score": 85, "position": "挑战者"},
+                {"name": "拼多多", "score": 78, "position": "挑战者"},
+                {"name": "苏宁易购", "score": 68, "position": "跟随者"},
+                {"name": "唯品会", "score": 62, "position": "利基玩家"}
+            ],
+            "汽车": [
+                {"name": "比亚迪", "score": 82, "position": "领导者"},
+                {"name": "吉利汽车", "score": 78, "position": "挑战者"},
+                {"name": "长城汽车", "score": 75, "position": "挑战者"},
+                {"name": "奇瑞汽车", "score": 70, "position": "跟随者"},
+                {"name": "蔚来汽车", "score": 68, "position": "创新者"}
+            ],
+            "教育培训": [
+                {"name": "好未来", "score": 80, "position": "领导者"},
+                {"name": "新东方", "score": 78, "position": "领导者"},
+                {"name": "猿辅导", "score": 72, "position": "挑战者"},
+                {"name": "作业帮", "score": 68, "position": "挑战者"},
+                {"name": "VIPKID", "score": 65, "position": "利基玩家"}
             ]
         }
         
-        default_competitors = [
-            {"name": "竞争对手A", "score": score + 5, "position": "领导者"},
-            {"name": "竞争对手B", "score": score - 3, "position": "挑战者"},
-            {"name": "竞争对手C", "score": score - 8, "position": "利基玩家"}
-        ]
+        # 使用行业标杆企业作为参考
+        if industry in industry_leaders:
+            return industry_leaders[industry][:5]
         
-        return competitors_data.get(industry, default_competitors)[:5]
+        # 如果行业不在预定义列表中，生成通用竞争对手
+        return [
+            {"name": f"{industry}领先企业A", "score": score + 8, "position": "领导者"},
+            {"name": f"{industry}知名企业B", "score": score + 2, "position": "挑战者"},
+            {"name": f"{industry}专业企业C", "score": score - 5, "position": "跟随者"}
+        ]
     
     def _generate_personalized_strengths(self, score: int, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence]) -> List[str]:
         """生成个性化品牌优势"""
