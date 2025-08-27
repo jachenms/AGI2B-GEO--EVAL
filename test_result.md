@@ -109,7 +109,7 @@ backend:
     implemented: true
     working: false
     file: "/app/backend/services/company_research.py"
-    stuck_count: 0
+    stuck_count: 1
     priority: "high"
     needs_retesting: false
     status_history:
@@ -119,6 +119,9 @@ backend:
         - working: false
         - agent: "testing"
         - comment: "Critical Issue: Enhanced competitor analysis is NOT working as expected. For NVIDIA (英伟达) test, system returned generic Chinese tech companies (华为技术, 腾讯, 阿里巴巴, 百度, 小米科技) instead of real GPU/AI competitors like AMD, Intel, Qualcomm. The enhanced extraction algorithms failed to identify actual industry competitors. The Perplexity API integration is working (37s response time indicates multiple API calls), and scoring system is functional (scores 72-85, proper position alignment), but the core competitor identification logic needs major fixes to return industry-specific real competitors rather than generic tech companies."
+        - working: false
+        - agent: "testing"
+        - comment: "RE-TESTED AFTER CLAIMED FIXES: CRITICAL ISSUE PERSISTS - Enhanced competitor analysis still completely failing core requirement. Test Results (80% pass rate, 4/5 tests): ✅ Backend Health Check ✅ Perplexity API Integration (25s response, 4-round queries working) ✅ Dynamic Scoring System (scores 72-85, proper alignment) ✅ Extraction Algorithms (low quality 20-40%) ❌ CRITICAL FAILURE: Real Competitor Identification. For NVIDIA test, system STILL returns identical generic Chinese tech companies (华为技术, 腾讯, 阿里巴巴, 百度, 小米科技) instead of actual GPU competitors (AMD, Intel, Qualcomm). Despite claimed enhancements with industry-specific queries, known competitor database, and 10+ regex patterns, the core competitor identification logic remains fundamentally broken. The system identifies 0 real competitors out of expected AMD, Intel, Qualcomm, etc. This is a HIGH-PRIORITY issue requiring complete redesign of competitor extraction logic to focus on industry-specific real competitors rather than generic tech companies."
 
   - task: "Install LightRAG dependencies"
     implemented: true
