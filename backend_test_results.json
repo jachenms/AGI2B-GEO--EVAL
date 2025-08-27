@@ -1,8 +1,8 @@
 {
-  "total_tests": 5,
-  "passed_tests": 4,
+  "total_tests": 6,
+  "passed_tests": 5,
   "failed_tests": 1,
-  "success_rate": 80.0,
+  "success_rate": 83.33333333333334,
   "all_tests_passed": false,
   "test_results": [
     {
@@ -15,169 +15,105 @@
           "message": "AGI2B 品牌AI分析专家 API 服务正常运行"
         }
       },
-      "timestamp": "2025-08-27T05:14:23.359367"
+      "timestamp": "2025-08-27T06:33:25.535430"
     },
     {
-      "test": "NVIDIA Enhanced Competitor Analysis",
-      "success": false,
-      "message": "❌ Competitor analysis issues: No real competitors identified",
+      "test": "Perplexity API 400 Error Fix",
+      "success": true,
+      "message": "API calls completed in 75.5s with meaningful data",
       "details": {
-        "analysis_id": "analysis_20250827_051543",
-        "company_name": "英伟达",
+        "analysis_id": "analysis_20250827_063440",
+        "response_time_seconds": 75.456847,
         "overall_score": 85,
-        "competitors_found": 5,
-        "competitor_details": [
-          {
-            "name": "华为技术",
-            "score": 85,
-            "position": "领导者"
-          },
-          {
-            "name": "腾讯",
-            "score": 82,
-            "position": "领导者"
-          },
-          {
-            "name": "阿里巴巴",
-            "score": 80,
-            "position": "领导者"
-          },
-          {
-            "name": "百度",
-            "score": 76,
-            "position": "挑战者"
-          },
-          {
-            "name": "小米科技",
-            "score": 72,
-            "position": "挑战者"
-          }
-        ],
-        "validation_details": {
-          "total_competitors": 5,
-          "real_competitors_found": [],
-          "generic_names_found": [],
-          "competitor_scores": [
-            85,
-            82,
-            80,
-            76,
-            72
-          ],
-          "market_positions": [
-            "领导者",
-            "领导者",
-            "领导者",
-            "挑战者",
-            "挑战者"
-          ],
-          "score_range_valid": true,
-          "has_real_competitors": false,
-          "no_generic_names": true
-        }
+        "competitors_count": 5,
+        "has_meaningful_data": true
       },
-      "timestamp": "2025-08-27T05:15:43.508495"
+      "timestamp": "2025-08-27T06:34:40.994181"
     },
     {
-      "test": "Competitor Extraction Algorithms Test",
+      "test": "Real NVIDIA Competitor Data",
       "success": true,
-      "message": "Extraction algorithms test passed",
-      "details": {
-        "extraction_results": [
-          {
-            "company": "特斯拉",
-            "competitors_found": 5,
-            "quality_score": 40.0,
-            "real_matches": 2,
-            "extraction_success": true
-          },
-          {
-            "company": "华为",
-            "competitors_found": 5,
-            "quality_score": 20.0,
-            "real_matches": 1,
-            "extraction_success": true
-          }
-        ]
-      },
-      "timestamp": "2025-08-27T05:17:18.277528"
-    },
-    {
-      "test": "Perplexity API Deep Search Integration",
-      "success": true,
-      "message": "Deep search integration successful",
-      "details": {
-        "response_time_seconds": 25.309311,
-        "competitors_found": 5,
-        "deep_search_indicators": {
-          "response_time_adequate": true,
-          "sufficient_competitors": true,
-          "detailed_scoring": true,
-          "varied_positions": true,
-          "no_generic_names": true
-        },
-        "competitor_details": [
-          {
-            "name": "华为技术",
-            "score": 85,
-            "position": "领导者"
-          },
-          {
-            "name": "腾讯",
-            "score": 82,
-            "position": "领导者"
-          },
-          {
-            "name": "阿里巴巴",
-            "score": 80,
-            "position": "领导者"
-          },
-          {
-            "name": "百度",
-            "score": 76,
-            "position": "挑战者"
-          },
-          {
-            "name": "小米科技",
-            "score": 72,
-            "position": "挑战者"
-          }
-        ]
-      },
-      "timestamp": "2025-08-27T05:17:43.588803"
-    },
-    {
-      "test": "Dynamic Scoring System Test",
-      "success": true,
-      "message": "✅ Dynamic scoring system working correctly with scores ranging from 72 to 85",
+      "message": "✅ Found real GPU competitors: AMD, Intel, 高通 (Qualcomm), 博通 (Broadcom), 联发科 (MediaTek)",
       "details": {
         "total_competitors": 5,
-        "score_range": {
-          "min": 72,
-          "max": 85
-        },
-        "score_distribution": [
-          85,
-          82,
-          80,
-          76,
-          72
+        "real_competitors_found": [
+          "AMD",
+          "Intel",
+          "高通 (Qualcomm)",
+          "博通 (Broadcom)",
+          "联发科 (MediaTek)"
         ],
-        "position_distribution": [
-          "领导者",
-          "领导者",
-          "领导者",
-          "挑战者",
-          "挑战者"
+        "generic_competitors_found": [],
+        "all_competitors": [
+          "AMD",
+          "Intel",
+          "高通 (Qualcomm)",
+          "博通 (Broadcom)",
+          "联发科 (MediaTek)"
         ],
-        "valid_score_range": true,
-        "reasonable_variation": true,
-        "position_alignment": true,
-        "unique_scores": true,
-        "position_alignment_issues": 0
+        "has_real_competitors": true,
+        "no_generic_companies": true
       },
-      "timestamp": "2025-08-27T05:17:44.060397"
+      "timestamp": "2025-08-27T06:34:42.334606"
+    },
+    {
+      "test": "Company Research Real Data",
+      "success": false,
+      "message": "❌ Data quality issues: Low/invalid score; No narrative themes",
+      "details": {
+        "has_placeholders": false,
+        "placeholder_fields": [],
+        "overall_score": null,
+        "narrative_themes_count": 0,
+        "strengths_count": 4,
+        "data_quality_summary": {
+          "company_name": "",
+          "overall_score": 0,
+          "brand_archetype": "",
+          "competitive_position": "",
+          "narrative_themes": [],
+          "strengths": [
+            "在行业中具有领导地位和强大影响力",
+            "品牌知名度和市场认知度极高",
+            "技术创新能力和数字化转型经验丰富",
+            "在人工智能技术应用方面具有先发优势"
+          ],
+          "improvements": [
+            "巩固行业领导地位，持续创新发展",
+            "探索新兴市场机会，扩大业务版图",
+            "提升品牌国际化水平和全球影响力",
+            "加强AI引擎优化，提升搜索可见性"
+          ]
+        }
+      },
+      "timestamp": "2025-08-27T06:34:42.432030"
+    },
+    {
+      "test": "Website Access Functionality",
+      "success": true,
+      "message": "Website access test successful - 48.4s response time",
+      "details": {
+        "response_time_seconds": 48.36542,
+        "overall_score": 94,
+        "strengths_count": 4,
+        "themes_count": 4,
+        "has_detailed_analysis": true,
+        "reasonable_response_time": true
+      },
+      "timestamp": "2025-08-27T06:35:30.799512"
+    },
+    {
+      "test": "Model Update Effectiveness",
+      "success": true,
+      "message": "Model effectiveness test: 2/2 successful (100.0%)",
+      "details": {
+        "successful_analyses": 2,
+        "total_tests": 2,
+        "success_rate_percent": 100.0,
+        "model_working": true
+      },
+      "timestamp": "2025-08-27T06:37:00.997635"
     }
   ],
-  "timestamp": "2025-08-27T05:17:44.062100"
+  "timestamp": "2025-08-27T06:37:00.999160"
 }
