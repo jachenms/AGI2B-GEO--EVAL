@@ -7,22 +7,19 @@
   "test_results": [
     {
       "test": "Backend Health Check",
-      "success": true,
-      "message": "Backend is running and accessible",
+      "success": false,
+      "message": "Failed to connect to backend: HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=10)",
       "details": {
-        "status_code": 200,
-        "response": {
-          "message": "AGI2B 品牌AI分析专家 API 服务正常运行"
-        }
+        "error": "HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=10)"
       },
-      "timestamp": "2025-08-27T05:00:05.850539"
+      "timestamp": "2025-08-27T05:02:21.958457"
     },
     {
       "test": "NVIDIA Enhanced Competitor Analysis",
       "success": false,
       "message": "❌ Competitor analysis issues: No real competitors identified",
       "details": {
-        "analysis_id": "analysis_20250827_050123",
+        "analysis_id": "analysis_20250827_050409",
         "company_name": "英伟达",
         "overall_score": 85,
         "competitors_found": 5,
@@ -76,23 +73,38 @@
           "no_generic_names": true
         }
       },
-      "timestamp": "2025-08-27T05:02:03.619251"
+      "timestamp": "2025-08-27T05:04:10.817330"
     },
     {
       "test": "Competitor Extraction Algorithms Test",
-      "success": false,
-      "message": "Extraction algorithms test failed: HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=120)",
+      "success": true,
+      "message": "Extraction algorithms test passed",
       "details": {
-        "error": "HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=120)"
+        "extraction_results": [
+          {
+            "company": "特斯拉",
+            "competitors_found": 5,
+            "quality_score": 40.0,
+            "real_matches": 2,
+            "extraction_success": true
+          },
+          {
+            "company": "华为",
+            "competitors_found": 5,
+            "quality_score": 20.0,
+            "real_matches": 1,
+            "extraction_success": true
+          }
+        ]
       },
-      "timestamp": "2025-08-27T05:04:03.790347"
+      "timestamp": "2025-08-27T05:05:48.884703"
     },
     {
       "test": "Perplexity API Deep Search Integration",
       "success": true,
       "message": "Deep search integration successful",
       "details": {
-        "response_time_seconds": 50.587543,
+        "response_time_seconds": 37.610127,
         "competitors_found": 5,
         "deep_search_indicators": {
           "response_time_adequate": true,
@@ -129,7 +141,7 @@
           }
         ]
       },
-      "timestamp": "2025-08-27T05:04:54.378217"
+      "timestamp": "2025-08-27T05:06:26.496739"
     },
     {
       "test": "Dynamic Scoring System Test",
@@ -161,8 +173,8 @@
         "unique_scores": true,
         "position_alignment_issues": 0
       },
-      "timestamp": "2025-08-27T05:05:18.443667"
+      "timestamp": "2025-08-27T05:06:26.613847"
     }
   ],
-  "timestamp": "2025-08-27T05:05:18.445108"
+  "timestamp": "2025-08-27T05:06:26.615479"
 }
