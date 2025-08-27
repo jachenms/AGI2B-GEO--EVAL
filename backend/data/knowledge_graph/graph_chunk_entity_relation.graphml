@@ -54,66 +54,70 @@
 <node id="竞争对手A">
   <data key="d0">竞争对手A</data>
   <data key="d1">organization</data>
-  <data key="d2">竞争对手A is a prominent competitor in the technology sector, recognized as a market leader. It boasts a higher brand score of 79, although there is also mention of a performance score of 82 in one description, indicating some disparities in reported scores. The organization has established itself as a significant rival to major brands such as IBM, 英伟达, 小米, 苹果公司, 神州数码, Microsoft, and Intel. Its performance scores have shown some fluctuations, ranging between 68 and 82, with notable scores of 76, 78, and 79, while experiencing lower ratings of 70, 71, and 73.
+  <data key="d2">竞争对手A is a competitor of力捷丰电子科技, rated 80 and recognized as a market leader.&lt;SEP&gt;竞争对手A is a prominent competitor in the technology sector, recognized as a market leader. It boasts a higher brand score of 79, although there is also mention of a performance score of 82 in one description, indicating some disparities in reported scores. The organization has established itself as a significant rival to major brands such as IBM, 英伟达, 小米, 苹果公司, 神州数码, Microsoft, and Intel. Its performance scores have shown some fluctuations, ranging between 68 and 82, with notable scores of 76, 78, and 79, while experiencing lower ratings of 70, 71, and 73.
 
-Despite these variations, 竞争对手A's overall influence and competitiveness remain strong, solidifying its position as a leading force in the industry. The discrepancies in scoring indicate that while the brand is consistently high-performing, some variations in assessment exist, though these do not undermine its status as a market leader. Its dominant role within the technology sector is affirmed by its strong ratings and competitive relationships, particularly with Microsoft.</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b12b1ba61f12916187dadb4f6b05e163&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+Despite these variations, 竞争对手A's overall influence and competitiveness remain strong, solidifying its position as a leading force in the industry. The discrepancies in scoring indicate that while the brand is consistently high-performing, some variations in assessment exist, though these do not undermine its status as a market leader. Its dominant role within the technology sector is affirmed by its strong ratings and competitive relationships, particularly with Microsoft.&lt;SEP&gt;竞争对手A是一家评分为68的公司，在市场中处于领导者地位。</data>
+  <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-b12b1ba61f12916187dadb4f6b05e163&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756216586</data>
+  <data key="d5">1756261429</data>
 </node>
 <node id="竞争对手B">
   <data key="d0">竞争对手B</data>
   <data key="d1">organization</data>
-  <data key="d2">竞争对手B is positioned as a market challenger in the technology sector, with a competitive rating that has varied from 63 to 74, and currently holds a score of 71. This entity competes against well-established brands, including IBM, Intel, NVIDIA, Xiaomi, Apple, and major corporations like Microsoft. It is recognized for its resilience and adaptability, effectively navigating the complexities of the industry while striving to differentiate itself in a competitive landscape. The fluctuating performance of 竞争对手B, as indicated by its competitive ratings, reflects a dynamic presence within the market. Overall, 竞争对手B plays a significant role as a challenger among its peers, showcasing both strength and the potential for growth.</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b12b1ba61f12916187dadb4f6b05e163&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+  <data key="d2">竞争对手B is a competitor of力捷丰电子科技, rated 72 and recognized as a challenger in the market.&lt;SEP&gt;竞争对手B is positioned as a market challenger in the technology sector, with a competitive rating that has varied from 63 to 74, and currently holds a score of 71. This entity competes against well-established brands, including IBM, Intel, NVIDIA, Xiaomi, Apple, and major corporations like Microsoft. It is recognized for its resilience and adaptability, effectively navigating the complexities of the industry while striving to differentiate itself in a competitive landscape. The fluctuating performance of 竞争对手B, as indicated by its competitive ratings, reflects a dynamic presence within the market. Overall, 竞争对手B plays a significant role as a challenger among its peers, showcasing both strength and the potential for growth.&lt;SEP&gt;竞争对手B是一家评分为60的公司，地位为挑战者。</data>
+  <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-b12b1ba61f12916187dadb4f6b05e163&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756216585</data>
+  <data key="d5">1756261429</data>
 </node>
 <node id="竞争对手C">
   <data key="d0">竞争对手C</data>
   <data key="d1">organization</data>
-  <data key="d2">竞争对手C is a niche player in the technology sector, identified with a competitive score that primarily fluctuates between 55 to 69, although the score of 66 is the most consistently highlighted. It is recognized as a competitor alongside major companies such as 英伟达 (NVIDIA), 英特尔 (Intel), and 微软 (Microsoft). While its overall ratings are generally lower than those of larger firms like 小米 (Xiaomi), 苹果公司 (Apple), and 神州数码 (Digital China), 竞争对手C effectively leverages its specialized focus to compete in specific market segments. This unique strategy allows it to maintain a distinct presence in the competitive landscape, underscoring its significance as a player within its niche.</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b12b1ba61f12916187dadb4f6b05e163&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+  <data key="d2">竞争对手C is a competitor of力捷丰电子科技, rated 67 and identified as a niche player.&lt;SEP&gt;竞争对手C is a niche player in the technology sector, identified with a competitive score that primarily fluctuates between 55 to 69, although the score of 66 is the most consistently highlighted. It is recognized as a competitor alongside major companies such as 英伟达 (NVIDIA), 英特尔 (Intel), and 微软 (Microsoft). While its overall ratings are generally lower than those of larger firms like 小米 (Xiaomi), 苹果公司 (Apple), and 神州数码 (Digital China), 竞争对手C effectively leverages its specialized focus to compete in specific market segments. This unique strategy allows it to maintain a distinct presence in the competitive landscape, underscoring its significance as a player within its niche.&lt;SEP&gt;竞争对手C是一家评分为55的公司，地位为利基玩家。</data>
+  <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-b12b1ba61f12916187dadb4f6b05e163&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756216585</data>
+  <data key="d5">1756261429</data>
 </node>
 <node id="品牌情感分析">
   <data key="d0">品牌情感分析</data>
-  <data key="d1">category</data>
-  <data key="d2">The 品牌情感分析, or Brand Sentiment Analysis, is a comprehensive assessment aimed at evaluating the emotional sentiments associated with several notable brands, including 小米 (Xiaomi), 苹果手机 (Apple), 百度 (Baidu), 微软 (Microsoft), and 英伟达 (NVIDIA). 
+  <data key="d1">event</data>
+  <data key="d2">The 品牌情感分析, or Brand Sentiment Analysis, serves as a detailed evaluation focused on the emotional sentiments associated with several prominent brands, including 小米 (Xiaomi), 苹果手机 (Apple), 百度 (Baidu), 微软 (Microsoft), and 英伟达 (NVIDIA). 
 
-The analysis reveals that the sentiment towards 小米 is generally positive, although a specific numerical score for this brand is not provided. In the case of 苹果手机, the sentiment is quantified at 3.8, indicating a favorable perception among consumers. Similarly, the overall sentiment regarding 百度 is acknowledged as positive, yet it lacks a specific sentiment score. For 英伟达, the sentiment is reported positively with a score of 3.9, highlighting a strong favorability among consumers. Additionally, 微软 is also reflected to have a generally positive sentiment with a score reported as 3.8, contributing to the trend of favorable emotional sentiments across the brands being examined.
+This analysis indicates that sentiment towards 小米 is generally positive, although it does not provide a specific numerical score. For 苹果手机, the sentiment is quantified at 3.8, indicating a favorable view among consumers. 百度 is acknowledged to have a positive sentiment, but it lacks a specific score. In the case of 英伟达, the sentiment is similarly positive, with a score of 3.9, suggesting strong consumer favorability. 
 
-In conclusion, the 品牌情感分析 elucidates brand image and consumer attitudes by evaluating emotional inclinations backed by respective sentiment scores. This analysis indicates a prevailing trend of positive sentiments towards 小米, 苹果手机, and other brands included in the study, underlining a robust consumer favorability across the assessed brands.&lt;SEP&gt;品牌情感分析是对微软整体情感倾向的评估，其情感评分为3.7，显示出积极的情绪。&lt;SEP&gt;品牌情感分析是对微软品牌在市场中的认知和情感倾向的综合评估。</data>
-  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b12b1ba61f12916187dadb4f6b05e163&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+With regard to 微软, the overall sentiment is typically positive; however, it presents a slight variance in numerical scores across different descriptions. While some assessments report a sentiment score of 3.7, others maintain that it is 3.8. Regardless, the overall indication remains that it has a generally positive sentiment. 
+
+In summary, the 品牌情感分析 highlights the emotional inclinations of consumers towards these brands, showcasing a trend of positive sentiment across the board. The analysis provides valuable insights into brand image and consumer attitudes, reinforcing the perception of robust consumer favorability towards 小米, 苹果手机, and the other brands mentioned.</data>
+  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-b12b1ba61f12916187dadb4f6b05e163</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756216583</data>
+  <data key="d5">1756226777</data>
 </node>
 <node id="行业专长">
   <data key="d0">行业专长</data>
   <data key="d1">category</data>
-  <data key="d2">行业专长 is a theme that signifies expertise within the industry, playing a significant role in the brand narratives of both 英伟达 (NVIDIA) and 苹果公司 (Apple). It highlights the specialization and deep knowledge that these companies possess within the consumer electronics industry. For 英伟达, 行业专长 specifically refers to their professional knowledge and capabilities in the development of products and services, showcasing their leadership in technology and innovation. Similarly, for 苹果公司, 行业专长 underlines their area of professional expertise, contributing to their reputation and branding within the market. Overall, 行业专长 represents a crucial aspect of how both 英伟达 and 苹果公司 communicate their strengths and competitive advantages in the consumer electronics landscape.&lt;SEP&gt;行业专长describes the specialized expertise that英特尔possesses within its field.</data>
-  <data key="d3">chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433</data>
+  <data key="d2">行业专长 is a theme that signifies expertise within the industry, playing a significant role in the brand narratives of both 英伟达 (NVIDIA) and 苹果公司 (Apple). It highlights the specialization and deep knowledge that these companies possess within the consumer electronics industry. For 英伟达, 行业专长 specifically refers to their professional knowledge and capabilities in the development of products and services, showcasing their leadership in technology and innovation. Similarly, for 苹果公司, 行业专长 underlines their area of professional expertise, contributing to their reputation and branding within the market. Overall, 行业专长 represents a crucial aspect of how both 英伟达 and 苹果公司 communicate their strengths and competitive advantages in the consumer electronics landscape.&lt;SEP&gt;行业专长describes the specialized expertise that英特尔possesses within its field.&lt;SEP&gt;行业专长代表公司在其所处行业中的专业能力和经验。</data>
+  <data key="d3">chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756197863</data>
+  <data key="d5">1756224578</data>
 </node>
 <node id="服务质量">
   <data key="d0">服务质量</data>
   <data key="d1">category</data>
-  <data key="d2">服务质量 refers to the quality of service provided by various companies, including 小米, 苹果公司, and 英伟达. It is a significant aspect of brand analysis, highlighting the importance of customer service levels, particularly for 苹果公司, where it is noted as one of the central themes in brand narrative. For 英伟达, 服务质量 is also a crucial focus, affecting both customer satisfaction and market performance, and is indicative of the brand's strength in the industry. In summary, 服务质量 encapsulates the commitment to high-quality service across these brands, underlining its role in fostering consumer trust and loyalty.&lt;SEP&gt;服务质量refers to the quality of services provided by英特尔, indicating a focus on maintaining high standards.</data>
-  <data key="d3">chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433</data>
+  <data key="d2">服务质量 refers to the quality of service provided by various companies, including 小米, 苹果公司, and 英伟达. It is a significant aspect of brand analysis, highlighting the importance of customer service levels, particularly for 苹果公司, where it is noted as one of the central themes in brand narrative. For 英伟达, 服务质量 is also a crucial focus, affecting both customer satisfaction and market performance, and is indicative of the brand's strength in the industry. In summary, 服务质量 encapsulates the commitment to high-quality service across these brands, underlining its role in fostering consumer trust and loyalty.&lt;SEP&gt;服务质量refers to the quality of services provided by英特尔, indicating a focus on maintaining high standards.&lt;SEP&gt;服务质量是指公司提供服务的标准和满意度，明途科技在这方面具备竞争优势。</data>
+  <data key="d3">chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756197863</data>
+  <data key="d5">1756224578</data>
 </node>
 <node id="AI引擎分析">
   <data key="d0">AI引擎分析</data>
   <data key="d1">event</data>
-  <data key="d2">AI引擎分析 encompasses a comprehensive evaluation process carried out by various AI engines to analyze brand sentiment and market position for key entities, including notable companies like Apple and 微软 (Microsoft). This analysis utilizes multiple AI models to assess aspects such as brand sentiment, content quality, emotional scoring, and the frequency of mentions across various platforms. 
+  <data key="d2">AI引擎分析 refers to a comprehensive evaluation process conducted by various AI engines that analyzes brand sentiment and market position for key entities, including notable companies like Apple and 微软 (Microsoft). This analysis harnesses multiple AI models to assess critical aspects such as brand sentiment, content quality, emotional scoring, and the frequency of brand mentions across various platforms.
 
-The process aims to provide detailed insights into brand performance and public perception, offering a multi-dimensional analysis of brand sentiment and competitive insights. AI引擎分析 highlights the innovative AI technologies and market leadership positions of the tested companies and incorporates diverse artificial intelligence tools and methods to ensure thorough evaluations. Collectively, this analysis showcases the emotional scoring of brands and reveals critical competitive insights, ultimately reflecting the broader implications of AI technology in understanding and enhancing brand dynamics.&lt;SEP&gt;AI引擎分析refers to the results produced through the analysis of different AI engines on微软's brand perception.&lt;SEP&gt;AI引擎分析是对微软品牌情感进行的多维度分析，包括不同AI引擎的情感评分和内容质量评价。</data>
-  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+The primary aim of AI引擎分析 is to provide detailed insights into brand performance and public perception, resulting in a multi-dimensional analysis of brand sentiment and competitive insights. This innovative approach not only highlights the AI technologies and market leadership of the evaluated companies but also incorporates a diverse range of artificial intelligence tools and methods to ensure thorough evaluations. Consequently, AI引擎分析 showcases the emotional scoring of brands and reveals vital competitive insights, reflecting the broader implications of AI technology in understanding and enhancing brand dynamics.
+
+Additionally, AI引擎分析 specifically emphasizes the results generated from the analysis of微软's brand perception, presenting a multidimensional assessment that includes emotional scoring and content quality evaluations from different AI engines. This process displays the varying perspectives and data analysis results regarding the微软 brand, further enriching the understanding of its market position and emotional resonance among consumers.&lt;SEP&gt;AI引擎分析indicates an analysis process utilizing AI engines, which provided a sentiment score of 4.0 for力捷丰电子科技.</data>
+  <data key="d3">chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756216582</data>
+  <data key="d5">1756261430</data>
 </node>
 <node id="ChatGPT分析">
   <data key="d0">ChatGPT分析</data>
@@ -129,21 +133,21 @@ Overall, ChatGPT分析 provides valuable insights into brand sentiment and conte
 </node>
 <node id="Perplexity分析">
   <data key="d0">Perplexity分析</data>
-  <data key="d1">category</data>
+  <data key="d1">event</data>
   <data key="d2">Perplexity分析 is a sentiment analysis tool that evaluates brand sentiment for various entities, including 微软 (Microsoft) and 苹果公司 (Apple). According to its assessments, both 微软 and 苹果公司 have received a sentiment score of 3.8, which reflects a positive perception of their brands. 
 
-The analysis includes insights into brand recognition and market position, with 微软 being specifically highlighted for its brand sentiment score of 3.8. Additionally, the analysis indicates that there have been 70 mentions related to these brands, emphasizing the significance of content quality in the evaluations. Overall, Perplexity分析 provides a coherent perspective on brand sentiment, focusing on both recognition and sentiment strength for these leading companies in the technology sector.&lt;SEP&gt;Perplexity分析显示微软品牌的情感评分为3.8，透露出品牌认知和市场地位的相关内容。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055</data>
+The analysis includes insights into brand recognition and market position, with 微软 being specifically highlighted for its brand sentiment score of 3.8. Additionally, the analysis indicates that there have been 70 mentions related to these brands, emphasizing the significance of content quality in the evaluations. Overall, Perplexity分析 provides a coherent perspective on brand sentiment, focusing on both recognition and sentiment strength for these leading companies in the technology sector.&lt;SEP&gt;Perplexity分析显示微软品牌的情感评分为3.8，透露出品牌认知和市场地位的相关内容。&lt;SEP&gt;Perplexity分析refers to an analysis process providing sentiment scores and insights about力捷丰电子科技.</data>
+  <data key="d3">chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756215436</data>
+  <data key="d5">1756261430</data>
 </node>
 <node id="Gemini分析">
   <data key="d0">Gemini分析</data>
-  <data key="d1">category</data>
-  <data key="d2">Gemini分析 is an analytical report generated by Gemini that assesses both Microsoft and Apple’s technological innovation and brand recognition. For Microsoft, Gemini分析 delivers insights indicating a brand recognition sentiment score of 3.5 and highlights its technological innovation, with a sentiment score also reflecting significant brand awareness at 3.3. In its analysis of Apple, Gemini分析 provides an emotional score of 3.5 while also addressing the brand's awareness. Additionally, the analysis includes a sentiment score of 3.7 related to technological innovation and brand recognition, with 82 mentions emphasizing these aspects. Overall, Gemini分析 offers a comprehensive evaluation of both companies, focusing on their emotional scores and brand visibility within the technology sector.&lt;SEP&gt;Gemini分析的情感评分为3.3，聚焦于品牌认知和市场表现。</data>
-  <data key="d3">chunk-e2c30f5a1831d3b378d7900e100c8493&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055</data>
+  <data key="d1">event</data>
+  <data key="d2">Gemini分析 is an analytical report generated by Gemini that assesses both Microsoft and Apple’s technological innovation and brand recognition. For Microsoft, Gemini分析 delivers insights indicating a brand recognition sentiment score of 3.5 and highlights its technological innovation, with a sentiment score also reflecting significant brand awareness at 3.3. In its analysis of Apple, Gemini分析 provides an emotional score of 3.5 while also addressing the brand's awareness. Additionally, the analysis includes a sentiment score of 3.7 related to technological innovation and brand recognition, with 82 mentions emphasizing these aspects. Overall, Gemini分析 offers a comprehensive evaluation of both companies, focusing on their emotional scores and brand visibility within the technology sector.&lt;SEP&gt;Gemini分析的情感评分为3.3，聚焦于品牌认知和市场表现。&lt;SEP&gt;Gemini分析represents another analytical report on力捷丰电子科技's brand perception and market presence.</data>
+  <data key="d3">chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-e2c30f5a1831d3b378d7900e100c8493</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756215437</data>
+  <data key="d5">1756261430</data>
 </node>
 <node id="品牌优势">
   <data key="d0">品牌优势</data>
@@ -156,10 +160,10 @@ The analysis includes insights into brand recognition and market position, with 
 <node id="小米">
   <data key="d0">小米</data>
   <data key="d1">organization</data>
-  <data key="d2">小米 is a consumer electronics company based in Beijing, China, renowned for its innovative smart hardware and product offerings, which encompass smartphones and smart home devices. The company has received a competitive rating of 72, establishing it as a challenger in the smart device market. This rating underscores 小米's capability to effectively compete against established leaders such as Apple, as well as other rivals including Tencent, 百度, and 微软. Overall, 小米 exhibits significant competitiveness and innovation within the technology sector, positioning itself as a noteworthy player in the competitive landscape.</data>
-  <data key="d3">chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53</data>
+  <data key="d2">小米 is a consumer electronics company based in Beijing, China, recognized for its innovative smart hardware and product offerings, which include smartphones and smart home devices. The company has achieved a competitive rating of 72, establishing it as a challenger in the smart device market. This rating highlights 小米's ability to effectively compete with established leaders such as Apple, as well as notable rivals including Tencent, 百度, and 微软. Furthermore, 小米 is specifically categorized as a challenger competitor to 浪潮通信, reinforcing its position within the technology industry. Overall, 小米 demonstrates considerable competitiveness and innovation, positioning itself as a significant player in the dynamic and competitive landscape of technology.&lt;SEP&gt;小米是小米汽车的竞争对手之一，评分为72，地位为挑战者。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756205733</data>
+  <data key="d5">1756226770</data>
 </node>
 <node id="中国北京">
   <data key="d0">中国北京</data>
@@ -196,30 +200,36 @@ The analysis includes insights into brand recognition and market position, with 
 <node id="ChatGPT">
   <data key="d0">ChatGPT</data>
   <data key="d1">organization</data>
-  <data key="d2">ChatGPT is an AI analytical engine providing sentiment analysis and narrative themes regarding Microsoft's market position, indicated by a sentiment score of 4.0 and various analytical insights.&lt;SEP&gt;ChatGPT is an advanced AI engine recognized for its expertise in sentiment analysis and market performance evaluation. It has shown consistent effectiveness in analyzing various entities, including Microsoft (微软), Han's Information (汉得信息), Xiaomi (小米), and Nvidia (英伟达), providing valuable insights and sentiment scores. For Microsoft, ChatGPT assigned a positive sentiment score of 4.0, which reflects an overall favorable brand perception. In the case of Han's Information, ChatGPT emphasized the brand's market performance and influence, while its assessment of Xiaomi highlighted the themes of AI technology innovation and the brand's leadership status. Additionally, ChatGPT evaluated Nvidia, reporting a sentiment score of 4.0, alongside a detailed analysis of engagement metrics and mentions. With a high content quality score of 0.75, ChatGPT serves as a powerful analytical tool, delivering comprehensive sentiment evaluations and competitive insights that illuminate brand narratives and their market impact. Overall, ChatGPT demonstrates its capability in AI-driven market analysis, reinforcing its role in understanding brand sentiment and market dynamics.&lt;SEP&gt;ChatGPT是进行品牌情感分析的AI工具之一，提供情感评分和叙事主题的评估。</data>
-  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+  <data key="d2">ChatGPT is an AI engine that analyzed客小帮, providing an emotional score of 4.0 and insight into AI technology innovation and market leadership.&lt;SEP&gt;ChatGPT is an advanced AI analytical engine that specializes in sentiment analysis and market performance evaluation. It is recognized for its expertise in providing insights into various entities, including Microsoft (微软), Han's Information (汉得信息), Xiaomi (小米), and Nvidia (英伟达). ChatGPT has assigned a positive sentiment score of 4.0 to Microsoft, reflecting an overall favorable brand perception. In its assessments, ChatGPT emphasizes the market performance and influence of Han's Information, while highlighting themes of AI technology innovation and leadership status for Xiaomi. Additionally, Nvidia is also rated with a sentiment score of 4.0, accompanied by a detailed analysis of engagement metrics and mentions.
+
+ChatGPT achieves a high content quality score of 0.75, showcasing its effectiveness as a powerful analytical tool. It delivers comprehensive sentiment evaluations and competitive insights that illuminate brand narratives and their market impact. Overall, ChatGPT demonstrates significant capability in AI-driven market analysis, reinforcing its role in understanding brand sentiment and navigating market dynamics.&lt;SEP&gt;ChatGPT是用于品牌情感分析的一种AI引擎，其情感评分为4.0，强调AI技术创新与市场领导地位。</data>
+  <data key="d3">chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756216582</data>
+  <data key="d5">1756226770</data>
 </node>
 <node id="Perplexity">
   <data key="d0">Perplexity</data>
   <data key="d1">organization</data>
-  <data key="d2">Perplexity is an advanced AI engine and analytical tool focused on assessing brand sentiment and recognition. It offers various metrics, including a consistent sentiment score of 3.8 for its own brand, reflecting its capabilities in evaluating brand performance. Perplexity conducts in-depth analyses on the brand recognition and market positions of several notable entities, such as Xiaomi (小米), Hand Information Technology (汉得信息), Microsoft (微软), and IBM, along with companies like NVIDIA (英伟达), for which it also reported a sentiment score of 3.8.
+  <data key="d2">Perplexity is an advanced AI engine and analytical tool that specializes in evaluating brand sentiment and recognition across various markets. It offers a range of metrics, including a notable sentiment score of 3.8, which it has consistently achieved for its own brand as well as for other significant entities such as Microsoft, Xiaomi, Hand Information Technology, IBM, and NVIDIA. This score indicates a positive overall perception of these brands, showcasing Perplexity's effectiveness in assessing brand performance.
 
-By providing insights into brand perception and content quality, Perplexity illuminates how different brands are positioned in the market. Its multifaceted analyses enhance the understanding of consumer sentiment and brand dynamics, making it a valuable resource for evaluating brand performance in terms of sentiment and awareness. Overall, Perplexity serves as a critical tool for businesses seeking to comprehend and improve their brand reputation and recognition within the market.&lt;SEP&gt;Perplexity is another AI analytical engine that evaluates Microsoft's brand sentiment, yielding a sentiment score of 3.8, indicating a positive overall perception.&lt;SEP&gt;Perplexity也是品牌情感分析的AI工具之一，评估情感评分和品牌认知。</data>
-  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+The tool is designed to conduct in-depth analyses of brand recognition and market positioning, providing valuable insights into how different brands are perceived by consumers. By illuminating aspects of brand sentiment and content quality, Perplexity enhances the understanding of consumer sentiment and brand dynamics, making it an essential resource for businesses aiming to comprehend and enhance their brand reputation and visibility in the market.
+
+Additionally, the descriptions highlight that Perplexity performs solidly in emotional analysis and brand cognition, confirming its role as a crucial instrument for evaluating and improving brand performance in terms of sentiment and awareness. Overall, Perplexity stands out as a critical analytical tool for businesses striving to navigate the complexities of brand perception within competitive markets.&lt;SEP&gt;Perplexity is another AI engine that analyzed客小帮with an emotional score of 3.8 and focused on brand cognition and market position.&lt;SEP&gt;Perplexity是另一个AI引擎，针对品牌进行情感分析，情感评分为3.8，强调品牌认知和市场地位。</data>
+  <data key="d3">chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756216582</data>
+  <data key="d5">1756226770</data>
 </node>
 <node id="Gemini">
   <data key="d0">Gemini</data>
   <data key="d1">organization</data>
-  <data key="d2">Gemini is an AI analytical engine that assesses Microsoft's market performance and brand recognition, reporting a sentiment score of 3.5 and content quality measures.&lt;SEP&gt;Gemini is an advanced AI engine developed for sentiment analysis and emotional assessment, currently utilized by IBM. It reports a general emotional score of 3.1 while providing detailed evaluations of various brands. Notably, Gemini has been used to assess major entities, including Microsoft (微软), Han Information (汉得信息), and Xiaomi (小米). In its analysis of Microsoft, Gemini reported a higher sentiment score of 3.7, reflecting positively on the brand's recognition and market performance. For Han Information, the tool identified strengths in the company's industry presence and innovation, while the analysis of Xiaomi focused on product quality and its influence in the market.
+  <data key="d2">Gemini is an AI engine that evaluated客小帮, providing an emotional score of 3.7 and noting the brand's recognition and quality in digital transformation.&lt;SEP&gt;Gemini is an advanced AI analytics engine developed for sentiment analysis and emotional assessment, currently utilized by IBM. It plays a critical role in evaluating brand awareness and product quality, successfully reporting various sentiment scores across several major entities. Specifically, Gemini has been employed to analyze Microsoft, Han Information, Xiaomi, and NVIDIA, showcasing its versatility in handling different brands within the tech industry.
 
-Additionally, Gemini has been used to evaluate the market leadership and consumer sentiment regarding NVIDIA (英伟达), achieving a sentiment score of 3.5 in its analysis. The tool not only provides sentiment scores but also includes insights into brand awareness and strategies for enhancing performance in a competitive environment. Furthermore, Gemini offers a content quality score of 0.85, underscoring its comprehensive analytical capabilities in understanding consumer perceptions and improving brand strategies.&lt;SEP&gt;Gemini是另一个用于品牌情感分析的AI工具，负责提供情感评分和竞争洞察。</data>
-  <data key="d3">chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
+In its assessments, Gemini has reported a sentiment score of 3.7 for Microsoft, which reflects positively on the brand's recognition and market performance. For NVIDIA, the sentiment score was recorded at 3.5, further indicating strong consumer sentiment. The analysis of Han Information highlighted the company's strengths in industry presence and innovation, while Xiaomi's evaluation focused on the product quality and its market influence. Overall, Gemini provides detailed evaluations and insights into brand awareness, helping companies enhance their strategies in a competitive environment.
+
+Moreover, Gemini's analytical capabilities include a content quality score of 0.85, emphasizing its effectiveness in understanding consumer perceptions and improving brand strategies. Its comprehensive approach positions Gemini as a valuable tool for brands seeking to optimize their market performance and emotional engagement with consumers. Additionally, it is noted that Gemini functions as a third AI engine, further illustrating its relevance in comparative analyses within the industry.&lt;SEP&gt;Gemini是一款AI引擎，负责评估品牌情感，其情感评分为3.7，重点关注品牌知名度和产品质量。</data>
+  <data key="d3">chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756216583</data>
+  <data key="d5">1756226770</data>
 </node>
 <node id="移动技术优势">
   <data key="d0">移动技术优势</data>
@@ -232,18 +242,18 @@ Additionally, Gemini has been used to evaluate the market leadership and consume
 <node id="中国">
   <data key="d0">中国</data>
   <data key="d1">geo</data>
-  <data key="d2">中国is the geographic location where协创数据operates and has a strong presence in the local market.&lt;SEP&gt;中国is the location where the organization时序图谱洞察引擎operates.&lt;SEP&gt;中国是苹果公司的所在地区，市场潜力巨大。</data>
-  <data key="d3">chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3</data>
+  <data key="d2">中国 is a pivotal country with significant influence on various entities operating within its borders. It is the home of 浪潮通信, a company that benefits from the country's extensive market and user base. Additionally, the geographic landscape of 中国 plays a crucial role for 协创数据, which has established a robust presence in the local market. The organization 时序图谱洞察引擎 also operates within 中国, highlighting the country’s importance as a hub for innovative enterprises. Moreover, 中国 is the region where Apple Inc. is located, presenting substantial market potential and opportunities for growth. Overall, 中国’s diverse and dynamic market environment makes it a key player for various organizations and companies within the technology sector.&lt;SEP&gt;中国is the country where the organization监控杆is located, known for its manufacturing sector and market potential.&lt;SEP&gt;中国是小米汽车的所在地区。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-107a87277a8a2431bf158ebd2eab80ed&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756205729</data>
+  <data key="d5">1756226769</data>
 </node>
 <node id="科技互联网">
   <data key="d0">科技互联网</data>
   <data key="d1">category</data>
-  <data key="d2">科技互联网 is an industry category that encompasses companies focusing on technology and Internet-related services. This classification includes major players such as Apple, Tencent, and Baidu, indicating their technological background and business scope within the digital landscape. Specifically, 科技互联网 serves as a descriptor for Apple’s industry classification, highlighting its engagement in technology and related markets. Similarly, for Tencent, it signifies the company's commitment to digital technology and internet services, while for Baidu, it reflects the company's focus on similar technological and internet-driven offerings.&lt;SEP&gt;科技互联网是微软所在的行业分类，表明公司在技术和互联网解决方案方面的专注。&lt;SEP&gt;科技互联网refers to the category of technology and internet services that the organization operates within.</data>
-  <data key="d3">chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c</data>
+  <data key="d2">科技互联网 is an industry category that encompasses companies focusing on technology and Internet-related services. This classification includes major players such as Apple, Tencent, Baidu, and Microsoft, highlighting their commitment to digital technology and internet solutions. Specifically, 科技互联网 serves as a descriptor for Apple, indicating its engagement in technology and related markets. Similarly, for Tencent and Baidu, it signifies their focus on internet services and technological offerings. Additionally, the classification also applies to 北京凯英信业科技股份有限公司, underscoring its operations within the technology and internet sector. Overall, 科技互联网 encapsulates a broad range of entities dedicated to advancing technology and enhancing internet services.&lt;SEP&gt;科技互联网refers to the technology internet industry in which客小帮is categorized.</data>
+  <data key="d3">chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192752</data>
+  <data key="d5">1756223146</data>
 </node>
 <node id="iPhone">
   <data key="d0">iPhone</data>
@@ -287,45 +297,43 @@ Additionally, Gemini has been used to evaluate the market leadership and consume
 </node>
 <node id="品牌分析知识图谱">
   <data key="d0">品牌分析知识图谱</data>
-  <data key="d1">category</data>
-  <data key="d2">品牌分析知识图谱refers to a brand analysis knowledge graph that includes evaluations and insights about the IBM brand.&lt;SEP&gt;品牌分析知识图谱refers to a brand analysis knowledge graph that outlines the attributes and performance of英伟达.&lt;SEP&gt;品牌分析知识图谱是一项对苹果公司品牌进行综合评估和分析的研究活动。</data>
-  <data key="d3">chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876</data>
+  <data key="d1">event</data>
+  <data key="d2">品牌分析知识图谱 is a comprehensive framework designed for analyzing brand performance, sentiment, and market positioning. It serves as a brand analysis knowledge graph that encompasses evaluations and insights about multiple brands, including IBM, 英伟达 (NVIDIA), and 苹果公司 (Apple). This knowledge graph outlines the attributes and performance metrics of these brands, allowing for a thorough assessment of their market presence and effectiveness. Through this structured analysis, 品牌分析知识图谱 aids in understanding the dynamics of each brand within the competitive landscape.&lt;SEP&gt;品牌分析知识图谱是一种针对品牌的深刻分析工具，涉及情感分析、市场地位及竞争洞察等内容。&lt;SEP&gt;品牌分析知识图谱refers to the report or analysis document discussing the brand evaluation and insights for力捷丰电子科技.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756198872</data>
+  <data key="d5">1756261430</data>
 </node>
 <node id="华为">
   <data key="d0">华为</data>
   <data key="d1">organization</data>
-  <data key="d2">Huawei is a global technology leader based in Shenzhen, China, renowned for its contributions to cloud services and communication networks. The company has garnered a notable brand score of 71, reflecting its significant recognition within the industry. Furthermore, in various assessments, Huawei has achieved a score of 85, indicating its robust market position and competitiveness, particularly in comparison to major players such as Apple, Tencent, Baidu, and Microsoft. 
-
-Recognized for its leadership status in the technology sector, Huawei is consistently rated highly across multiple evaluations, demonstrating its influence and capability in the market. Overall, Huawei stands out as a leading competitor, showcasing its strength and prominence in the technology industry.</data>
-  <data key="d3">chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+  <data key="d2">Huawei is a global technology leader based in Shenzhen, China, recognized for its significant contributions to cloud services and communication networks. The company has achieved a notable brand score of 71, reflecting its strong recognition within the industry. In various evaluations, Huawei has garnered a score of 85, indicating its robust market position and competitiveness, particularly when compared to major players such as Apple, Tencent, Baidu, and Microsoft. As a leading competitor, Huawei is noted for its influence and capability in the technology sector, consistently earning high ratings across multiple assessments. Furthermore, it holds a competitive brand score of 85 in relation to its direct competitor, Inspur Communications, reinforcing its leadership status in the market. Overall, Huawei stands out as a prominent player, showcasing its strength and influence in the technology industry.&lt;SEP&gt;华为是小米汽车的竞争对手之一，评分为85，地位为领导者。</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756205733</data>
+  <data key="d5">1756226769</data>
 </node>
 <node id="腾讯">
   <data key="d0">腾讯</data>
   <data key="d1">organization</data>
-  <data key="d2">Tencent is a leading technology and internet company based in Shenzhen, China. It is renowned for its online gaming and cloud services, contributing to its strong brand reputation, which is underscored by a score of 88, reflecting its prominent market presence. Tencent consistently maintains a leadership position in the industry, with a score of 82 across multiple assessments, indicating its influential role in the digital landscape. In addition to its general market leadership, Tencent is recognized as a significant competitor to notable companies such as Baidu and Microsoft, both of which it also scores 82 against. This highlights Tencent's strength and competitiveness within the technology sector.&lt;SEP&gt;腾讯is identified as a competitor, rated 82 with a leadership position in the market.&lt;SEP&gt;腾讯is another leading technology company with a rating of 82, known for its strong presence in the market.</data>
-  <data key="d3">chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+  <data key="d2">Tencent is a leading technology and internet company based in Shenzhen, China, renowned for its online gaming and cloud services. The company has established a strong brand reputation, reflected by an impressive brand score of 88. This score indicates its prominent market presence and underlines its consistent leadership position in the industry, as indicated by a score of 82 across various assessments. Furthermore, Tencent is recognized as a significant competitor to notable companies such as Baidu, Microsoft, and 浪潮通信, all of which it scores 82 against, emphasizing its strength and competitiveness within the technology sector. Additionally, Tencent is identified as one of the competitors of Xiaomi Automotive, also rated with a score of 82, further asserting its influential role in the tech landscape. Overall, Tencent’s status as a dominant player in the technology industry is solidified by its leadership ranking and competitive scores.</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756205729</data>
+  <data key="d5">1756226774</data>
 </node>
 <node id="阿里巴巴">
   <data key="d0">阿里巴巴</data>
   <data key="d1">organization</data>
-  <data key="d2">Alibaba is a leading entity in the technology sector, consistently rated with a score of 80. This score highlights its strong market position and recognition as a market leader in the industry. Alibaba is a prominent competitor to major firms such as Apple, Tencent, Baidu, and Microsoft, demonstrating significant influence particularly in the e-commerce field. Its leadership status is acknowledged across the industry, affirming its role as a key player in the competitive landscape.&lt;SEP&gt;阿里巴巴is identified as a competitor, rated 80 with a leadership position in the market.&lt;SEP&gt;阿里巴巴is assessed as a leading player with a score of 80 in the technology market.</data>
-  <data key="d3">chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+  <data key="d2">Alibaba is a prominent leader in the technology sector, consistently receiving a score of 80, which emphasizes its strong market position and reputation as a market leader. It is recognized as a major competitor to significant firms such as Apple, Tencent, Baidu, and Microsoft, showcasing its considerable influence, particularly in the e-commerce domain. Additionally, Alibaba is identified as a competitor to 浪潮通信, maintaining the same score of 80, further affirming its leadership status within the industry. The collective evaluation highlights Alibaba's role as a key player in a competitive landscape, characterized by substantial market recognition and influence. Furthermore, Alibaba is also noted as one of the competitors to Xiaomi's automotive division, reinforcing its position as a leader with a score of 80 across various sectors.</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756205729</data>
+  <data key="d5">1756226774</data>
 </node>
 <node id="百度">
   <data key="d0">百度</data>
   <data key="d1">organization</data>
-  <data key="d2">Baidu is a leading technology company based in Beijing, specializing in internet services such as search, cloud services, and large model products. With a competitive score of 76, Baidu is classified as a challenger in the market, indicating its strong engagement with rivals, particularly in the search engine segment where it competes with companies like Tencent. This score suggests that Baidu actively seeks to enhance its market presence and offerings in a competitive landscape.&lt;SEP&gt;百度is identified as a competitor, rated 76 with a challenger status in the market.&lt;SEP&gt;百度is characterized as a challenger in the technology sector with a rating of 76.</data>
-  <data key="d3">chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+  <data key="d2">Baidu is a leading technology company based in Beijing, specializing in internet services including search capabilities, cloud services, and large model products. The company holds a competitive score of 76, categorizing it as a challenger in the technology sector. This score indicates that Baidu is actively engaged with its rivals, particularly in the search engine segment where it competes with other tech giants such as Tencent. In addition to its primary focus areas, Baidu is also recognized as a competitor to the company 浪潮通信, further reaffirming its brand strength and positioning in the technology landscape. Additionally, Baidu is noted to be one of the competitors of 小米汽车 (Xiaomi Auto), indicating its involvement in various technological arenas. Overall, Baidu's status as a challenger reflects its commitment to enhancing its market presence and expanding its offerings amidst a competitive landscape.</data>
+  <data key="d3">chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756205729</data>
+  <data key="d5">1756226774</data>
 </node>
 <node id="全球">
   <data key="d0">全球</data>
@@ -338,18 +346,20 @@ Recognized for its leadership status in the technology sector, Huawei is consist
 <node id="技术创新">
   <data key="d0">技术创新</data>
   <data key="d1">category</data>
-  <data key="d2">The term 技术创新 (technological innovation) represents a central theme of ongoing innovation within technology, prominently associated with notable companies in the industry. In relation to 华为, 技术创新 is highlighted as a key aspect in the analysis of the company's operations and contributions to the technological landscape. Similarly, for 苹果公司 (Apple Inc.), 技术创新 serves as a critical component of its brand narrative, showcasing the company's leadership position and technological prowess in the market. Additionally, 技术创新 is linked to 微软 (Microsoft) as well, where it reflects the theme of technological advancement that is integral to the brand's identity. Overall, 技术创新 encapsulates the focus on technological advancements that are consistently emphasized across various organizations' brand narratives, illustrating their commitment to innovation in the tech sector.&lt;SEP&gt;技术创新represents a core theme in协创数据's branding and operations, emphasizing advances in technology.</data>
-  <data key="d3">chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8</data>
+  <data key="d2">The term 技术创新 (technological innovation) represents a central theme of ongoing innovation within technology, prominently associated with notable companies in the industry. In relation to 华为, 技术创新 is highlighted as a key aspect in the analysis of the company's operations and contributions to the technological landscape. Similarly, for 苹果公司 (Apple Inc.), 技术创新 serves as a critical component of its brand narrative, showcasing the company's leadership position and technological prowess in the market. Additionally, 技术创新 is linked to 微软 (Microsoft) as well, where it reflects the theme of technological advancement that is integral to the brand's identity. Overall, 技术创新 encapsulates the focus on technological advancements that are consistently emphasized across various organizations' brand narratives, illustrating their commitment to innovation in the tech sector.&lt;SEP&gt;技术创新represents a core theme in协创数据's branding and operations, emphasizing advances in technology.&lt;SEP&gt;技术创新refers to technological innovation themes discussed in the brand narrative.</data>
+  <data key="d3">chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756205730</data>
+  <data key="d5">1756222860</data>
 </node>
 <node id="数字化转型">
   <data key="d0">数字化转型</data>
   <data key="d1">category</data>
-  <data key="d2">数字化转型 is a brand narrative category that emphasizes the transformation of businesses through digital technologies. It serves as a major focus and narrative theme for both 微软 (Microsoft) and 苹果公司 (Apple), highlighting their innovative capabilities and adaptability to market changes. Additionally, 数字化转型 is also a significant aspect of 英伟达 (NVIDIA)'s market performance, showcasing the company’s responsiveness to technological changes. Together, these entities illustrate the importance of digital transformation in driving business innovation and market relevance.</data>
-  <data key="d3">chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd</data>
+  <data key="d2">数字化转型 is a key narrative category that focuses on the transformation of businesses through the implementation of digital technologies. This concept is central to the brand narratives of several prominent companies, including 微软 (Microsoft) and 苹果公司 (Apple), both of which underscore their innovative capabilities and adaptability to changing market conditions through their digital transformation efforts. Additionally, 英伟达 (NVIDIA) leverages digital transformation as a crucial element of its market performance, showcasing the company's agility in responding to technological advancements.
+
+Moreover, 数字化转型 also encompasses themes associated with客小帮, indicating a broader focus across various industries and entities on the significance of digital transformation. Furthermore, it represents the strategic approach taken by 监控杆 to enhance its manufacturing capabilities through technological advancements. Collectively, these descriptions illustrate the vital role that digital transformation plays in fostering business innovation and maintaining relevance in the marketplace.</data>
+  <data key="d3">chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-107a87277a8a2431bf158ebd2eab80ed&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756193429</data>
+  <data key="d5">1756223451</data>
 </node>
 <node id="全球市场影响力">
   <data key="d0">全球市场影响力</data>
@@ -361,11 +371,11 @@ Recognized for its leadership status in the technology sector, Huawei is consist
 </node>
 <node id="AI引擎">
   <data key="d0">AI引擎</data>
-  <data key="d1">organization</data>
-  <data key="d2">AI引擎represents various AI technologies analyzed within the context of brand sentiment and performance.&lt;SEP&gt;AI引擎是用于分析品牌情感和市场表现的工具，为企业提供竞争洞察和情感评分。</data>
-  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723</data>
+  <data key="d1">category</data>
+  <data key="d2">AI引擎refers to artificial intelligence technologies utilized in the analysis and optimization processes mentioned in the document.&lt;SEP&gt;AI引擎represents various AI technologies analyzed within the context of brand sentiment and performance.&lt;SEP&gt;AI引擎是用于分析品牌情感和市场表现的工具，为企业提供竞争洞察和情感评分。</data>
+  <data key="d3">chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756190198</data>
+  <data key="d5">1756222860</data>
 </node>
 <node id="竞争洞察">
   <data key="d0">竞争洞察</data>
@@ -378,18 +388,18 @@ Recognized for its leadership status in the technology sector, Huawei is consist
 <node id="明途科技">
   <data key="d0">明途科技</data>
   <data key="d1">organization</data>
-  <data key="d2">明途科技is a company based in成都, specializing in digitalization and government services, rated 65 out of 100, recognized as a challenger in the market with a positive overall sentiment score of 3.7.&lt;SEP&gt;明途科技is a company located in Chengdu that specializes in digitalization and government services, rated as a challenger in its industry.</data>
-  <data key="d3">chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c</data>
+  <data key="d2">明途科技is a company based in成都, specializing in digitalization and government services, rated 65 out of 100, recognized as a challenger in the market with a positive overall sentiment score of 3.7.&lt;SEP&gt;明途科技is a company located in Chengdu that specializes in digitalization and government services, rated as a challenger in its industry.&lt;SEP&gt;明途科技是一家位于成都的公司，主要提供数字人和政务数据服务，属于其他行业，并被认为是专业服务提供商。</data>
+  <data key="d3">chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756188163</data>
+  <data key="d5">1756224577</data>
 </node>
 <node id="成都">
   <data key="d0">成都</data>
   <data key="d1">geo</data>
-  <data key="d2">成都is the geographic location where明途科技is based.&lt;SEP&gt;成都is the geographical location where明途科技is based.</data>
-  <data key="d3">chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c</data>
+  <data key="d2">成都is the geographic location where明途科技is based.&lt;SEP&gt;成都is the geographical location where明途科技is based.&lt;SEP&gt;成都是明途科技的所在地区。</data>
+  <data key="d3">chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756188163</data>
+  <data key="d5">1756224577</data>
 </node>
 <node id="数字化">
   <data key="d0">数字化</data>
@@ -420,26 +430,26 @@ Recognized for its leadership status in the technology sector, Huawei is consist
   <data key="d1">category</data>
   <data key="d2">The term "市场领导地位" (market leadership position) denotes the significant standing of several entities, notably Tencent, 华为 (Huawei), and 英伟达 (NVIDIA), within their respective technology and internet markets. It underscores Tencent's capabilities and competitive edge, highlighting its dominance in the technology and internet sectors. Furthermore, while 华为 is acknowledged as a challenger within its industry, the concept of market leadership encompasses the competitive dynamics among these notable entities.
 
-Additionally, "市场领导地位" reflects the organizations' strong market positions, revealing their competitive status and reputation. For 英伟达, this term serves as a core narrative theme, indicating its substantial influence and role within the relevant market. Collectively, these insights portray a landscape of competition characterized by established leaders and formidable challengers striving for market dominance.&lt;SEP&gt;市场领导地位是另一个品牌叙事主题，体现了英特尔在相关市场中的位置。</data>
-  <data key="d3">chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff</data>
+Additionally, "市场领导地位" reflects the organizations' strong market positions, revealing their competitive status and reputation. For 英伟达, this term serves as a core narrative theme, indicating its substantial influence and role within the relevant market. Collectively, these insights portray a landscape of competition characterized by established leaders and formidable challengers striving for market dominance.&lt;SEP&gt;市场领导地位是另一个品牌叙事主题，体现了英特尔在相关市场中的位置。&lt;SEP&gt;市场领导地位represents the competitive positioning of浪潮通信and its strategy to maintain industry leadership.</data>
+  <data key="d3">chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-1b71c9140d15774c8147b165a937e3b0&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756197941</data>
+  <data key="d5">1756221522</data>
 </node>
 <node id="AI技术创新">
   <data key="d0">AI技术创新</data>
   <data key="d1">category</data>
-  <data key="d2">AI技术创新, or AI technology innovation, represents significant advancements in artificial intelligence aimed at enhancing service delivery and improving competitiveness across various industries. This thematic focus is particularly evident in the brand analyses of leading companies such as Tencent, Microsoft, and Nvidia, each showcasing a strong commitment to advancing AI technologies. Tencent highlights its dedication to AI技术创新 through various innovations, while Microsoft emphasizes its technological advancements in the AI realm. Similarly, Nvidia exemplifies its market leadership by driving innovations within AI technology. Collectively, AI技术创新 is acknowledged as a crucial area for these companies, illustrating their strategic emphasis on leveraging artificial intelligence to foster growth and development in their respective fields. This concept is also noted as a narrative theme that underscores the technological strengths and innovative capabilities of brands in the AI sector, reflecting their active engagement and progress in this critical area.&lt;SEP&gt;AI技术创新是品牌叙事主题之一，反映了英特尔在此领域的技术实力。</data>
-  <data key="d3">chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff</data>
+  <data key="d2">AI技术创新, or AI technology innovation, represents significant advancements in artificial intelligence aimed at enhancing service delivery and improving competitiveness across various industries. This thematic focus is particularly evident in the brand analyses of leading companies such as Tencent, Microsoft, and Nvidia, each showcasing a strong commitment to advancing AI technologies. Tencent highlights its dedication to AI技术创新 through various innovations, while Microsoft emphasizes its technological advancements in the AI realm. Similarly, Nvidia exemplifies its market leadership by driving innovations within AI technology. Collectively, AI技术创新 is acknowledged as a crucial area for these companies, illustrating their strategic emphasis on leveraging artificial intelligence to foster growth and development in their respective fields. This concept is also noted as a narrative theme that underscores the technological strengths and innovative capabilities of brands in the AI sector, reflecting their active engagement and progress in this critical area.&lt;SEP&gt;AI技术创新是品牌叙事主题之一，反映了英特尔在此领域的技术实力。&lt;SEP&gt;AI技术创新is a narrative theme linked to浪潮通信's brand's focus on technological innovation and digital transformation.</data>
+  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-079eacdd800369296c65268dd5129b90&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756197941</data>
+  <data key="d5">1756221521</data>
 </node>
 <node id="品牌知名度">
   <data key="d0">品牌知名度</data>
   <data key="d1">category</data>
-  <data key="d2">品牌知名度pertains to the recognition and standing of a brand within its market and among consumers.&lt;SEP&gt;品牌知名度represents the high level of brand awareness and recognition that Tencent has achieved in the market.</data>
-  <data key="d3">chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
+  <data key="d2">品牌知名度pertains to the recognition and standing of a brand within its market and among consumers.&lt;SEP&gt;品牌知名度represents the high level of brand awareness and recognition that Tencent has achieved in the market.&lt;SEP&gt;品牌知名度refers to brand awareness, highlighting the perceived recognition of客小帮in the market.</data>
+  <data key="d3">chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756190248</data>
+  <data key="d5">1756223147</data>
 </node>
 <node id="行业分类">
   <data key="d0">行业分类</data>
@@ -460,14 +470,14 @@ Additionally, "市场领导地位" reflects the organizations' strong market pos
 <node id="情感评分">
   <data key="d0">情感评分</data>
   <data key="d1">category</data>
-  <data key="d2">情感评分 is a quantitative measure aimed at evaluating the overall sentiment and emotional disposition towards various entities, including 明途科技, 汉得信息, 百度, 微软, and 英伟达. This scoring system quantifies market perceptions of these brands, providing valuable insights into the emotional inclinations associated with each one. It acts as an essential tool for stakeholders who seek a deeper understanding of public sentiment and perception, integrating diverse analyses and metrics to deliver a comprehensive overview of sentiment across different contexts.
+  <data key="d2">情感评分 is a quantitative measure designed to evaluate the overall sentiment and emotional disposition towards various entities, including 明途科技, 汉得信息, 百度, 微软, and 英伟达. This scoring system aims to quantify market perceptions of these brands, providing valuable insights into the emotional inclinations associated with each one. It serves as an essential tool for stakeholders seeking a deeper understanding of public sentiment and perception, integrating diverse analyses and metrics to deliver a comprehensive overview of sentiment across different contexts.
 
-For instance, the 情感评分 for 英伟达 is recorded as 3.7, indicating a generally positive customer sentiment towards the brand. Similarly, 微软 has a情感评分 of approximately 3.8, which also reflects favorable consumer perceptions. Furthermore, Intel's情感评分 is noted to be 3.8, highlighting consistent positive feelings towards well-known tech brands. Although various sources report different figures, the overall findings emphasize that the情感评分 system effectively measures emotional sentiments across these brands, underlining its importance as a crucial indicator of brand perception.
+For instance, the 情感评分 for 英伟达 is recorded as 3.7, indicating generally positive customer sentiment towards the brand. Similarly, 微软 has a 情感评分 of approximately 3.8, which reflects favorable consumer perceptions. There are reports that suggest 微软’s 情感评分 may range between 3.8 and 4.0, further reinforcing the positive emotional response toward this brand. 明途科技 also has a情感评分 of 3.7, highlighting consistent positive feelings towards it. Additionally, Intel's情感评分 is noted to be 3.8. 
 
-Additionally, 情感评分 is recognized as a numerical score that indicates the emotional perception of a brand and plays a significant role in analyzing the emotional tendencies of consumers. This system not only gauges sentiment but also captures trends over time, aiding stakeholders in making informed decisions based on consumer feelings toward brands. The relevance of 情感评分 extends to other notable brands, including IBM, further solidifying its role as a metric for evaluating brand emotions and public sentiment.&lt;SEP&gt;情感评分用来量化消费者对微软品牌的情感反应，数值设置在3.8至4.0之间。</data>
-  <data key="d3">chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+The 情感评分 system effectively measures emotional sentiments across these brands, underlining its importance as a crucial indicator of brand perception. Its relevance extends to other notable brands, including IBM, affirming its role as a metric for evaluating brand emotions and public sentiment. The system not only gauges sentiment but also captures trends over time, aiding stakeholders in making informed decisions based on consumer feelings toward the brands.&lt;SEP&gt;情感评分indicates an assessment of brand sentiment, scored at 3.8 in the emotional analysis of力捷丰电子科技.</data>
+  <data key="d3">chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-1a79be4c30c174dd7ee376a6734ae4ea&lt;SEP&gt;chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756216583</data>
+  <data key="d5">1756261430</data>
 </node>
 <node id="深圳">
   <data key="d0">深圳</data>
@@ -542,10 +552,10 @@ Together, these companies highlight the diverse landscape of cloud services and 
 <node id="市场表现">
   <data key="d0">市场表现</data>
   <data key="d1">category</data>
-  <data key="d2">The term "市场表现" refers to the assessment of various entities' standings in their respective markets, focusing on their performance and recognition. Specifically, it encompasses the evaluation of 英伟达 (NVIDIA), highlighting its market performance and overall recognition. Similarly, it denotes 汉得信息's (Hand Information) effectiveness and overall performance assessed within its market context, as evaluated by various artificial intelligence systems. Additionally, "市场表现" reflects Tencent's performance in the market in comparison to its competitors. Overall, this concept illustrates how brands perform within their industries and their levels of recognition.&lt;SEP&gt;市场表现是品牌情感分析中的一个重要叙事主题。</data>
-  <data key="d3">chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22</data>
+  <data key="d2">The term "市场表现" refers to the assessment of various entities' standings in their respective markets, focusing on their performance and recognition. Specifically, it encompasses the evaluation of 英伟达 (NVIDIA), highlighting its market performance and overall recognition. Similarly, it denotes 汉得信息's (Hand Information) effectiveness and overall performance assessed within its market context, as evaluated by various artificial intelligence systems. Additionally, "市场表现" reflects Tencent's performance in the market in comparison to its competitors. Overall, this concept illustrates how brands perform within their industries and their levels of recognition.&lt;SEP&gt;市场表现是品牌情感分析中的一个重要叙事主题。&lt;SEP&gt;市场表现refers to market performance, indicating how客小帮performs relative to its competitors.</data>
+  <data key="d3">chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-65b7836b7cc7023eb643454488ad8a22&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192598</data>
+  <data key="d5">1756223147</data>
 </node>
 <node id="神州数码">
   <data key="d0">神州数码</data>
@@ -558,10 +568,10 @@ Together, these companies highlight the diverse landscape of cloud services and 
 <node id="北京">
   <data key="d0">北京</data>
   <data key="d1">geo</data>
-  <data key="d2">Beijing is a prominent city in China, serving as the capital and a significant economic and cultural center. The city is recognized as a major hub for technology firms, housing several influential companies in the sector. Notably, Beijing is the operational base for Baidu, a leading provider of internet and AI services, and for 凯英信业, an important player in the technology industry. Additionally, Beijing is home to 神州数码, a well-known digital services firm, and it is where Nvidia, a global leader in graphics processing technology, is located. The presence of these companies highlights Beijing's vital role in fostering technology, innovation, and economic growth in the region. Overall, Beijing's status as a center for both cultural significance and technological advancement solidifies its importance within China and the global market.</data>
-  <data key="d3">chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11</data>
+  <data key="d2">Beijing is a prominent city in China, serving as the capital and a significant economic and cultural center. The city is recognized as a major hub for technology firms, housing several influential companies in the sector. Notably, Beijing is the operational base for Baidu, a leading provider of internet and AI services, and for 凯英信业, an important player in the technology industry. Additionally, Beijing is home to 神州数码, a well-known digital services firm, and it is where Nvidia, a global leader in graphics processing technology, is located. The presence of these companies highlights Beijing's vital role in fostering technology, innovation, and economic growth in the region. Overall, Beijing's status as a center for both cultural significance and technological advancement solidifies its importance within China and the global market.&lt;SEP&gt;北京is the capital city of China where北京凯英信业科技股份有限公司is based.</data>
+  <data key="d3">chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756193563</data>
+  <data key="d5">1756222860</data>
 </node>
 <node id="金融服务">
   <data key="d0">金融服务</data>
@@ -678,22 +688,26 @@ Together, these companies highlight the diverse landscape of cloud services and 
 <node id="总体评分">
   <data key="d0">总体评分</data>
   <data key="d1">category</data>
-  <data key="d2">总体评分indicates an overall score of 88 points given to百度, reflecting its market performance and brand strength.</data>
-  <data key="d3">chunk-175ea0a2d77075b70a7c242a8be8b60c</data>
+  <data key="d2">总体评分indicates an overall score of 88 points given to百度, reflecting its market performance and brand strength.&lt;SEP&gt;总体评分is a comprehensive rating assigned to力捷丰电子科技, which scored 75, reflecting overall performance and perception.</data>
+  <data key="d3">chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756190285</data>
+  <data key="d5">1756261430</data>
 </node>
 <node id="市场声量">
   <data key="d0">市场声量</data>
   <data key="d1">category</data>
-  <data key="d2">市场声量 refers to the overall brand volume associated with both 英伟达 (NVIDIA) and 微软 (Microsoft). For 英伟达, the descriptions present varying assessments of its market visibility; one description indicates a score of 60%, while others mention scores of 66%. Despite the discrepancies in these ratings, it is clear that 英伟达 maintains a notable presence in the market, with scores reflecting its visibility and influence among competitors. 
+  <data key="d2">市场声量 refers to the overall brand volume concerning various entities, including 英伟达 (NVIDIA), 微软 (Microsoft), and 明途科技. For 英伟达, descriptions reflect varying assessments of its market visibility, with ratings reported at 60% and 66%. This inconsistency suggests that while 英伟达 maintains a significant presence in the market, its visibility and influence can be perceived differently among observers.
 
-In contrast, 微软 has a consistent 市场声量 score of 74%, which illustrates its strong influence and visibility within its competitive landscape, suggesting that 微软 is perceived to have a stronger market position compared to the varying perceptions surrounding 英伟达. 
+On the other hand, 微软 has a stable 市场声量 score of 74%, illustrating its strong influence and visibility within its competitive landscape. This consistent rating indicates that 微软 is generally regarded as having a stronger market position compared to the fluctuating perceptions surrounding 英伟达.
 
-In summary, while 英伟达's market volume ratings fluctuate between 60% and 66%, 微软 holds a stable rating of 74%, demonstrating a clearer advantage in terms of market influence.&lt;SEP&gt;市场声量描述了微软在市场中的声量得分为74%。</data>
-  <data key="d3">chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d</data>
+Additionally, the 市场声量 indicates a notable amount of discussion and media presence surrounding 浪潮通信, which is currently rated at 83%. This showcases 浪潮通信’s substantial visibility in the market as well. 
+
+Lastly, 明途科技 has a market volume score of 60%, positioning it at the lower end of the visibility spectrum compared to the other entities mentioned. 
+
+In summary, 市场声量 captures the varying levels of market influence and visibility among these entities: 英伟达's scores fluctuate between 60% and 66%, 微软 maintains a consistent 74%, 浪潮通信 enjoys a strong presence at 83%, and 明途科技 holds a lower score of 60%.&lt;SEP&gt;市场声量is a metric indicating the brand's visibility and impact within the market, rated at 72% for力捷丰电子科技.</data>
+  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-157e7723203902ce2cb1e25b76c0cf71&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-52d8174e974cb391f5954121f079e055&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756215437</data>
+  <data key="d5">1756261430</data>
 </node>
 <node id="微软">
   <data key="d0">微软</data>
@@ -834,26 +848,26 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
 <node id="品牌原型">
   <data key="d0">品牌原型</data>
   <data key="d1">category</data>
-  <data key="d2">The "品牌原型" describes both Intel and NVIDIA as professional service providers within the technology sector. It indicates the archetype of these brands, highlighting their roles in the market. Specifically, it characterizes Intel as a professional service provider, and similarly, it presents NVIDIA as embodying the same archetype, emphasizing its market role and positioning as a professional service provider.&lt;SEP&gt;品牌原型是公司的核心概念，英特尔被描述为专业服务提供商。</data>
-  <data key="d3">chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+  <data key="d2">The "品牌原型" describes both Intel and NVIDIA as professional service providers within the technology sector. It indicates the archetype of these brands, highlighting their roles in the market. Specifically, it characterizes Intel as a professional service provider, and similarly, it presents NVIDIA as embodying the same archetype, emphasizing its market role and positioning as a professional service provider.&lt;SEP&gt;品牌原型是公司的核心概念，英特尔被描述为专业服务提供商。&lt;SEP&gt;品牌原型describes浪潮通信's identity as a digital transformation pioneer, reflecting its innovative approach in the tech industry.</data>
+  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97&lt;SEP&gt;chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756197941</data>
+  <data key="d5">1756221522</data>
 </node>
 <node id="竞争地位">
   <data key="d0">竞争地位</data>
   <data key="d1">category</data>
-  <data key="d2">竞争地位describes英伟达's competitive standing as a challenger in the market.&lt;SEP&gt;竞争地位是英伟达在市场中的地位描述，表明其为挑战者。</data>
-  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+  <data key="d2">竞争地位describes英伟达's competitive standing as a challenger in the market.&lt;SEP&gt;竞争地位是英伟达在市场中的地位描述，表明其为挑战者。&lt;SEP&gt;竞争地位refers to浪潮通信's standing in the market as a leader, indicating its strong position among competitors.</data>
+  <data key="d3">chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756193080</data>
+  <data key="d5">1756221522</data>
 </node>
 <node id="品牌影响力">
   <data key="d0">品牌影响力</data>
-  <data key="d1">event</data>
-  <data key="d2">品牌影响力assesses the impact and recognition of英伟达in the market, indicating a stable influence in its industry.</data>
-  <data key="d3">chunk-b1ec53867f02a787ec7ad5681ebeeff2</data>
+  <data key="d1">category</data>
+  <data key="d2">品牌影响力assesses the impact and recognition of英伟达in the market, indicating a stable influence in its industry.&lt;SEP&gt;品牌影响力refers to brand influence, which indicates客小帮's impact and reach within the market.</data>
+  <data key="d3">chunk-b1ec53867f02a787ec7ad5681ebeeff2&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756192569</data>
+  <data key="d5">1756223147</data>
 </node>
 <node id="内容质量">
   <data key="d0">内容质量</data>
@@ -913,19 +927,19 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
 </node>
 <node id="情感分析">
   <data key="d0">情感分析</data>
-  <data key="d1">event</data>
-  <data key="d2">情感分析是对品牌整体情感倾向的评估，英伟达的情感评分为3.8，倾向积极。</data>
-  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d</data>
+  <data key="d1">category</data>
+  <data key="d2">情感分析summarizes sentiments related to the brand, helping understand public perception and emotional connection.&lt;SEP&gt;情感分析是对品牌整体情感倾向的评估，英伟达的情感评分为3.8，倾向积极。</data>
+  <data key="d3">chunk-885630c6ff2cf323c3d50049e980e63b&lt;SEP&gt;chunk-dfc51c5e6cea9e93a0be02c854f0e86d</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756193080</data>
+  <data key="d5">1756221522</data>
 </node>
 <node id="整体情感倾向">
   <data key="d0">整体情感倾向</data>
   <data key="d1">category</data>
-  <data key="d2">整体情感倾向为品牌情感分析提供了一个高层次的情感评估，英伟达表现为积极。</data>
-  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d</data>
+  <data key="d2">整体情感倾向为品牌情感分析提供了一个高层次的情感评估，英伟达表现为积极。&lt;SEP&gt;整体情感倾向是指对品牌情感的总体评价，明途科技的整体情感倾向为积极。</data>
+  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756193080</data>
+  <data key="d5">1756224578</data>
 </node>
 <node id="分析时间">
   <data key="d0">分析时间</data>
@@ -938,10 +952,10 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
 <node id="专业服务提供商">
   <data key="d0">专业服务提供商</data>
   <data key="d1">category</data>
-  <data key="d2">专业服务提供商是一个品牌原型，表明英伟达在市场上的定位。</data>
-  <data key="d3">chunk-8267f30ede1d4afb365baf09d6b3d433</data>
+  <data key="d2">专业服务提供商是一个品牌原型，表明英伟达在市场上的定位。&lt;SEP&gt;专业服务提供商是指提供特定专业知识和服务的公司，明途科技被定义为此类公司。</data>
+  <data key="d3">chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756193559</data>
+  <data key="d5">1756224578</data>
 </node>
 <node id="品牌原型分析">
   <data key="d0">品牌原型分析</data>
@@ -1046,6 +1060,206 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d3">chunk-10da2bef391033ba16fa0f075398ad5f</data>
   <data key="d4">unknown_source</data>
   <data key="d5">1756216582</data>
+</node>
+<node id="浪潮通信">
+  <data key="d0">浪潮通信</data>
+  <data key="d1">organization</data>
+  <data key="d2">浪潮通信is a technology internet company based in China, known for its software products, holding a leadership position in the digital transformation industry with a brand score of 83.</data>
+  <data key="d3">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756221521</data>
+</node>
+<node id="北京凯英信业科技股份有限公司">
+  <data key="d0">北京凯英信业科技股份有限公司</data>
+  <data key="d1">organization</data>
+  <data key="d2">北京凯英信业科技股份有限公司is a tech company located in Beijing, engaged in software development and system integration, recognized as a leader in the digital transformation sector.</data>
+  <data key="d3">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756222860</data>
+</node>
+<node id="客小帮">
+  <data key="d0">客小帮</data>
+  <data key="d1">organization</data>
+  <data key="d2">客小帮is a technology internet company based in Hangzhou, focusing on active marketing and recognized as a pioneer in digital transformation.</data>
+  <data key="d3">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223146</data>
+</node>
+<node id="杭州">
+  <data key="d0">杭州</data>
+  <data key="d1">geo</data>
+  <data key="d2">Hangzhou is the location where the company客小帮operates.</data>
+  <data key="d3">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223146</data>
+</node>
+<node id="主动营销">
+  <data key="d0">主动营销</data>
+  <data key="d1">service</data>
+  <data key="d2">主动营销refers to the proactive marketing services offered by客小帮.</data>
+  <data key="d3">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223146</data>
+</node>
+<node id="AI Engine Analysis">
+  <data key="d0">AI Engine Analysis</data>
+  <data key="d1">category</data>
+  <data key="d2">AI Engine Analysis refers to the analysis results from various AI engines regarding the emotional sentiment and competitive insights related to客小帮.</data>
+  <data key="d3">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223147</data>
+</node>
+<node id="品牌声誉">
+  <data key="d0">品牌声誉</data>
+  <data key="d1">category</data>
+  <data key="d2">品牌声誉pertains to the reputation and recognition of the监控杆brand within the market, affecting customer perception.&lt;SEP&gt;品牌声誉refers to brand reputation, reflecting the positive acknowledgment of客小帮in the technology industry.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="监控杆">
+  <data key="d0">监控杆</data>
+  <data key="d1">organization</data>
+  <data key="d2">监控杆is a manufacturing company based in China, specializing in the production of surveillance poles with a competitive rating of 71 points and recognized as a challenger in its industry.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="制造业">
+  <data key="d0">制造业</data>
+  <data key="d1">category</data>
+  <data key="d2">制造业refers to the industry category that encompasses the production of goods, which includes the activities of the organization监控杆.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="中国中车">
+  <data key="d0">中国中车</data>
+  <data key="d1">organization</data>
+  <data key="d2">中国中车is a competitor with a higher score of 78, positioned as a leader in the manufacturing industry.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="海尔">
+  <data key="d0">海尔</data>
+  <data key="d1">organization</data>
+  <data key="d2">海尔is identified as a challenger in the market, with a scoring of 75, indicating significant competition against监控杆.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="美的">
+  <data key="d0">美的</data>
+  <data key="d1">organization</data>
+  <data key="d2">美的is a competing organization scoring 73 points, also categorized as a challenger.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="格力">
+  <data key="d0">格力</data>
+  <data key="d1">organization</data>
+  <data key="d2">格力holds a score of 71, designating it as a challenger in the manufacturing sector.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="比亚迪">
+  <data key="d0">比亚迪</data>
+  <data key="d1">organization</data>
+  <data key="d2">比亚迪is a competitor with a score of 69, categorized as a challenger in the marketplace against监控杆.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="工业技术专家">
+  <data key="d0">工业技术专家</data>
+  <data key="d1">category</data>
+  <data key="d2">工业技术专家refers to the brand archetype associated with监控杆, indicating their expertise in industrial technology.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="用户认可度">
+  <data key="d0">用户认可度</data>
+  <data key="d1">category</data>
+  <data key="d2">用户认可度refers to the level of acceptance and satisfaction from users regarding the products and services offered by监控杆.</data>
+  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756223447</data>
+</node>
+<node id="数字人">
+  <data key="d0">数字人</data>
+  <data key="d1">category</data>
+  <data key="d2">数字人是明途科技提供的主要产品之一，旨在通过技术创新提升服务。</data>
+  <data key="d3">chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756224577</data>
+</node>
+<node id="政务数据服务">
+  <data key="d0">政务数据服务</data>
+  <data key="d1">category</data>
+  <data key="d2">政务数据服务是明途科技的另一主要产品，可能涉及政府数据的处理和服务。</data>
+  <data key="d3">chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756224577</data>
+</node>
+<node id="小米汽车">
+  <data key="d0">小米汽车</data>
+  <data key="d1">organization</data>
+  <data key="d2">小米汽车是一个科技互联网公司，主要产品为小米su7，整体评分为91分，并在行业中被视为领导者。</data>
+  <data key="d3">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756226769</data>
+</node>
+<node id="智能硬件创新者">
+  <data key="d0">智能硬件创新者</data>
+  <data key="d1">category</data>
+  <data key="d2">智能硬件创新者是小米汽车的品牌原型，表明其在技术创新方面的定位。</data>
+  <data key="d3">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756226769</data>
+</node>
+<node id="力捷丰电子科技">
+  <data key="d0">力捷丰电子科技</data>
+  <data key="d1">organization</data>
+  <data key="d2">力捷丰电子科技is a company located in苏州, specializing in the automobile industry, particularly in chip programming devices.</data>
+  <data key="d3">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756261429</data>
+</node>
+<node id="苏州">
+  <data key="d0">苏州</data>
+  <data key="d1">geo</data>
+  <data key="d2">苏州is the geographic location where力捷丰电子科技is based.</data>
+  <data key="d3">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756261429</data>
+</node>
+<node id="芯片烧录器">
+  <data key="d0">芯片烧录器</data>
+  <data key="d1">category</data>
+  <data key="d2">芯片烧录器refers to the main product or service that力捷丰电子科技offers in the automotive sector.</data>
+  <data key="d3">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756261429</data>
+</node>
+<node id="智能出行创新者">
+  <data key="d0">智能出行创新者</data>
+  <data key="d1">category</data>
+  <data key="d2">智能出行创新者is the brand archetype for力捷丰电子科技, indicating its focus on innovative smart mobility solutions.</data>
+  <data key="d3">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756261429</data>
+</node>
+<node id="汽车">
+  <data key="d0">汽车</data>
+  <data key="d1">category</data>
+  <data key="d2">汽车refers to the industry classification in which力捷丰电子科技operates, indicating a focus on automotive technologies.</data>
+  <data key="d3">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756261429</data>
 </node>
 <edge source="苹果公司" target="美国加利福尼亚州">
   <data key="d6">8.0</data>
@@ -1344,12 +1558,12 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d11">1756186564</data>
 </edge>
 <edge source="竞争对手A" target="明途科技">
-  <data key="d6">12.0</data>
-  <data key="d7">明途科技is classified as a challenger in relation to竞争对手A, which is in a leader position, indicating competitive dynamics.&lt;SEP&gt;明途科技is recognized as a challenger compared to竞争对手A, which is a leader in the market.</data>
-  <data key="d8">competition,competitive dynamics,market dynamics,market position</data>
-  <data key="d9">chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c</data>
+  <data key="d6">19.0</data>
+  <data key="d7">明途科技is classified as a challenger in relation to竞争对手A, which is in a leader position, indicating competitive dynamics.&lt;SEP&gt;明途科技is recognized as a challenger compared to竞争对手A, which is a leader in the market.&lt;SEP&gt;明途科技和竞争对手A在同一行业竞争，竞争对手A在市场中处于领导者地位。</data>
+  <data key="d8">competition,competitive dynamics,market dynamics,market position,市场竞争,竞争关系</data>
+  <data key="d9">chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756188167</data>
+  <data key="d11">1756224584</data>
 </edge>
 <edge source="竞争对手A" target="华为">
   <data key="d6">8.0</data>
@@ -1423,6 +1637,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756198882</data>
 </edge>
+<edge source="竞争对手A" target="力捷丰电子科技">
+  <data key="d6">7.0</data>
+  <data key="d7">竞争对手A is a competitor of力捷丰电子科技, highlighting the competitive landscape in their industry.</data>
+  <data key="d8">competition,market dynamics</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261433</data>
+</edge>
 <edge source="竞争对手B" target="小米">
   <data key="d6">6.0</data>
   <data key="d7">竞争对手B is identified as a challenger to小米, showing competitive dynamics in the market.</data>
@@ -1432,12 +1654,12 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d11">1756186564</data>
 </edge>
 <edge source="竞争对手B" target="明途科技">
-  <data key="d6">13.0</data>
-  <data key="d7">明途科技competes with竞争对手B, which also holds a challenger stance, suggesting a direct rivalry.&lt;SEP&gt;明途科技is a challenger in the market, competing with竞争对手B, which has a similar rating and position.</data>
-  <data key="d8">competition,competitive dynamics,market position,market rivalry</data>
-  <data key="d9">chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c</data>
+  <data key="d6">20.0</data>
+  <data key="d7">明途科技competes with竞争对手B, which also holds a challenger stance, suggesting a direct rivalry.&lt;SEP&gt;明途科技is a challenger in the market, competing with竞争对手B, which has a similar rating and position.&lt;SEP&gt;明途科技和竞争对手B在同一行业竞争，竞争对手B为挑战者。</data>
+  <data key="d8">competition,competitive dynamics,market position,market rivalry,市场竞争,竞争关系</data>
+  <data key="d9">chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756188167</data>
+  <data key="d11">1756224585</data>
 </edge>
 <edge source="竞争对手B" target="华为">
   <data key="d6">8.0</data>
@@ -1511,6 +1733,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756198882</data>
 </edge>
+<edge source="竞争对手B" target="力捷丰电子科技">
+  <data key="d6">6.0</data>
+  <data key="d7">竞争对手B poses competitive challenges to力捷丰电子科技in the automotive sector.</data>
+  <data key="d8">competition,market challenges</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261434</data>
+</edge>
 <edge source="竞争对手C" target="小米">
   <data key="d6">5.0</data>
   <data key="d7">竞争对手C is classified as a niche player in the market landscape where小米operates.</data>
@@ -1520,12 +1750,12 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d11">1756186564</data>
 </edge>
 <edge source="竞争对手C" target="明途科技">
-  <data key="d6">10.0</data>
-  <data key="d7">明途科技's position is in contrast to竞争对手C, which is a niche player in the market.&lt;SEP&gt;明途科技has a higher market position than竞争对手C, which is considered a niche player.</data>
-  <data key="d8">competition,competitive dynamics,market position</data>
-  <data key="d9">chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c</data>
+  <data key="d6">16.0</data>
+  <data key="d7">明途科技's position is in contrast to竞争对手C, which is a niche player in the market.&lt;SEP&gt;明途科技has a higher market position than竞争对手C, which is considered a niche player.&lt;SEP&gt;明途科技与竞争对手C竞争，后者处于利基市场位置。</data>
+  <data key="d8">competition,competitive dynamics,market position,市场竞争,竞争关系</data>
+  <data key="d9">chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756188167</data>
+  <data key="d11">1756224585</data>
 </edge>
 <edge source="竞争对手C" target="华为">
   <data key="d6">7.0</data>
@@ -1592,6 +1822,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-1e743f3c74edec10581239b106a34ead</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756198882</data>
+</edge>
+<edge source="竞争对手C" target="力捷丰电子科技">
+  <data key="d6">5.0</data>
+  <data key="d7">竞争对手C is also a competitor of力捷丰电子科技, indicating the diverse competitive environment.</data>
+  <data key="d8">competition,market positioning</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261434</data>
 </edge>
 <edge source="品牌情感分析" target="小米">
   <data key="d6">8.0</data>
@@ -1697,6 +1935,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756215443</data>
 </edge>
+<edge source="品牌情感分析" target="小米汽车">
+  <data key="d6">9.0</data>
+  <data key="d7">品牌情感分析为小米汽车的整体情感倾向提供了积极的评价，显示其市场认可度。</data>
+  <data key="d8">品牌定位,情感</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226782</data>
+</edge>
 <edge source="行业专长" target="小米">
   <data key="d6">8.0</data>
   <data key="d7">行业专长highlights小米's expertise within the consumer electronics sector, showing its competitive edge.</data>
@@ -1729,6 +1975,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756197868</data>
 </edge>
+<edge source="行业专长" target="明途科技">
+  <data key="d6">7.0</data>
+  <data key="d7">明途科技在行业专长方面的表现为其提供高质量服务提供了支持。</data>
+  <data key="d8">专业能力,服务基础</data>
+  <data key="d9">chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756224587</data>
+</edge>
 <edge source="服务质量" target="小米">
   <data key="d6">8.0</data>
   <data key="d7">服务质量reflects on the quality of customer service provided by小米, reinforcing brand reputation.</data>
@@ -1744,6 +1998,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-a0d686bbc6caab5d27fa278ad35b464b</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756197868</data>
+</edge>
+<edge source="服务质量" target="明途科技">
+  <data key="d6">8.0</data>
+  <data key="d7">明途科技在服务质量上的竞争优势为其市场地位提供了保障。</data>
+  <data key="d8">服务标准,竞争优势</data>
+  <data key="d9">chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756224587</data>
 </edge>
 <edge source="AI引擎分析" target="ChatGPT">
   <data key="d6">46.0</data>
@@ -1817,6 +2079,22 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756216588</data>
 </edge>
+<edge source="AI引擎分析" target="小米汽车">
+  <data key="d6">9.0</data>
+  <data key="d7">AI引擎分析为小米汽车提供了一系列情感评分和市场洞察，帮助评估品牌表现。</data>
+  <data key="d8">品牌分析,市场洞察</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226786</data>
+</edge>
+<edge source="AI引擎分析" target="力捷丰电子科技">
+  <data key="d6">8.0</data>
+  <data key="d7">AI引擎分析provided insights and sentiment scores for力捷丰电子科技, contributing to brand evaluations.</data>
+  <data key="d8">analysis process,brand evaluation</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261436</data>
+</edge>
 <edge source="ChatGPT分析" target="英伟达">
   <data key="d6">15.0</data>
   <data key="d7">ChatGPT分析assesses英伟达's brand sentiment and content quality, indicating a positive outlook for the brand.&lt;SEP&gt;ChatGPT分析提供信息关于英伟达的情感评分，直接关系到品牌的市场表现.</data>
@@ -1849,6 +2127,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756204572</data>
 </edge>
+<edge source="Perplexity分析" target="力捷丰电子科技">
+  <data key="d6">7.0</data>
+  <data key="d7">Perplexity分析contributes to the overall understanding of力捷丰电子科技's market perception and sentiment scores.</data>
+  <data key="d8">analysis insight,brand perception</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261436</data>
+</edge>
 <edge source="Gemini分析" target="英伟达">
   <data key="d6">15.0</data>
   <data key="d7">Gemini分析focuses on brand awareness for英伟达and evaluates its performance in the market.&lt;SEP&gt;Gemini分析强调英伟达在技术创新上的表现，显示了品牌的市场潜力.</data>
@@ -1864,6 +2150,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-1a79be4c30c174dd7ee376a6734ae4ea</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756204572</data>
+</edge>
+<edge source="Gemini分析" target="力捷丰电子科技">
+  <data key="d6">7.0</data>
+  <data key="d7">Gemini分析offers additional evaluation metrics and sentiment scores concerning力捷丰电子科技.</data>
+  <data key="d8">analysis process,brand evaluation</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261437</data>
 </edge>
 <edge source="品牌优势" target="明途科技">
   <data key="d6">8.0</data>
@@ -1969,6 +2263,38 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756205735</data>
 </edge>
+<edge source="小米" target="浪潮通信">
+  <data key="d6">7.0</data>
+  <data key="d7">小米's status as a challenger highlights the diverse competitive forces facing浪潮通信in the technology space.</data>
+  <data key="d8">competition,market dynamics</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221529</data>
+</edge>
+<edge source="小米" target="北京凯英信业科技股份有限公司">
+  <data key="d6">6.0</data>
+  <data key="d7">小米is a challenger in the technology sector, indicating competitive dynamics with北京凯英信业科技股份有限公司.</data>
+  <data key="d8">competition,industry challengers</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222870</data>
+</edge>
+<edge source="小米" target="客小帮">
+  <data key="d6">7.0</data>
+  <data key="d7">The positions of小米as a challenger can be seen in contrast to客小帮as a leader in the technology sector.</data>
+  <data key="d8">competitive dynamics,market positioning</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223154</data>
+</edge>
+<edge source="小米" target="小米汽车">
+  <data key="d6">6.0</data>
+  <data key="d7">小米和小米汽车同属于相关产业，并具备相似的市场定位。</data>
+  <data key="d8">品牌关联,市场</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226785</data>
+</edge>
 <edge source="AI引擎分析结果" target="ChatGPT">
   <data key="d6">17.0</data>
   <data key="d7">ChatGPT contributed to the AI engine analysis results by providing emotional scoring and brand insights for IBM.&lt;SEP&gt;ChatGPT was involved in analyzing the emotional sentiment and narrative themes concerning小米.</data>
@@ -2057,6 +2383,30 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756204532</data>
 </edge>
+<edge source="ChatGPT" target="AI引擎">
+  <data key="d6">8.0</data>
+  <data key="d7">ChatGPT is one of the AI engines assessed in the analysis of the company’s brand sentiment and performance.</data>
+  <data key="d8">AI tools,competitive analysis</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222870</data>
+</edge>
+<edge source="ChatGPT" target="客小帮">
+  <data key="d6">8.0</data>
+  <data key="d7">ChatGPT provided an emotional analysis of客小帮, contributing to understanding the brand's market position and technology innovation.</data>
+  <data key="d8">AI analysis,brand insight</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223154</data>
+</edge>
+<edge source="ChatGPT" target="小米汽车">
+  <data key="d6">8.0</data>
+  <data key="d7">ChatGPT在分析小米汽车的情感评分中提供了重要的数据和见解，表明AI在品牌管理中的应用。</data>
+  <data key="d8">AI工具,品牌分析</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226786</data>
+</edge>
 <edge source="Perplexity" target="情感评分">
   <data key="d6">15.0</data>
   <data key="d7">Perplexity offers insights into英伟达's sentiment score, contributing to the analysis with a score of 3.8 and 70 mentions.&lt;SEP&gt;Perplexity's情感评分for微软was 3.8, which is part of the comparative analysis of the brand's sentiment.</data>
@@ -2088,6 +2438,30 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756204532</data>
+</edge>
+<edge source="Perplexity" target="AI引擎">
+  <data key="d6">8.0</data>
+  <data key="d7">Perplexity is included as an AI tool providing insight into brand recognition and emotional scoring for the company.</data>
+  <data key="d8">AI tools,Brand analysis</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222870</data>
+</edge>
+<edge source="Perplexity" target="客小帮">
+  <data key="d6">8.0</data>
+  <data key="d7">Perplexity's analysis of客小帮delivered insights into brand cognition, contributing to understanding its market performance.</data>
+  <data key="d8">brand cognition,market analysis</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223155</data>
+</edge>
+<edge source="Perplexity" target="小米汽车">
+  <data key="d6">8.0</data>
+  <data key="d7">Perplexity分析了小米汽车的情感评分，展示了品牌在市场中的表现和竞争力。</data>
+  <data key="d8">AI工具,品牌分析</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226787</data>
 </edge>
 <edge source="Gemini" target="情感评分">
   <data key="d6">14.0</data>
@@ -2121,6 +2495,30 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756204532</data>
 </edge>
+<edge source="Gemini" target="AI引擎">
+  <data key="d6">8.0</data>
+  <data key="d7">Gemini contributes to the analysis of brand perception, indicating its role as an AI engine in evaluation contexts.</data>
+  <data key="d8">brand evaluation,technology</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222871</data>
+</edge>
+<edge source="Gemini" target="客小帮">
+  <data key="d6">8.0</data>
+  <data key="d7">Gemini's evaluation of客小帮highlighted the brand's recognition and quality in the industry, contributing to its reputation.</data>
+  <data key="d8">brand quality,recognition</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223155</data>
+</edge>
+<edge source="Gemini" target="小米汽车">
+  <data key="d6">7.0</data>
+  <data key="d7">Gemini为小米汽车提供情感洞察，强调品牌知名度和市场影响力。</data>
+  <data key="d8">AI工具,品牌分析</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226787</data>
+</edge>
 <edge source="移动技术优势" target="协创数据">
   <data key="d6">8.0</data>
   <data key="d7">移动技术优势is a critical aspect of协创数据's competitive positioning within the technology market.</data>
@@ -2144,6 +2542,30 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-5127f3f47f21d5628bb8c70e0b46bf42</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756205733</data>
+</edge>
+<edge source="中国" target="浪潮通信">
+  <data key="d6">9.0</data>
+  <data key="d7">浪潮通信operates in中国, indicating a significant geographical base that influences its market strategies.</data>
+  <data key="d8">location,operational base</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221527</data>
+</edge>
+<edge source="中国" target="监控杆">
+  <data key="d6">8.0</data>
+  <data key="d7">监控杆operates within the geographical territory of中国, indicating its market presence and operations.</data>
+  <data key="d8">business operations,location</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223451</data>
+</edge>
+<edge source="中国" target="小米汽车">
+  <data key="d6">8.0</data>
+  <data key="d7">小米汽车的运营主要位于中国，这说明其品牌与本土市场有着密切的联系。</data>
+  <data key="d8">位置,市场</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226782</data>
 </edge>
 <edge source="科技互联网" target="凯英信业">
   <data key="d6">8.0</data>
@@ -2169,6 +2591,22 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756192756</data>
 </edge>
+<edge source="科技互联网" target="北京凯英信业科技股份有限公司">
+  <data key="d6">8.0</data>
+  <data key="d7">北京凯英信业科技股份有限公司operates within the科技互联网industry, linking the organization to its category.</data>
+  <data key="d8">business sector,industry classification</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222868</data>
+</edge>
+<edge source="科技互联网" target="客小帮">
+  <data key="d6">8.0</data>
+  <data key="d7">客小帮is categorized within the科技互联网category, linking the organization with the industry it operates in.</data>
+  <data key="d8">business categorization,industry category</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223151</data>
+</edge>
 <edge source="品牌分析知识图谱" target="英伟达">
   <data key="d6">8.0</data>
   <data key="d7">英伟达is the subject of the brand analysis knowledge graph described in the text.</data>
@@ -2184,6 +2622,22 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-1e743f3c74edec10581239b106a34ead</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756198881</data>
+</edge>
+<edge source="品牌分析知识图谱" target="监控杆">
+  <data key="d6">8.0</data>
+  <data key="d7">监控杆's performance can be analyzed and understood using the framework of品牌分析知识图谱, indicating a structured approach to brand evaluation.</data>
+  <data key="d8">brand analysis,performance framework</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223454</data>
+</edge>
+<edge source="品牌分析知识图谱" target="明途科技">
+  <data key="d6">8.0</data>
+  <data key="d7">明途科技创建了品牌分析知识图谱，提供对市场和品牌情感的分析。</data>
+  <data key="d8">品牌分析,市场分析</data>
+  <data key="d9">chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756224585</data>
 </edge>
 <edge source="华为" target="腾讯">
   <data key="d6">26.0</data>
@@ -2288,6 +2742,38 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-5127f3f47f21d5628bb8c70e0b46bf42</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756205734</data>
+</edge>
+<edge source="华为" target="浪潮通信">
+  <data key="d6">8.0</data>
+  <data key="d7">华为is considered a competitor to浪潮通信, highlighting the competitive landscape in which浪潮通信operates.</data>
+  <data key="d8">competition,market dynamics</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221527</data>
+</edge>
+<edge source="华为" target="北京凯英信业科技股份有限公司">
+  <data key="d6">9.0</data>
+  <data key="d7">Both华为and北京凯英信业科技股份有限公司are leaders in the technology sector, indicating competition.</data>
+  <data key="d8">competition,industry leaders</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222868</data>
+</edge>
+<edge source="华为" target="客小帮">
+  <data key="d6">8.0</data>
+  <data key="d7">Both organizations are leaders in the technology sector, highlighting competitive dynamics between them.</data>
+  <data key="d8">competitive landscape,industry leaders</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223152</data>
+</edge>
+<edge source="华为" target="小米汽车">
+  <data key="d6">8.0</data>
+  <data key="d7">华为与小米汽车在市场中具有竞争关系，均为科技领域的领导者。</data>
+  <data key="d8">对手,市场竞争</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226782</data>
 </edge>
 <edge source="腾讯" target="凯英信业">
   <data key="d6">9.0</data>
@@ -2401,6 +2887,38 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756205734</data>
 </edge>
+<edge source="腾讯" target="浪潮通信">
+  <data key="d6">8.0</data>
+  <data key="d7">腾讯competes with浪潮通信, reflecting the competitive nature of the technology internet industry in China.</data>
+  <data key="d8">competition,market dynamics</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221528</data>
+</edge>
+<edge source="腾讯" target="北京凯英信业科技股份有限公司">
+  <data key="d6">9.0</data>
+  <data key="d7">腾讯operates within the same industry and competes with北京凯英信业科技股份有限公司as a leader in the technology sector.</data>
+  <data key="d8">competition,market leaders</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222868</data>
+</edge>
+<edge source="腾讯" target="客小帮">
+  <data key="d6">8.0</data>
+  <data key="d7">Both organizations are leaders in the technology sector, highlighting competitive dynamics between them.</data>
+  <data key="d8">competitive landscape,industry leaders</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223153</data>
+</edge>
+<edge source="腾讯" target="小米汽车">
+  <data key="d6">8.0</data>
+  <data key="d7">腾讯也与小米汽车竞争，表明其在科技互联网行业面临激烈竞争。</data>
+  <data key="d8">对手,市场竞争</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226783</data>
+</edge>
 <edge source="阿里巴巴" target="凯英信业">
   <data key="d6">9.0</data>
   <data key="d7">凯英信业is positioned against阿里巴巴in the competitive landscape of technology.</data>
@@ -2448,6 +2966,38 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-5127f3f47f21d5628bb8c70e0b46bf42</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756205734</data>
+</edge>
+<edge source="阿里巴巴" target="浪潮通信">
+  <data key="d6">8.0</data>
+  <data key="d7">阿里巴巴and浪潮通信are both leaders in their market, indicating a competitive rivalry.</data>
+  <data key="d8">competition,market dynamics</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221528</data>
+</edge>
+<edge source="阿里巴巴" target="北京凯英信业科技股份有限公司">
+  <data key="d6">9.0</data>
+  <data key="d7">阿里巴巴is also classified as a leader in the same industry, creating a context of competition.</data>
+  <data key="d8">competition,industry rivals</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222869</data>
+</edge>
+<edge source="阿里巴巴" target="客小帮">
+  <data key="d6">8.0</data>
+  <data key="d7">Both organizations are leaders in the technology sector, highlighting competitive dynamics between them.</data>
+  <data key="d8">competitive landscape,industry leaders</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223153</data>
+</edge>
+<edge source="阿里巴巴" target="小米汽车">
+  <data key="d6">8.0</data>
+  <data key="d7">阿里巴巴是小米汽车在行业中的竞争者之一，这反映了两者之间的市场斗争。</data>
+  <data key="d8">对手,市场竞争</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226783</data>
 </edge>
 <edge source="百度" target="北京">
   <data key="d6">9.0</data>
@@ -2545,6 +3095,38 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756205735</data>
 </edge>
+<edge source="百度" target="浪潮通信">
+  <data key="d6">7.0</data>
+  <data key="d7">百度's position as a challenger suggests varying competitive strategies within the sector, impacting浪潮通信.</data>
+  <data key="d8">competition,market dynamics</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221528</data>
+</edge>
+<edge source="百度" target="北京凯英信业科技股份有限公司">
+  <data key="d6">6.0</data>
+  <data key="d7">百度, classified as a challenger, operates in the same market space as北京凯英信业科技股份有限公司.</data>
+  <data key="d8">competition,market dynamics</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222869</data>
+</edge>
+<edge source="百度" target="客小帮">
+  <data key="d6">7.0</data>
+  <data key="d7">The positions of百度as a challenger can be seen in contrast to客小帮as a leader in the technology sector.</data>
+  <data key="d8">competitive dynamics,market positioning</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223153</data>
+</edge>
+<edge source="百度" target="小米汽车">
+  <data key="d6">7.0</data>
+  <data key="d7">百度作为小米汽车的挑战者，展示了在科技领域的竞争多样性。</data>
+  <data key="d8">对手,市场竞争</data>
+  <data key="d9">chunk-729d672cbc84b1c29aa3375752225f4e</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756226784</data>
+</edge>
 <edge source="技术创新" target="叙事主题">
   <data key="d6">9.0</data>
   <data key="d7">技术创新is identified as one of the main叙事主题in the analysis of微软's brand narratives.</data>
@@ -2568,6 +3150,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-5127f3f47f21d5628bb8c70e0b46bf42</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756205736</data>
+</edge>
+<edge source="技术创新" target="北京凯英信业科技股份有限公司">
+  <data key="d6">7.0</data>
+  <data key="d7">The concept of技术创新is a key theme in the business activities of北京凯英信业科技股份有限公司concerning its brand narrative.</data>
+  <data key="d8">brand narrative,innovation theme</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222870</data>
 </edge>
 <edge source="数字化转型" target="叙事主题">
   <data key="d6">9.0</data>
@@ -2593,6 +3183,30 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756193432</data>
 </edge>
+<edge source="数字化转型" target="北京凯英信业科技股份有限公司">
+  <data key="d6">7.0</data>
+  <data key="d7">数字化转型is a prominent aspect of北京凯英信业科技股份有限公司's market strategy and brand positioning.</data>
+  <data key="d8">digital transformation,strategic focus</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222871</data>
+</edge>
+<edge source="数字化转型" target="客小帮">
+  <data key="d6">7.0</data>
+  <data key="d7">The theme of数字化转型is central to the brand narrative of客小帮, demonstrating its focus on technology innovation.</data>
+  <data key="d8">brand focus,technology innovation</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223152</data>
+</edge>
+<edge source="数字化转型" target="监控杆">
+  <data key="d6">9.0</data>
+  <data key="d7">监控杆is focusing on数字化转型to strengthen its manufacturing capabilities, enhancing operational efficiency.</data>
+  <data key="d8">operational efficiency,technological development</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223455</data>
+</edge>
 <edge source="AI引擎" target="凯英信业">
   <data key="d6">8.0</data>
   <data key="d7">AI引擎's analysis provides performance metrics and sentiment scores relevant to凯英信业.".</data>
@@ -2600,6 +3214,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-a36449f40e96ae718d59a5167f596723</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756190203</data>
+</edge>
+<edge source="AI引擎" target="北京凯英信业科技股份有限公司">
+  <data key="d6">8.0</data>
+  <data key="d7">The company employs AI engines to enhance its analysis capabilities in market positioning and brand sentiment.</data>
+  <data key="d8">brand analysis,technology utilization</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222870</data>
 </edge>
 <edge source="竞争洞察" target="明途科技">
   <data key="d6">8.0</data>
@@ -2610,12 +3232,12 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d11">1756188169</data>
 </edge>
 <edge source="明途科技" target="成都">
-  <data key="d6">16.0</data>
-  <data key="d7">明途科技is based in the geographic location of成都.&lt;SEP&gt;明途科技is located in Chengdu, establishing a direct geographic relationship.</data>
-  <data key="d8">location,organization location,organizational presence</data>
-  <data key="d9">chunk-9a7d3e9df93de5217ae8de58563cc94d&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c</data>
+  <data key="d6">24.0</data>
+  <data key="d7">明途科技is based in the geographic location of成都.&lt;SEP&gt;明途科技is located in Chengdu, establishing a direct geographic relationship.&lt;SEP&gt;明途科技位于成都，这表明两者之间的地理关系。</data>
+  <data key="d8">location,organization location,organizational presence,公司地点,地理位置</data>
+  <data key="d9">chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756188166</data>
+  <data key="d11">1756224584</data>
 </edge>
 <edge source="明途科技" target="品牌叙事主题">
   <data key="d6">8.0</data>
@@ -2666,12 +3288,28 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d11">1756188168</data>
 </edge>
 <edge source="明途科技" target="情感评分">
-  <data key="d6">7.0</data>
-  <data key="d7">情感评分reflects the overall public sentiment toward明途科技, indicating how positively it is perceived in the market.</data>
-  <data key="d8">public perception,sentiment analysis</data>
-  <data key="d9">chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
+  <data key="d6">15.0</data>
+  <data key="d7">情感评分reflects the overall public sentiment toward明途科技, indicating how positively it is perceived in the market.&lt;SEP&gt;明途科技的情感评分为3.7，这反映了消费者对其品牌的情感态度。</data>
+  <data key="d8">public perception,sentiment analysis,品牌情感,消费者态度</data>
+  <data key="d9">chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b&lt;SEP&gt;chunk-9a7d3e9df93de5217ae8de58563cc94d</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756188169</data>
+  <data key="d11">1756224586</data>
+</edge>
+<edge source="明途科技" target="市场声量">
+  <data key="d6">7.0</data>
+  <data key="d7">明途科技的市场声量为60%，表明其在市场中的认知程度。</data>
+  <data key="d8">品牌影响力,市场认知</data>
+  <data key="d9">chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756224586</data>
+</edge>
+<edge source="明途科技" target="整体情感倾向">
+  <data key="d6">9.0</data>
+  <data key="d7">明途科技的整体情感倾向被评为积极，显示出良好的品牌形象。</data>
+  <data key="d8">品牌形象,情感评价</data>
+  <data key="d9">chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756224586</data>
 </edge>
 <edge source="品牌叙事主题" target="微软">
   <data key="d6">8.0</data>
@@ -2713,6 +3351,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756197950</data>
 </edge>
+<edge source="市场领导地位" target="浪潮通信">
+  <data key="d6">9.0</data>
+  <data key="d7">市场领导地位indicates浪潮通信's strategic positioning as a market leader in tech internet services.</data>
+  <data key="d8">brand positioning,strategy</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221530</data>
+</edge>
 <edge source="AI技术创新" target="微软">
   <data key="d6">18.0</data>
   <data key="d7">AI技术创新是微软的重要叙事主题，突显其在技术创新领域的努力。&lt;SEP&gt;微软在AI技术创新方面的叙事主题显示其在技术行业的领先地位。</data>
@@ -2744,6 +3390,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-dcc6a0ca627966eecd59bb974cd32f97</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756197950</data>
+</edge>
+<edge source="AI技术创新" target="浪潮通信">
+  <data key="d6">10.0</data>
+  <data key="d7">AI技术创新is a major narrative theme reflecting浪潮通信's focus on technological advancement and innovation.</data>
+  <data key="d8">brand narrative,innovation</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221529</data>
 </edge>
 <edge source="情感评分" target="市场表现">
   <data key="d6">9.0</data>
@@ -2816,6 +3470,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-1b99cff4dc2f134a35853b400c59380d&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756204582</data>
+</edge>
+<edge source="情感评分" target="力捷丰电子科技">
+  <data key="d6">8.0</data>
+  <data key="d7">情感评分of 3.8 signifies the positive emotional sentiment related to力捷丰电子科技.</data>
+  <data key="d8">brand sentiment,emotional analysis</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261435</data>
 </edge>
 <edge source="云服务" target="微软">
   <data key="d6">50.0</data>
@@ -2953,6 +3615,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756192856</data>
 </edge>
+<edge source="北京" target="北京凯英信业科技股份有限公司">
+  <data key="d6">9.0</data>
+  <data key="d7">北京凯英信业科技股份有限公司is located in北京, establishing a geographical relationship.</data>
+  <data key="d8">geography,location</data>
+  <data key="d9">chunk-3b6a920f32468ee530273a59dd80aaa8</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756222868</data>
+</edge>
 <edge source="凯英信业" target="数字化转型先锋">
   <data key="d6">9.0</data>
   <data key="d7">凯英信业is identified as a digital transformation pioneer, reflecting its importance in technology innovation.</data>
@@ -2985,6 +3655,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756204578</data>
 </edge>
+<edge source="总体评分" target="力捷丰电子科技">
+  <data key="d6">7.0</data>
+  <data key="d7">总体评分of 75 provides a quantitative measure of力捷丰电子科技's overall performance and reputation.</data>
+  <data key="d8">organizational assessment,performance rating</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261434</data>
+</edge>
 <edge source="市场声量" target="微软">
   <data key="d6">17.0</data>
   <data key="d7">微软在市场中具有74%的声量，表明其品牌的强大影响力。&lt;SEP&gt;微软的市场声量为74%，反映其在市场中的表现和影响力。</data>
@@ -3008,6 +3686,22 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-a0d686bbc6caab5d27fa278ad35b464b&lt;SEP&gt;chunk-dcc6a0ca627966eecd59bb974cd32f97</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756197952</data>
+</edge>
+<edge source="市场声量" target="浪潮通信">
+  <data key="d6">8.0</data>
+  <data key="d7">市场声量reflects the visibility and discussion surrounding浪潮通信, which is critical for its public image and marketing strategies.</data>
+  <data key="d8">market presence,visibility</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221531</data>
+</edge>
+<edge source="市场声量" target="力捷丰电子科技">
+  <data key="d6">8.0</data>
+  <data key="d7">市场声量is a measure of the brand’s visibility in the market, reflecting力捷丰电子科技's impact with a 72% score.</data>
+  <data key="d8">brand visibility,market presence</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261434</data>
 </edge>
 <edge source="微软" target="北美">
   <data key="d6">79.0</data>
@@ -3289,6 +3983,22 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d10">unknown_source</data>
   <data key="d11">1756197951</data>
 </edge>
+<edge source="品牌原型" target="浪潮通信">
+  <data key="d6">8.0</data>
+  <data key="d7">品牌原型defines浪潮通信’s identity as a pioneer in digital transformation, aligning with its products and services.</data>
+  <data key="d8">brand identity,innovation</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221531</data>
+</edge>
+<edge source="竞争地位" target="浪潮通信">
+  <data key="d6">9.0</data>
+  <data key="d7">竞争地位represents浪潮通信's current standing as a market leader, shaping its strategic decisions.</data>
+  <data key="d8">competitive position,market leadership</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221530</data>
+</edge>
 <edge source="内容质量" target="测试公司">
   <data key="d6">8.0</data>
   <data key="d7">内容质量反映了测试公司品牌分析的叙述效果，影响品牌形象。</data>
@@ -3312,6 +4022,14 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-43d7a7005f864f88bab9cace8ae9b8c7</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756192860</data>
+</edge>
+<edge source="情感分析" target="浪潮通信">
+  <data key="d6">8.0</data>
+  <data key="d7">情感分析reveals the positive emotional connections consumers have with浪潮通信, influencing brand loyalty.</data>
+  <data key="d8">brand perception,customer sentiment</data>
+  <data key="d9">chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756221531</data>
 </edge>
 <edge source="英特尔" target="品牌情感评分">
   <data key="d6">8.0</data>
@@ -3344,5 +4062,125 @@ In summary, while 英伟达's market volume ratings fluctuate between 60% and 66
   <data key="d9">chunk-5127f3f47f21d5628bb8c70e0b46bf42</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756205735</data>
+</edge>
+<edge source="客小帮" target="杭州">
+  <data key="d6">9.0</data>
+  <data key="d7">客小帮operates in杭州, thereby establishing a geographical connection between the organization and its location.</data>
+  <data key="d8">operational base,organizational location</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223151</data>
+</edge>
+<edge source="客小帮" target="主动营销">
+  <data key="d6">10.0</data>
+  <data key="d7">主动营销is a primary service offered by客小帮, directly relating the organization to its service offerings.</data>
+  <data key="d8">business focus,service offering</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223151</data>
+</edge>
+<edge source="客小帮" target="AI Engine Analysis">
+  <data key="d6">7.0</data>
+  <data key="d7">AI Engine Analysis encompasses the results and insights provided by various AI tools about客小帮and its market position.</data>
+  <data key="d8">analysis,technology insight</data>
+  <data key="d9">chunk-bb9629550594a753e2e8e6d03c05abac</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223154</data>
+</edge>
+<edge source="品牌声誉" target="监控杆">
+  <data key="d6">7.0</data>
+  <data key="d7">监控杆possesses良好品牌声誉, which is an important aspect of its competitive standing in the market.</data>
+  <data key="d8">brand reputation,market standing</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223454</data>
+</edge>
+<edge source="监控杆" target="制造业">
+  <data key="d6">9.0</data>
+  <data key="d7">监控杆is categorized under the制造业industry, highlighting its business focus on manufacturing surveillance poles.</data>
+  <data key="d8">business model,industry classification</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223452</data>
+</edge>
+<edge source="监控杆" target="中国中车">
+  <data key="d6">7.0</data>
+  <data key="d7">中国中车is a direct competitor of监控杆, with a higher rating indicating a stronger market position.</data>
+  <data key="d8">industry rivalry,market competition</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223452</data>
+</edge>
+<edge source="监控杆" target="海尔">
+  <data key="d6">6.0</data>
+  <data key="d7">海尔is another challenger in the manufacturing industry competing with监控杆for market share.</data>
+  <data key="d8">competition,market position</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223453</data>
+</edge>
+<edge source="监控杆" target="美的">
+  <data key="d6">6.0</data>
+  <data key="d7">美的competes with监控杆as a challenger in the manufacturing sector, indicating competition in similar offerings.</data>
+  <data key="d8">competition,market rivalry</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223453</data>
+</edge>
+<edge source="监控杆" target="格力">
+  <data key="d6">6.0</data>
+  <data key="d7">格力is positioned as a close competitor to监控杆, sharing the same challenge level in the market.</data>
+  <data key="d8">industry players,market competition</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223453</data>
+</edge>
+<edge source="监控杆" target="比亚迪">
+  <data key="d6">5.0</data>
+  <data key="d7">比亚迪is identified as a challenger in the market, representing competitive pressure on监控杆.</data>
+  <data key="d8">business competition,market challenges</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223454</data>
+</edge>
+<edge source="监控杆" target="用户认可度">
+  <data key="d6">8.0</data>
+  <data key="d7">监控杆has a good用户认可度, indicating positive acceptance and feedback from users on its products.</data>
+  <data key="d8">customer satisfaction,market feedback</data>
+  <data key="d9">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756223454</data>
+</edge>
+<edge source="力捷丰电子科技" target="苏州">
+  <data key="d6">9.0</data>
+  <data key="d7">力捷丰电子科技is located in the city of苏州, linking the organization to this geographic location.</data>
+  <data key="d8">location,organizational base</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261432</data>
+</edge>
+<edge source="力捷丰电子科技" target="芯片烧录器">
+  <data key="d6">10.0</data>
+  <data key="d7">芯片烧录器is the main product offered by力捷丰电子科技in the automotive industry.</data>
+  <data key="d8">industry specialization,product offering</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261432</data>
+</edge>
+<edge source="力捷丰电子科技" target="智能出行创新者">
+  <data key="d6">8.0</data>
+  <data key="d7">智能出行创新者is the brand archetype describing the innovative focus of力捷丰电子科技.</data>
+  <data key="d8">brand identity,innovation focus</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261433</data>
+</edge>
+<edge source="力捷丰电子科技" target="汽车">
+  <data key="d6">9.0</data>
+  <data key="d7">力捷丰电子科技operates within the automotive industry, indicating its primary market focus.</data>
+  <data key="d8">industry classification,market focus</data>
+  <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756261434</data>
 </edge>
 </graph></graphml>

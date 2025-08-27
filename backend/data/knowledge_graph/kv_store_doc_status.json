@@ -644,5 +644,124 @@
       "processing_start_time": 1756216555,
       "processing_end_time": 1756216598
     }
+  },
+  "doc-885630c6ff2cf323c3d50049e980e63b": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-885630c6ff2cf323c3d50049e980e63b"
+    ],
+    "content_summary": "# 浪潮通信 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 浪潮通信\n- 所在地区: 中国\n- 行业分类: 科技互联网\n- 主要产品/服务: 软件\n- 总体评分: 83分\n- 品牌原型: 数字化转型先锋\n- 竞争地位: 领导者\n- 市场声量: 83%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.7\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n- 竞争...",
+    "content_length": 802,
+    "created_at": "2025-08-26T15:18:16.009986+00:00",
+    "updated_at": "2025-08-26T15:18:51.985387+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_151816_a1e377ee",
+    "metadata": {
+      "processing_start_time": 1756221496,
+      "processing_end_time": 1756221531
+    }
+  },
+  "doc-3b6a920f32468ee530273a59dd80aaa8": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-3b6a920f32468ee530273a59dd80aaa8"
+    ],
+    "content_summary": "# 北京凯英信业科技股份有限公司 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 北京凯英信业科技股份有限公司\n- 所在地区: 北京\n- 行业分类: 科技互联网\n- 主要产品/服务: 软件开发，系统集成\n- 总体评分: 80分\n- 品牌原型: 数字化转型先锋\n- 竞争地位: 领导者\n- 市场声量: 77%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.9\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n...",
+    "content_length": 811,
+    "created_at": "2025-08-26T15:40:31.098700+00:00",
+    "updated_at": "2025-08-26T15:41:11.520062+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_154031_149a6eed",
+    "metadata": {
+      "processing_start_time": 1756222831,
+      "processing_end_time": 1756222871
+    }
+  },
+  "doc-bb9629550594a753e2e8e6d03c05abac": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-bb9629550594a753e2e8e6d03c05abac"
+    ],
+    "content_summary": "# 客小帮 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 客小帮\n- 所在地区: 杭州\n- 行业分类: 科技互联网\n- 主要产品/服务: 主动营销\n- 总体评分: 80分\n- 品牌原型: 数字化转型先锋\n- 竞争地位: 领导者\n- 市场声量: 77%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.8\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n- 竞争...",
+    "content_length": 784,
+    "created_at": "2025-08-26T15:45:21.449401+00:00",
+    "updated_at": "2025-08-26T15:45:55.651011+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_154521_13e8490f",
+    "metadata": {
+      "processing_start_time": 1756223121,
+      "processing_end_time": 1756223155
+    }
+  },
+  "doc-107a87277a8a2431bf158ebd2eab80ed": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-107a87277a8a2431bf158ebd2eab80ed"
+    ],
+    "content_summary": "# 监控杆 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 监控杆\n- 所在地区: 中国\n- 行业分类: 制造业\n- 主要产品/服务: 监控杆\n- 总体评分: 71分\n- 品牌原型: 工业技术专家\n- 竞争地位: 挑战者\n- 市场声量: 71%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.9\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n- 竞争洞察: ...",
+    "content_length": 798,
+    "created_at": "2025-08-26T15:50:22.933634+00:00",
+    "updated_at": "2025-08-26T15:50:55.538680+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_155022_bd6dfebf",
+    "metadata": {
+      "processing_start_time": 1756223422,
+      "processing_end_time": 1756223455
+    }
+  },
+  "doc-8b3d35f8cbdfa07e3d59ff4c849bd46b": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-8b3d35f8cbdfa07e3d59ff4c849bd46b"
+    ],
+    "content_summary": "# 明途科技 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 明途科技\n- 所在地区: 成都\n- 行业分类: 其他\n- 主要产品/服务: 数字人，政务数据服务\n- 总体评分: 63分\n- 品牌原型: 专业服务提供商\n- 竞争地位: 挑战者\n- 市场声量: 60%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.7\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位...",
+    "content_length": 735,
+    "created_at": "2025-08-26T16:09:19.272776+00:00",
+    "updated_at": "2025-08-26T16:09:47.739161+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_160919_12737d3d",
+    "metadata": {
+      "processing_start_time": 1756224559,
+      "processing_end_time": 1756224587
+    }
+  },
+  "doc-729d672cbc84b1c29aa3375752225f4e": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-729d672cbc84b1c29aa3375752225f4e"
+    ],
+    "content_summary": "# 小米汽车 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 小米汽车\n- 所在地区: 中国\n- 行业分类: 科技互联网\n- 主要产品/服务: 小米su7\n- 总体评分: 91分\n- 品牌原型: 智能硬件创新者\n- 竞争地位: 领导者\n- 市场声量: 85%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.8\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n-...",
+    "content_length": 808,
+    "created_at": "2025-08-26T16:45:43.068143+00:00",
+    "updated_at": "2025-08-26T16:46:27.832265+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250826_164543_8051f220",
+    "metadata": {
+      "processing_start_time": 1756226743,
+      "processing_end_time": 1756226787
+    }
+  },
+  "doc-e21ac0649d7af87112287998bfc2b659": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-e21ac0649d7af87112287998bfc2b659"
+    ],
+    "content_summary": "# 力捷丰电子科技 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 力捷丰电子科技\n- 所在地区: 苏州\n- 行业分类: 汽车\n- 主要产品/服务: 芯片烧录器\n- 总体评分: 75分\n- 品牌原型: 智能出行创新者\n- 竞争地位: 领导者\n- 市场声量: 72%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.8\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地...",
+    "content_length": 764,
+    "created_at": "2025-08-27T02:23:27.895834+00:00",
+    "updated_at": "2025-08-27T02:23:57.309623+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250827_022327_ee353cf3",
+    "metadata": {
+      "processing_start_time": 1756261407,
+      "processing_end_time": 1756261437
+    }
   }
 }
