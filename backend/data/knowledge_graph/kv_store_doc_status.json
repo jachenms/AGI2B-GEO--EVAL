@@ -1052,5 +1052,90 @@
       "processing_start_time": 1756272254,
       "processing_end_time": 1756272286
     }
+  },
+  "doc-a04f87aa448aeb32cdbf973995831d10": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-a04f87aa448aeb32cdbf973995831d10"
+    ],
+    "content_summary": "# 华为 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 华为\n- 所在地区: 深圳\n- 行业分类: 其他\n- 主要产品/服务: 通信网络\n- 总体评分: 71分\n- 品牌原型: 全球科技领导者\n- 竞争地位: 挑战者\n- 市场声量: 68%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.8\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n- 竞争洞察: 品...",
+    "content_length": 741,
+    "created_at": "2025-08-27T05:32:03.331679+00:00",
+    "updated_at": "2025-08-27T05:32:32.374566+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250827_053203_99fe4dd5",
+    "metadata": {
+      "processing_start_time": 1756272723,
+      "processing_end_time": 1756272752
+    }
+  },
+  "doc-58f803d066a81be09eb4a8dfc85a1917": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-58f803d066a81be09eb4a8dfc85a1917"
+    ],
+    "content_summary": "# 微软 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 微软\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: 365 CRM, AZURE, 大模型\n- 总体评分: 74分\n- 品牌原型: 市场重要参与者\n- 竞争地位: 挑战者\n- 市场声量: 74%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 4.0\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市...",
+    "content_length": 756,
+    "created_at": "2025-08-27T06:04:44.962949+00:00",
+    "updated_at": "2025-08-27T06:05:29.573188+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250827_060444_f0003a4a",
+    "metadata": {
+      "processing_start_time": 1756274684,
+      "processing_end_time": 1756274729
+    }
+  },
+  "doc-aa65e9c19836e6edefa7ddeba450f24c": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-aa65e9c19836e6edefa7ddeba450f24c"
+    ],
+    "content_summary": "# 微软 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 微软\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: 365 CRM, AZURE, 大模型\n- 总体评分: 75分\n- 品牌原型: 市场重要参与者\n- 竞争地位: 领导者\n- 市场声量: 75%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.7\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 3.8\n- 提及次数: 85\n- 内容质量: 0.92\n- 叙事主题: AI应用, 云服务...",
+    "content_length": 771,
+    "created_at": "2025-08-27T06:05:12.540730+00:00",
+    "updated_at": "2025-08-27T06:07:00.077333+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250827_060512_86ef738c",
+    "metadata": {
+      "processing_start_time": 1756274729,
+      "processing_end_time": 1756274820
+    }
+  },
+  "doc-6a375d23766700aea1b705e99d46cc8c": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-6a375d23766700aea1b705e99d46cc8c"
+    ],
+    "content_summary": "# 英伟达 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 英伟达\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: GPU ,机器人模型\n- 总体评分: 66分\n- 品牌原型: 专业服务提供商\n- 竞争地位: 挑战者\n- 市场声量: 66%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.9\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n-...",
+    "content_length": 803,
+    "created_at": "2025-08-27T06:14:53.063375+00:00",
+    "updated_at": "2025-08-27T06:16:24.429642+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250827_061453_cbff7133",
+    "metadata": {
+      "processing_start_time": 1756275293,
+      "processing_end_time": 1756275384
+    }
+  },
+  "doc-5b144096764426d7c14f0a5ba2d85402": {
+    "status": "processed",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-5b144096764426d7c14f0a5ba2d85402"
+    ],
+    "content_summary": "# 英伟达 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 英伟达\n- 所在地区: 北美\n- 行业分类: 其他\n- 主要产品/服务: GPU ,机器人模型\n- 总体评分: 66分\n- 品牌原型: 专业服务提供商\n- 竞争地位: 挑战者\n- 市场声量: 66%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.7\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, 市场领导地位\n-...",
+    "content_length": 803,
+    "created_at": "2025-08-27T06:16:12.102359+00:00",
+    "updated_at": "2025-08-27T06:17:20.254684+00:00",
+    "file_path": "unknown_source",
+    "track_id": "insert_20250827_061612_20ac27e0",
+    "metadata": {
+      "processing_start_time": 1756275384,
+      "processing_end_time": 1756275440
+    }
   }
 }
