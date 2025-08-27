@@ -528,10 +528,10 @@ Together, these companies highlight the diverse landscape of cloud services and 
 <node id="上海">
   <data key="d0">上海</data>
   <data key="d1">geo</data>
-  <data key="d2">上海is the location of汉得信息's headquarters and is recognized as a major city in China.&lt;SEP&gt;上海是特斯拉的公司所在地。</data>
-  <data key="d3">chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">上海is the location of汉得信息's headquarters and is recognized as a major city in China.&lt;SEP&gt;上海是特斯拉的公司所在地。&lt;SEP&gt;上海是特斯拉的总部所在城市。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="零售电商">
   <data key="d0">零售电商</data>
@@ -1180,10 +1180,10 @@ While it is classified as a professional services provider, the company's overal
 <node id="比亚迪">
   <data key="d0">比亚迪</data>
   <data key="d1">organization</data>
-  <data key="d2">比亚迪is a competitor with a score of 69, categorized as a challenger in the marketplace against监控杆.&lt;SEP&gt;比亚迪是一家汽车公司, 在行业中被评为领导者，其评分为82。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638&lt;SEP&gt;chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d2">比亚迪is a competitor with a score of 69, categorized as a challenger in the marketplace against监控杆.&lt;SEP&gt;比亚迪是一家汽车公司, 在行业中被评为领导者，其评分为82。&lt;SEP&gt;比亚迪是一家汽车公司，在行业中被认为是领导者，评分为82分。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638&lt;SEP&gt;chunk-107a87277a8a2431bf158ebd2eab80ed</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="工业技术专家">
   <data key="d0">工业技术专家</data>
@@ -1324,74 +1324,74 @@ While it is classified as a professional services provider, the company's overal
 <node id="特斯拉">
   <data key="d0">特斯拉</data>
   <data key="d1">organization</data>
-  <data key="d2">特斯拉是一家位于上海的汽车公司，主要生产电动汽车和自动驾驶技术，且在行业中处于领导地位。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">特斯拉是一家位于上海的汽车公司，主要生产电动汽车和自动驾驶技术，且在行业中处于领导地位。&lt;SEP&gt;特斯拉是一家总部位于上海的汽车公司，专注于电动汽车和自动驾驶技术，是该领域的领导者，整体评分为86分。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="电动汽车">
   <data key="d0">电动汽车</data>
   <data key="d1">category</data>
-  <data key="d2">电动汽车是特斯拉的主要产品之一，属于其市场领导地位的核心业务。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">电动汽车是特斯拉的主要产品之一，属于其市场领导地位的核心业务。&lt;SEP&gt;电动汽车是特斯拉的主要产品，体现了其在汽车科技中的领导地位。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="自动驾驶">
   <data key="d0">自动驾驶</data>
   <data key="d1">category</data>
-  <data key="d2">自动驾驶技术是特斯拉的另一项主要产品，体现了其在汽车科技领域的创新。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">自动驾驶技术是特斯拉的另一项主要产品，体现了其在汽车科技领域的创新。&lt;SEP&gt;自动驾驶是特斯拉提供的另一项主要服务，反映了其在技术创新方面的优势。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="吉利汽车">
   <data key="d0">吉利汽车</data>
   <data key="d1">organization</data>
-  <data key="d2">吉利汽车是一家汽车公司，其市场地位为挑战者，评分为78。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">吉利汽车是一家汽车公司，作为挑战者，评分为78分。&lt;SEP&gt;吉利汽车是一家汽车公司，其市场地位为挑战者，评分为78。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="长城汽车">
   <data key="d0">长城汽车</data>
   <data key="d1">organization</data>
-  <data key="d2">长城汽车是一家汽车公司，其市场地位为挑战者，评分为75。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">长城汽车是一家汽车公司，其市场地位为挑战者，评分为75。&lt;SEP&gt;长城汽车是一家汽车公司，被视为挑战者，评分为75分。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="奇瑞汽车">
   <data key="d0">奇瑞汽车</data>
   <data key="d1">organization</data>
-  <data key="d2">奇瑞汽车是一家汽车公司，其市场地位为跟随者，评分为70。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">奇瑞汽车是一家汽车公司，其市场地位为跟随者，评分为70。&lt;SEP&gt;奇瑞汽车是一家汽车公司，在行业中被认为是跟随者，评分为70分。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="蔚来汽车">
   <data key="d0">蔚来汽车</data>
   <data key="d1">organization</data>
-  <data key="d2">蔚来汽车是一家汽车公司，其市场地位为创新者，评分为68。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">蔚来汽车是一家汽车公司，其市场地位为创新者，评分为68。&lt;SEP&gt;蔚来汽车是一家被认为是创新者的汽车公司，评分为68分。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="智能制造">
   <data key="d0">智能制造</data>
   <data key="d1">category</data>
-  <data key="d2">智能制造是特斯拉品牌叙事主题之一，涉及现代制造技术与自动化。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">智能制造是一种现代制造方式，强调产品的智能化和科技创新，这一概念在特斯拉的品牌叙事中被提及。&lt;SEP&gt;智能制造是特斯拉品牌叙事主题之一，涉及现代制造技术与自动化。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="新能源">
   <data key="d0">新能源</data>
   <data key="d1">category</data>
-  <data key="d2">新能源是特斯拉的另一个品牌叙事主题，强调其在可再生能源与电动汽车领域的贡献。</data>
-  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d2">新能源是特斯拉汽车的一个重要领域，标志着公司在可持续能源方面的承诺和产品方向。&lt;SEP&gt;新能源是特斯拉的另一个品牌叙事主题，强调其在可再生能源与电动汽车领域的贡献。</data>
+  <data key="d3">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271126</data>
+  <data key="d5">1756271231</data>
 </node>
 <node id="汽车技术创新">
   <data key="d0">汽车技术创新</data>
@@ -3812,12 +3812,12 @@ While it is classified as a professional services provider, the company's overal
   <data key="d11">1756189900</data>
 </edge>
 <edge source="上海" target="特斯拉">
-  <data key="d6">9.0</data>
-  <data key="d7">特斯拉的总部位于上海，表明它与这个地理位置的密切联系。</data>
-  <data key="d8">公司地点</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">18.0</data>
+  <data key="d7">特斯拉的总部位于上海，表明它与这个地理位置的密切联系。&lt;SEP&gt;特斯拉的总部设在上海，反映了其地域性和运营基础。</data>
+  <data key="d8">公司地点,总部,运营</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271127</data>
+  <data key="d11">1756271231</data>
 </edge>
 <edge source="市场表现" target="品牌影响力">
   <data key="d6">8.0</data>
@@ -4580,12 +4580,12 @@ While it is classified as a professional services provider, the company's overal
   <data key="d11">1756223454</data>
 </edge>
 <edge source="比亚迪" target="特斯拉">
-  <data key="d6">7.0</data>
-  <data key="d7">特斯拉与比亚迪在电动车市场上是竞争对手，且比亚迪评分较高。</data>
-  <data key="d8">竞争关系</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">15.0</data>
+  <data key="d7">特斯拉与比亚迪在电动汽车市场上竞争，均被认为是行业领导者。&lt;SEP&gt;特斯拉与比亚迪在电动车市场上是竞争对手，且比亚迪评分较高。</data>
+  <data key="d8">竞争关系,行业</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271150</data>
+  <data key="d11">1756271232</data>
 </edge>
 <edge source="力捷丰电子科技" target="苏州">
   <data key="d6">9.0</data>
@@ -4644,68 +4644,68 @@ While it is classified as a professional services provider, the company's overal
   <data key="d11">1756271211</data>
 </edge>
 <edge source="特斯拉" target="电动汽车">
-  <data key="d6">8.0</data>
-  <data key="d7">电动汽车是特斯拉的核心产品之一，彰显了其在汽车行业的技术优势。</data>
-  <data key="d8">核心产品</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">18.0</data>
+  <data key="d7">电动汽车是特斯拉的主要产品，表明该公司在该领域的专注和技术领导力。&lt;SEP&gt;电动汽车是特斯拉的核心产品之一，彰显了其在汽车行业的技术优势。</data>
+  <data key="d8">产品,技术领导,核心产品</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271148</data>
+  <data key="d11">1756271232</data>
 </edge>
 <edge source="特斯拉" target="自动驾驶">
-  <data key="d6">8.0</data>
-  <data key="d7">自动驾驶技术是特斯拉另一个主要产品，显示出其在汽车科技的创新能力。</data>
-  <data key="d8">技术创新</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">18.0</data>
+  <data key="d7">自动驾驶技术是特斯拉另一个主要产品，显示出其在汽车科技的创新能力。&lt;SEP&gt;自动驾驶技术是特斯拉的重要服务，说明其在智能化和创新方面的努力。</data>
+  <data key="d8">技术创新,服务</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271150</data>
+  <data key="d11">1756271232</data>
 </edge>
 <edge source="特斯拉" target="吉利汽车">
-  <data key="d6">6.0</data>
-  <data key="d7">吉利汽车作为挑战者，与特斯拉在市场上存在竞争关系。</data>
-  <data key="d8">竞争关系</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">13.0</data>
+  <data key="d7">吉利汽车作为挑战者，与特斯拉在市场上存在竞争关系。&lt;SEP&gt;特斯拉与吉利汽车在市场上处于竞争状态，吉利被视为挑战者。</data>
+  <data key="d8">市场竞争,挑战者,竞争关系</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271151</data>
+  <data key="d11">1756271232</data>
 </edge>
 <edge source="特斯拉" target="长城汽车">
-  <data key="d6">6.0</data>
-  <data key="d7">长城汽车的挑战者地位与特斯拉的领导者地位形成了竞争动态。</data>
-  <data key="d8">竞争关系</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">12.0</data>
+  <data key="d7">长城汽车作为挑战者，与特斯拉的市场定位存在明显对比。&lt;SEP&gt;长城汽车的挑战者地位与特斯拉的领导者地位形成了竞争动态。</data>
+  <data key="d8">市场定位,竞争,竞争关系</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271151</data>
+  <data key="d11">1756271233</data>
 </edge>
 <edge source="特斯拉" target="奇瑞汽车">
-  <data key="d6">5.0</data>
-  <data key="d7">奇瑞汽车属于市场跟随者，与特斯拉的领导地位形成对比。</data>
-  <data key="d8">竞争关系</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">10.0</data>
+  <data key="d7">奇瑞汽车属于市场跟随者，与特斯拉的领导地位形成对比。&lt;SEP&gt;奇瑞汽车是特斯拉的跟随者，在市场中处于劣势。</data>
+  <data key="d8">竞争,竞争关系,跟随者</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271151</data>
+  <data key="d11">1756271233</data>
 </edge>
 <edge source="特斯拉" target="蔚来汽车">
-  <data key="d6">6.0</data>
-  <data key="d7">蔚来汽车作为创新者，与特斯拉在技术上形成竞争关系。</data>
-  <data key="d8">竞争关系</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">14.0</data>
+  <data key="d7">蔚来汽车作为创新者，与特斯拉在技术上形成竞争关系。&lt;SEP&gt;蔚来汽车着眼于创新，与特斯拉在电动汽车技术领域形成竞争背景。</data>
+  <data key="d8">创新,技术竞争,竞争关系</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271151</data>
+  <data key="d11">1756271233</data>
 </edge>
 <edge source="特斯拉" target="智能制造">
-  <data key="d6">8.0</data>
-  <data key="d7">特斯拉强调在智能制造领域的投入，体现其制造过程的现代化。</data>
-  <data key="d8">制造技术</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">15.0</data>
+  <data key="d7">特斯拉在其品牌叙事中强调智能制造，显示其在制造业中的技术应用。&lt;SEP&gt;特斯拉强调在智能制造领域的投入，体现其制造过程的现代化。</data>
+  <data key="d8">创新,制造技术</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271152</data>
+  <data key="d11">1756271233</data>
 </edge>
 <edge source="特斯拉" target="新能源">
-  <data key="d6">8.0</data>
-  <data key="d7">特斯拉致力于在新能源领域的转型，反映其可持续发展的目标。</data>
-  <data key="d8">可持续发展</data>
-  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d6">16.0</data>
+  <data key="d7">特斯拉致力于在新能源领域的转型，反映其可持续发展的目标。&lt;SEP&gt;特斯拉致力于新能源的开发，表明其在可持续发展和环保方面的努力。</data>
+  <data key="d8">可持续发展,环保</data>
+  <data key="d9">chunk-c8e1824074a9ed93fac433b74bbc8c9c&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271152</data>
+  <data key="d11">1756271234</data>
 </edge>
 <edge source="特斯拉" target="汽车技术创新">
   <data key="d6">9.0</data>

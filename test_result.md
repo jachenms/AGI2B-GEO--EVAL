@@ -105,6 +105,21 @@
 user_problem_statement: "Test enhanced competitor analysis functionality. The system has been upgraded with deep competitor search using 4-round Perplexity API queries, enhanced extraction algorithms with 10+ regex patterns, smart filtering system, NLP backup extraction, and dynamic scoring system. Need to verify the system identifies real competitors like AMD, Intel for NVIDIA instead of generic names."
 
 backend:
+  - task: "Enhanced competitor analysis with real competitor identification"
+    implemented: true
+    working: false
+    file: "/app/backend/services/company_research.py"
+    stuck_count: 0
+    priority: "high"
+    needs_retesting: false
+    status_history:
+        - working: "NA"
+        - agent: "main"
+        - comment: "Enhanced competitor analysis system implemented with 4-round Perplexity API queries, 10+ regex patterns, smart filtering, NLP backup extraction, and dynamic scoring"
+        - working: false
+        - agent: "testing"
+        - comment: "Critical Issue: Enhanced competitor analysis is NOT working as expected. For NVIDIA (英伟达) test, system returned generic Chinese tech companies (华为技术, 腾讯, 阿里巴巴, 百度, 小米科技) instead of real GPU/AI competitors like AMD, Intel, Qualcomm. The enhanced extraction algorithms failed to identify actual industry competitors. The Perplexity API integration is working (37s response time indicates multiple API calls), and scoring system is functional (scores 72-85, proper position alignment), but the core competitor identification logic needs major fixes to return industry-specific real competitors rather than generic tech companies."
+
   - task: "Install LightRAG dependencies"
     implemented: true
     working: true
