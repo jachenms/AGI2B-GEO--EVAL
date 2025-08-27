@@ -40,32 +40,58 @@ class CompanyIntelligence(BaseModel):
     content_strategy_analysis: Dict[str, Any]
     brand_voice_analysis: Dict[str, str]
 
-class CompanyResearcher:
+class EnhancedCompanyResearcher:
     def __init__(self):
         self.headers = {
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'
         }
         self.perplexity_api_key = os.getenv('PERPLEXITY_API_KEY')
-    
-    async def research_company(self, company_name: str, industry: str, location: str) -> CompanyIntelligence:
-        """全面研究公司信息"""
+        self.openai_api_key = os.getenv('OPENAI_API_KEY')
+        self.search_engines = [
+            'https://www.google.com/search?q=',
+            'https://www.bing.com/search?q=',
+            'https://duckduckgo.com/?q='
+        ]
         
-        print(f"开始研究公司: {company_name}")
+    async def comprehensive_company_research(self, company_name: str, industry: str, location: str) -> CompanyIntelligence:
+        """全面深度的公司研究和分析"""
         
-        # 1. 搜索公司官网
-        official_website = await self._find_official_website(company_name)
+        print(f"🔍 开始全面研究公司: {company_name}")
         
-        # 2. 抓取官网信息
-        website_info = await self._scrape_website_info(official_website) if official_website else {}
+        # 并行执行多个搜索任务
+        tasks = [
+            self._find_official_website(company_name),
+            self._search_company_info(company_name, industry, location),
+            self._search_financial_info(company_name),
+            self._search_news_and_media(company_name),
+            self._analyze_digital_presence(company_name),
+            self._search_leadership_info(company_name),
+            self._analyze_competitive_landscape(company_name, industry)
+        ]
         
-        # 3. 使用Perplexity搜索公司相关信息
-        search_info = await self._search_company_info(company_name, industry, location)
+        results = await asyncio.gather(*tasks, return_exceptions=True)
         
-        # 4. 整合所有信息
-        company_intel = self._compile_company_intelligence(
-            company_name, official_website, website_info, search_info, industry, location
+        official_website = results[0] if not isinstance(results[0], Exception) else None
+        search_info = results[1] if not isinstance(results[1], Exception) else {}
+        financial_info = results[2] if not isinstance(results[2], Exception) else {}
+        news_info = results[3] if not isinstance(results[3], Exception) else {}
+        digital_presence = results[4] if not isinstance(results[4], Exception) else {}
+        leadership_info = results[5] if not isinstance(results[5], Exception) else {}
+        competitive_info = results[6] if not isinstance(results[6], Exception) else {}
+        
+        # 如果找到官网，深度抓取网站信息
+        website_info = {}
+        if official_website:
+            website_info = await self._deep_scrape_website(official_website)
+        
+        # 整合所有信息生成全面分析
+        company_intel = await self._compile_enhanced_intelligence(
+            company_name, official_website, website_info, search_info, 
+            financial_info, news_info, digital_presence, leadership_info, 
+            competitive_info, industry, location
         )
         
+        print(f"✅ 完成公司研究: {company_name}")
         return company_intel
     
     async def _find_official_website(self, company_name: str) -> Optional[str]:
