@@ -390,6 +390,210 @@ class EnhancedCompanyResearcher:
             print(f"Perplexity搜索失败: {str(e)}")
             return {}
     
+    def _analyze_seo_elements(self, soup: BeautifulSoup) -> Dict[str, Any]:
+        """分析SEO元素"""
+        seo_data = {
+            'title_length': 0,
+            'meta_description_length': 0,
+            'h1_count': 0,
+            'h2_count': 0,
+            'has_meta_keywords': False,
+            'alt_text_coverage': 0,
+            'internal_links': 0,
+            'external_links': 0
+        }
+        
+        # 标题长度
+        title = soup.find('title')
+        if title:
+            seo_data['title_length'] = len(title.get_text().strip())
+        
+        # Meta描述长度
+        meta_desc = soup.find('meta', attrs={'name': 'description'})
+        if meta_desc:
+            seo_data['meta_description_length'] = len(meta_desc.get('content', ''))
+        
+        # 标题标签统计
+        seo_data['h1_count'] = len(soup.find_all('h1'))
+        seo_data['h2_count'] = len(soup.find_all('h2'))
+        
+        # Meta关键词
+        meta_keywords = soup.find('meta', attrs={'name': 'keywords'})
+        seo_data['has_meta_keywords'] = meta_keywords is not None
+        
+        # 图片Alt文本覆盖率
+        images = soup.find_all('img')
+        if images:
+            images_with_alt = len([img for img in images if img.get('alt')])
+            seo_data['alt_text_coverage'] = images_with_alt / len(images) * 100
+        
+        return seo_data
+    
+    def _analyze_content_quality(self, soup: BeautifulSoup) -> Dict[str, Any]:
+        """分析内容质量"""
+        
+        text_content = soup.get_text()
+        words = text_content.split()
+        
+        return {
+            'word_count': len(words),
+            'paragraph_count': len(soup.find_all('p')),
+            'readability_score': self._calculate_readability_score(text_content),
+            'content_depth': len([p for p in soup.find_all('p') if len(p.get_text().strip()) > 100]),
+            'multimedia_elements': len(soup.find_all(['img', 'video', 'audio'])),
+            'structured_data': len(soup.find_all(attrs={'itemtype': True}))
+        }
+    
+    def _calculate_readability_score(self, text: str) -> float:
+        """简单的可读性评分"""
+        if not text:
+            return 0
+        
+        sentences = len(re.split(r'[.!?。！？]', text))
+        words = len(text.split())
+        
+        if sentences == 0:
+            return 0
+        
+        # 简化的可读性评分（基于平均句子长度）
+        avg_sentence_length = words / sentences
+        
+        if avg_sentence_length < 15:
+            return 90  # 很容易读
+        elif avg_sentence_length < 25:
+            return 70  # 容易读
+        elif avg_sentence_length < 35:
+            return 50  # 中等
+        else:
+            return 30  # 难读
+    
+    def _detect_technology_stack(self, content: str, soup: BeautifulSoup) -> List[str]:
+        """检测技术栈"""
+        technologies = []
+        
+        # 检测常见框架和技术
+        tech_patterns = {
+            'React': r'react',
+            'Vue.js': r'vue\.js|vuejs',
+            'Angular': r'angular',
+            'jQuery': r'jquery',
+            'Bootstrap': r'bootstrap',
+            'WordPress': r'wp-content|wordpress',
+            'Shopify': r'shopify',
+            'Google Analytics': r'google-analytics|gtag',
+            'Facebook Pixel': r'facebook\.net|fbevents',
+            'WeChat': r'weixin|wechat'
+        }
+        
+        content_lower = content.lower()
+        
+        for tech, pattern in tech_patterns.items():
+            if re.search(pattern, content_lower):
+                technologies.append(tech)
+        
+        # 检测脚本标签中的技术
+        scripts = soup.find_all('script', src=True)
+        for script in scripts:
+            src = script.get('src', '').lower()
+            for tech, pattern in tech_patterns.items():
+                if re.search(pattern, src):
+                    if tech not in technologies:
+                        technologies.append(tech)
+        
+        return technologies
+    
+    def _extract_social_media_links(self, soup: BeautifulSoup) -> List[Dict[str, str]]:
+        """提取社交媒体链接"""
+        social_links = []
+        
+        social_patterns = {
+            '微博': r'weibo\.com',
+            '微信': r'weixin\.qq\.com|wechat',
+            '抖音': r'douyin\.com|tiktok\.com',
+            'LinkedIn': r'linkedin\.com',
+            'Facebook': r'facebook\.com',
+            'Twitter': r'twitter\.com|x\.com',
+            'Instagram': r'instagram\.com',
+            'YouTube': r'youtube\.com'
+        }
+        
+        links = soup.find_all('a', href=True)
+        
+        for link in links:
+            href = link.get('href', '')
+            for platform, pattern in social_patterns.items():
+                if re.search(pattern, href, re.IGNORECASE):
+                    social_links.append({
+                        'platform': platform,
+                        'url': href,
+                        'text': link.get_text().strip()
+                    })
+        
+        return social_links
+    
+    def _extract_contact_info(self, soup: BeautifulSoup) -> Dict[str, Any]:
+        """增强的联系信息提取"""
+        contact_info = {}
+        
+        text_content = soup.get_text()
+        
+        # 邮箱
+        emails = re.findall(r'\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b', text_content)
+        if emails:
+            contact_info['emails'] = list(set(emails))
+        
+        # 电话
+        phone_patterns = [
+            r'(\+86\s?)?\d{3,4}[-\s]?\d{4}[-\s]?\d{4}',  # 中国电话
+            r'\+\d{1,3}[-\s]?\d{3,4}[-\s]?\d{3,4}[-\s]?\d{3,4}',  # 国际电话
+            r'400[-\s]?\d{3}[-\s]?\d{4}'  # 400电话
+        ]
+        
+        phones = []
+        for pattern in phone_patterns:
+            phones.extend(re.findall(pattern, text_content))
+        
+        if phones:
+            contact_info['phones'] = list(set(phones))
+        
+        # 地址
+        address_patterns = [
+            r'[\u4e00-\u9fa5]{2,}市[\u4e00-\u9fa5]{2,}区[\u4e00-\u9fa5\d\s]{10,50}',  # 中国地址
+            r'[\u4e00-\u9fa5]{2,}省[\u4e00-\u9fa5]{2,}市[\u4e00-\u9fa5\d\s]{5,30}'   # 省市地址
+        ]
+        
+        addresses = []
+        for pattern in address_patterns:
+            addresses.extend(re.findall(pattern, text_content))
+        
+        if addresses:
+            contact_info['addresses'] = list(set(addresses))
+        
+        return contact_info
+    
+    def _analyze_navigation(self, soup: BeautifulSoup) -> List[Dict[str, str]]:
+        """分析导航结构"""
+        navigation = []
+        
+        # 查找导航元素
+        nav_elements = soup.find_all(['nav', 'header', 'menu'])
+        nav_elements.extend(soup.find_all('ul', class_=lambda x: x and 'nav' in x.lower()))
+        
+        for nav in nav_elements:
+            links = nav.find_all('a', href=True)
+            for link in links:
+                text = link.get_text().strip()
+                href = link.get('href', '')
+                
+                if text and len(text) < 50:
+                    navigation.append({
+                        'text': text,
+                        'url': href,
+                        'type': 'navigation'
+                    })
+        
+        return navigation[:20]  # 限制数量
+    
     def _compile_company_intelligence(self, 
                                     company_name: str, 
                                     website: Optional[str], 
