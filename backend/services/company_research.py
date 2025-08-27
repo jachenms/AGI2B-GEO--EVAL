@@ -1183,7 +1183,7 @@ class EnhancedCompanyResearcher:
             
             for i, query in enumerate(queries):
                 payload = {
-                    "model": "llama-3.1-sonar-small-128k-online",
+                    "model": "llama-3.1-sonar-large-32k-online",
                     "messages": [{"role": "user", "content": query}],
                     "max_tokens": 1000,
                     "temperature": 0.2
