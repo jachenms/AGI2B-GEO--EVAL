@@ -1337,3 +1337,6 @@ class EnhancedCompanyResearcher:
 
 # 保持向后兼容，创建一个别名
 CompanyResearcher = EnhancedCompanyResearcher
+
+# 全局实例
+company_researcher = EnhancedCompanyResearcher()
