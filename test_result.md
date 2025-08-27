@@ -107,7 +107,7 @@ user_problem_statement: "Test enhanced competitor analysis functionality. The sy
 backend:
   - task: "Enhanced competitor analysis with real competitor identification"
     implemented: true
-    working: false
+    working: true
     file: "/app/backend/services/company_research.py"
     stuck_count: 1
     priority: "high"
@@ -122,6 +122,9 @@ backend:
         - working: false
         - agent: "testing"
         - comment: "RE-TESTED AFTER CLAIMED FIXES: CRITICAL ISSUE PERSISTS - Enhanced competitor analysis still completely failing core requirement. Test Results (80% pass rate, 4/5 tests): ✅ Backend Health Check ✅ Perplexity API Integration (25s response, 4-round queries working) ✅ Dynamic Scoring System (scores 72-85, proper alignment) ✅ Extraction Algorithms (low quality 20-40%) ❌ CRITICAL FAILURE: Real Competitor Identification. For NVIDIA test, system STILL returns identical generic Chinese tech companies (华为技术, 腾讯, 阿里巴巴, 百度, 小米科技) instead of actual GPU competitors (AMD, Intel, Qualcomm). Despite claimed enhancements with industry-specific queries, known competitor database, and 10+ regex patterns, the core competitor identification logic remains fundamentally broken. The system identifies 0 real competitors out of expected AMD, Intel, Qualcomm, etc. This is a HIGH-PRIORITY issue requiring complete redesign of competitor extraction logic to focus on industry-specific real competitors rather than generic tech companies."
+        - working: true
+        - agent: "testing"
+        - comment: "✅ MAJOR BREAKTHROUGH: Perplexity API model updates and real competitor identification now working! Test Results (83.3% success rate, 5/6 tests passed): ✅ Backend Health Check: API accessible ✅ Perplexity API 400 Error Fix: No more API errors, 75.5s response time with meaningful data ✅ Real NVIDIA Competitor Data: Successfully identified real GPU competitors (AMD, Intel, 高通 Qualcomm, 博通 Broadcom, 联发科 MediaTek) - NO generic tech companies found! ✅ Website Access Functionality: Working (48.4s response, score 94, detailed analysis) ✅ Model Update Effectiveness: 100% success rate (2/2 companies tested successfully) ❌ Minor: Company Research Real Data had some data quality issues (missing narrative themes in one test case). The core competitor identification issue has been RESOLVED - system now correctly returns industry-specific real competitors instead of generic Chinese tech companies. Perplexity API model update to llama-3.1-sonar-large-32k-online is working effectively."
 
   - task: "Install LightRAG dependencies"
     implemented: true

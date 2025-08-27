@@ -1173,7 +1173,7 @@
     }
   },
   "doc-360dc92e9ae4703dea088eb1d01b2348": {
-    "status": "processing",
+    "status": "processed",
     "chunks_count": 1,
     "chunks_list": [
       "chunk-360dc92e9ae4703dea088eb1d01b2348"
@@ -1181,15 +1181,16 @@
     "content_summary": "# 苹果 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 苹果\n- 所在地区: 全球\n- 行业分类: 科技互联网\n- 主要产品/服务: iPhone, iPad, Mac\n- 总体评分: 94分\n- 品牌原型: 科技创新领导者\n- 竞争地位: 领导者\n- 市场声量: 85%\n\n## 品牌情感分析\n整体情感倾向: 中性\n情感评分: 3.5\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技术创新, ...",
     "content_length": 871,
     "created_at": "2025-08-27T06:35:16.957975+00:00",
-    "updated_at": "2025-08-27T06:37:04.980328+00:00",
+    "updated_at": "2025-08-27T06:37:35.956491+00:00",
     "file_path": "unknown_source",
     "track_id": "insert_20250827_063516_6fe07ff1",
     "metadata": {
-      "processing_start_time": 1756276624
+      "processing_start_time": 1756276624,
+      "processing_end_time": 1756276655
     }
   },
   "doc-a810e289e6997abd39330558dde63d52": {
-    "status": "processing",
+    "status": "processed",
     "chunks_count": 1,
     "chunks_list": [
       "chunk-a810e289e6997abd39330558dde63d52"
@@ -1197,32 +1198,45 @@
     "content_summary": "# 苹果 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 苹果\n- 所在地区: 全球\n- 行业分类: 科技互联网\n- 主要产品/服务: iPhone, iPad, Mac\n- 总体评分: 94分\n- 品牌原型: 科技创新领导者\n- 竞争地位: 领导者\n- 市场声量: 85%\n\n## 品牌情感分析\n整体情感倾向: 中性\n情感评分: 3.4\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 3.5\n- 提及次数: 85\n- 内容质量: 0.9\n- 叙事主题: 科技创新, 用户体...",
     "content_length": 925,
     "created_at": "2025-08-27T06:35:30.790437+00:00",
-    "updated_at": "2025-08-27T06:37:04.981211+00:00",
+    "updated_at": "2025-08-27T06:37:41.448377+00:00",
     "file_path": "unknown_source",
     "track_id": "insert_20250827_063530_1cad409b",
     "metadata": {
-      "processing_start_time": 1756276624
+      "processing_start_time": 1756276624,
+      "processing_end_time": 1756276661
     }
   },
   "doc-eb8a1b608dce903d83ae602a165332b4": {
-    "status": "pending",
+    "status": "processing",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-eb8a1b608dce903d83ae602a165332b4"
+    ],
     "content_summary": "# 微软 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 微软\n- 所在地区: 全球\n- 行业分类: 科技互联网\n- 主要产品/服务: Windows, Office, Azure\n- 总体评分: 95分\n- 品牌原型: 科技创新领导者\n- 竞争地位: 领导者\n- 市场声量: 85%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.9\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.9\n- 叙事主题: 科技创新...",
     "content_length": 877,
     "created_at": "2025-08-27T06:35:47.725776+00:00",
-    "updated_at": "2025-08-27T06:35:47.725784+00:00",
+    "updated_at": "2025-08-27T06:37:36.185700+00:00",
     "file_path": "unknown_source",
     "track_id": "insert_20250827_063547_6d2c1a17",
-    "chunks_list": []
+    "metadata": {
+      "processing_start_time": 1756276656
+    }
   },
   "doc-6f9761a3b6780ef534adb8b577246b8a": {
-    "status": "pending",
+    "status": "processing",
+    "chunks_count": 1,
+    "chunks_list": [
+      "chunk-6f9761a3b6780ef534adb8b577246b8a"
+    ],
     "content_summary": "# 微软 品牌分析知识图谱\n\n## 基本信息\n- 公司名称: 微软\n- 所在地区: 全球\n- 行业分类: 科技互联网\n- 主要产品/服务: Windows, Office, Azure\n- 总体评分: 94分\n- 品牌原型: 科技创新领导者\n- 竞争地位: 领导者\n- 市场声量: 85%\n\n## 品牌情感分析\n整体情感倾向: 积极\n情感评分: 3.7\n\nAI引擎分析结果:\n\n### ChatGPT分析\n- 情感评分: 4.0\n- 提及次数: 85\n- 内容质量: 0.75\n- 叙事主题: AI技...",
     "content_length": 841,
     "created_at": "2025-08-27T06:36:11.255082+00:00",
-    "updated_at": "2025-08-27T06:36:11.255093+00:00",
+    "updated_at": "2025-08-27T06:37:41.673230+00:00",
     "file_path": "unknown_source",
     "track_id": "insert_20250827_063611_677b3e64",
-    "chunks_list": []
+    "metadata": {
+      "processing_start_time": 1756276661
+    }
   },
   "doc-e6440dfb2a7995719950767bf9c04d5f": {
     "status": "pending",
