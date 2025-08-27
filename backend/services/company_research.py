@@ -631,13 +631,51 @@ class EnhancedCompanyResearcher:
                 "Content-Type": "application/json"
             }
             
-            # 多轮查询，获取详细的竞争对手信息
-            queries = [
-                f"{company_name} 主要竞争对手 同行业公司 {industry}",
-                f"{company_name} 竞品分析 市场份额 行业排名",
-                f"{industry} 领先企业 top公司 市场格局",
-                f"{company_name} 对比 竞争优势 市场地位 同类产品"
-            ]
+            # 根据行业和公司特点定制查询策略
+            if "nvidia" in company_name.lower() or "英伟达" in company_name.lower():
+                # GPU/AI芯片行业的特定查询
+                queries = [
+                    f"{company_name} GPU market competitors AMD Intel Qualcomm",
+                    f"GPU芯片市场主要竞争对手 {company_name} AMD Intel 高通",
+                    f"AI芯片处理器行业竞争格局 {company_name} vs competitors",
+                    f"graphics card market share {company_name} main rivals"
+                ]
+            elif any(keyword in company_name.lower() for keyword in ['amd', '超威', '超微']):
+                queries = [
+                    f"{company_name} competitors NVIDIA Intel CPU GPU market",
+                    f"处理器GPU市场 {company_name} 竞争对手 英伟达 英特尔", 
+                    f"semiconductor competition {company_name} vs NVIDIA Intel",
+                    f"CPU GPU市场份额 {company_name} 主要对手"
+                ]
+            elif any(keyword in company_name.lower() for keyword in ['intel', '英特尔']):
+                queries = [
+                    f"{company_name} competitors AMD NVIDIA CPU GPU market",
+                    f"处理器市场 {company_name} 竞争对手 AMD 英伟达",
+                    f"semiconductor industry {company_name} vs AMD NVIDIA",
+                    f"CPU市场竞争 {company_name} 主要竞争对手"
+                ]
+            elif any(keyword in company_name.lower() for keyword in ['apple', '苹果']):
+                queries = [
+                    f"{company_name} smartphone competitors Samsung Xiaomi Huawei",
+                    f"手机市场 {company_name} 竞争对手 三星 小米 华为",
+                    f"smartphone market share {company_name} main competitors",
+                    f"移动设备市场竞争 {company_name} vs 安卓厂商"
+                ]
+            elif any(keyword in company_name.lower() for keyword in ['tesla', '特斯拉']):
+                queries = [
+                    f"{company_name} electric vehicle competitors BYD NIO Xpeng",
+                    f"电动汽车市场 {company_name} 竞争对手 比亚迪 蔚来 小鹏",
+                    f"EV market competition {company_name} vs traditional automakers",
+                    f"新能源汽车竞争格局 {company_name} 主要对手"
+                ]
+            else:
+                # 通用查询策略
+                queries = [
+                    f"{company_name} 主要竞争对手 {industry} 同行业公司",
+                    f"{company_name} competitors {industry} market leaders",
+                    f"{industry} 行业竞争格局 {company_name} 市场地位", 
+                    f"who are {company_name} main business competitors in {industry}"
+                ]
             
             competitive_data = {}
             
@@ -646,7 +684,7 @@ class EnhancedCompanyResearcher:
                     "model": "llama-3.1-sonar-small-128k-online",
                     "messages": [{"role": "user", "content": query}],
                     "max_tokens": 1200,
-                    "temperature": 0.1  # 降低温度以获得更准确的信息
+                    "temperature": 0.05  # 进一步降低温度获得更准确信息
                 }
                 
                 async with aiohttp.ClientSession() as session:
@@ -655,11 +693,11 @@ class EnhancedCompanyResearcher:
                             result = await response.json()
                             content = result['choices'][0]['message']['content']
                             competitive_data[f'competitive_query_{i}'] = content
-                            print(f"✅ 竞争分析查询 {i+1} 完成")
+                            print(f"✅ 竞争分析查询 {i+1} 完成: {query[:50]}...")
                         else:
                             print(f"❌ 竞争分析查询 {i+1} 失败: {response.status}")
                 
-                await asyncio.sleep(2)  # 避免API限制
+                await asyncio.sleep(1.5)  # 减少延迟提高效率
                 
             return competitive_data
             
