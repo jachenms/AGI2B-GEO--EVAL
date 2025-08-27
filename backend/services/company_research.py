@@ -876,49 +876,97 @@ class EnhancedCompanyResearcher:
         if not all_content.strip():
             return ["暂未找到明确的竞争对手信息"]
         
-        # 增强的竞争对手提取模式
+        print(f"🔍 开始从竞争分析内容中提取竞争对手...")
+        print(f"📄 分析内容长度: {len(all_content)} 字符")
+        
+        # 增强的竞争对手提取模式 - 支持中英文混合识别
         competitor_patterns = [
-            # 直接提及竞争对手的模式
+            # 直接提及竞争对手的模式 (中文)
             r'主要竞争对手[包括是：:\s]*([^。，\n]+)',
             r'竞品[包括有：:\s]*([^。，\n]+)', 
             r'同行业[的]?公司[包括有：:\s]*([^。，\n]+)',
             r'竞争者[包括：:\s]*([^。，\n]+)',
             
-            # 对比模式
-            r'与([A-Za-z\u4e00-\u9fa5]{2,15})[相比竞争]',
-            r'([A-Za-z\u4e00-\u9fa5]{2,15})等[同行业]?[公司企业]',
-            r'领先[的]?([A-Za-z\u4e00-\u9fa5]{2,15})[公司企业]',
+            # 英文竞争对手模式
+            r'competitors?[:\s]+([A-Z][A-Za-z\s,&]{2,50})',
+            r'main rivals?[:\s]+([A-Z][A-Za-z\s,&]{2,50})',
+            r'competes? with[:\s]+([A-Z][A-Za-z\s,&]{2,50})',
             
-            # 排名模式
-            r'排名[前]?\d+[的]?([A-Za-z\u4e00-\u9fa5]{2,15})',
-            r'TOP\s?\d+[中的]?([A-Za-z\u4e00-\u9fa5]{2,15})',
+            # 对比模式 (中英文)
+            r'与\s*([A-Za-z\u4e00-\u9fa5]{2,20})\s*[相比竞争对抗]',
+            r'vs\.?\s+([A-Z][A-Za-z\s&]{2,20})',
+            r'([A-Za-z\u4e00-\u9fa5]{2,20})\s*等[同行业]?[公司企业]',
+            r'leading\s+([A-Z][A-Za-z\s&]{2,20})\s+[companies|firms]',
             
-            # 市场份额模式
-            r'市场份额[：:]\s*([A-Za-z\u4e00-\u9fa5]{2,15})',
-            r'([A-Za-z\u4e00-\u9fa5]{2,15})[占据拥有]\d+%',
+            # 排名和市场份额模式
+            r'排名[前]?\d+[的]?\s*([A-Za-z\u4e00-\u9fa5]{2,20})',
+            r'TOP\s?\d+[中的]?\s*([A-Za-z\u4e00-\u9fa5]{2,20})',
+            r'market\s+leaders?\s+([A-Z][A-Za-z\s&]{2,20})',
+            r'([A-Za-z\u4e00-\u9fa5]{2,20})[占据拥有hold]\s*\d+%',
+            
+            # 特定行业模式
+            r'GPU\s+market.*?([A-Z][A-Za-z\s&]{2,20})',
+            r'semiconductor.*?([A-Z][A-Za-z\s&]{2,20})',
+            r'电动汽车.*?([A-Za-z\u4e00-\u9fa5]{2,20})',
         ]
         
-        print(f"🔍 开始从竞争分析内容中提取竞争对手...")
+        # 先尝试精确匹配知名公司名称
+        known_competitors = {
+            # GPU/芯片行业
+            'AMD', 'Intel', 'Qualcomm', 'Broadcom', 'MediaTek', 'Apple', 'Samsung',
+            # 中文名称
+            '超威', '超微', '英特尔', '高通', '博通', '联发科', '三星', '苹果',
+            # 汽车行业
+            'Tesla', 'BYD', 'NIO', 'Xpeng', 'Ford', 'Toyota', 'BMW', 'Mercedes',
+            '比亚迪', '蔚来', '小鹏', '理想', '特斯拉', '丰田', '宝马', '奔驰',
+            # 科技公司
+            'Microsoft', 'Google', 'Meta', 'Amazon', 'Netflix', 'Oracle',
+            '微软', '谷歌', '脸书', '亚马逊', '甲骨文', '阿里巴巴', '腾讯', '百度'
+        }
         
+        # 在内容中查找已知竞争对手
+        for competitor in known_competitors:
+            # 使用词边界确保精确匹配
+            pattern = r'\b' + re.escape(competitor) + r'\b'
+            if re.search(pattern, all_content, re.IGNORECASE):
+                if competitor not in competitors:
+                    competitors.append(competitor)
+                    print(f"  ✅ 发现知名竞争对手: {competitor}")
+        
+        # 如果已经找到足够的知名竞争对手，优先返回
+        if len(competitors) >= 3:
+            print(f"🎯 通过知名公司匹配找到 {len(competitors)} 个竞争对手")
+            return competitors[:5]
+        
+        # 使用模式匹配补充更多竞争对手
         for pattern in competitor_patterns:
-            matches = re.findall(pattern, all_content)
+            matches = re.findall(pattern, all_content, re.IGNORECASE)
             for match in matches:
                 # 处理匹配结果
                 competitor_text = match if isinstance(match, str) else match[0] if match else ""
+                competitor_text = competitor_text.strip()
                 
                 # 分割可能包含多个公司名的文本
-                potential_competitors = re.split(r'[、，,和与及]', competitor_text)
+                separators = r'[、，,和与及\s]+(?:and|&|以及)\s*|[、，,\s]+|(?:\s+and\s+)|(?:\s*&\s*)'
+                potential_competitors = re.split(separators, competitor_text)
                 
                 for competitor in potential_competitors:
                     competitor = competitor.strip()
                     
+                    # 清理常见的无关词汇
+                    competitor = re.sub(r'^(and|or|以及|等|such as|like|including)\s+', '', competitor, flags=re.IGNORECASE)
+                    competitor = re.sub(r'\s+(and|or|以及|等|such as|like)$', '', competitor, flags=re.IGNORECASE)
+                    
                     # 过滤条件
-                    if (len(competitor) >= 2 and len(competitor) <= 20 and
-                        not any(skip_word in competitor for skip_word in [
-                            '等', '其他', '包括', '主要', '领先', '知名', '著名', 
-                            '大型', '中型', '小型', '国内', '国外', '海外'
+                    if (len(competitor) >= 2 and len(competitor) <= 25 and
+                        not any(skip_word in competitor.lower() for skip_word in [
+                            '等', '其他', '包括', '主要', '领先', '知名', '著名', 'leading', 'major',
+                            '大型', '中型', '小型', '国内', '国外', '海外', 'domestic', 'foreign',
+                            'companies', 'firms', 'enterprises', 'corporation', 'inc', 'ltd',
+                            '公司', '企业', '集团', '科技', '技术', '有限', '股份'
                         ]) and
                         not competitor.isdigit() and
+                        not re.match(r'^[%\d\s.]+$', competitor) and  # 避免纯数字/百分比
                         competitor not in competitors):
                         
                         competitors.append(competitor)
@@ -926,14 +974,21 @@ class EnhancedCompanyResearcher:
         
         # 如果通过模式匹配找不到竞争对手，尝试NLP方式提取
         if len(competitors) < 2:
-            competitors.extend(self._extract_competitors_nlp(all_content))
+            nlp_competitors = self._extract_competitors_nlp(all_content)
+            competitors.extend(nlp_competitors)
         
         # 去重并限制数量
-        unique_competitors = list(dict.fromkeys(competitors))  # 保持顺序的去重
+        unique_competitors = []
+        seen = set()
+        for comp in competitors:
+            comp_lower = comp.lower().strip()
+            if comp_lower not in seen and len(comp_lower) >= 2:
+                unique_competitors.append(comp)
+                seen.add(comp_lower)
         
         if not unique_competitors:
-            print("❌ 未找到具体的竞争对手，返回通用信息")
-            return ["暂未找到明确的竞争对手信息"]
+            print("❌ 未找到具体的竞争对手，返回行业分析信息")
+            return ["行业竞争格局复杂，具体竞争对手信息需进一步调研"]
         
         print(f"🎯 最终识别出 {len(unique_competitors[:5])} 个竞争对手: {unique_competitors[:5]}")
         return unique_competitors[:5]
