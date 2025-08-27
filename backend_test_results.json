@@ -1,8 +1,8 @@
 {
-  "total_tests": 7,
-  "passed_tests": 5,
+  "total_tests": 5,
+  "passed_tests": 3,
   "failed_tests": 2,
-  "success_rate": 71.42857142857143,
+  "success_rate": 60.0,
   "all_tests_passed": false,
   "test_results": [
     {
@@ -12,115 +12,157 @@
       "details": {
         "status_code": 200,
         "response": {
-          "message": "品牌AI分析工具 API 服务正常运行"
+          "message": "AGI2B 品牌AI分析专家 API 服务正常运行"
         }
       },
-      "timestamp": "2025-08-26T05:33:03.385750"
+      "timestamp": "2025-08-27T05:00:05.850539"
     },
     {
-      "test": "Brand Analysis with Knowledge Graph",
+      "test": "NVIDIA Enhanced Competitor Analysis",
       "success": false,
-      "message": "Brand analysis test failed: HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=60)",
+      "message": "❌ Competitor analysis issues: No real competitors identified",
       "details": {
-        "error": "HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=60)"
-      },
-      "timestamp": "2025-08-26T05:34:03.486135"
-    },
-    {
-      "test": "Knowledge Graph Query 1 (hybrid)",
-      "success": true,
-      "message": "Query executed successfully in hybrid mode",
-      "details": {
-        "query": "苹果公司的品牌特征和竞争优势是什么？",
-        "mode": "hybrid",
-        "result_length": 70,
-        "insights_count": 1,
-        "entities_count": 0,
-        "relationships_count": 0
-      },
-      "timestamp": "2025-08-26T05:34:06.313301"
-    },
-    {
-      "test": "Knowledge Graph Query 2 (global)",
-      "success": true,
-      "message": "Query executed successfully in global mode",
-      "details": {
-        "query": "分析苹果公司在消费电子行业的市场地位",
-        "mode": "global",
-        "result_length": 753,
-        "insights_count": 3,
-        "entities_count": 6,
-        "relationships_count": 2
-      },
-      "timestamp": "2025-08-26T05:34:17.814052"
-    },
-    {
-      "test": "Knowledge Graph Query 3 (local)",
-      "success": true,
-      "message": "Query executed successfully in local mode",
-      "details": {
-        "query": "苹果公司的产品创新能力如何？",
-        "mode": "local",
-        "result_length": 556,
-        "insights_count": 1,
-        "entities_count": 5,
-        "relationships_count": 1
-      },
-      "timestamp": "2025-08-26T05:34:26.014821"
-    },
-    {
-      "test": "Knowledge Graph Insights",
-      "success": false,
-      "message": "No analysis_id available for insights test",
-      "details": {},
-      "timestamp": "2025-08-26T05:34:26.017010"
-    },
-    {
-      "test": "Knowledge Graph Statistics",
-      "success": true,
-      "message": "Knowledge graph statistics retrieved successfully",
-      "details": {
-        "total_entities": "正在统计中",
-        "total_relationships": "正在统计中",
-        "knowledge_coverage": "正在分析中",
-        "last_updated": "2025-08-26T05:34:26.087187"
-      },
-      "timestamp": "2025-08-26T05:34:26.089916"
-    },
-    {
-      "test": "Chinese Language Support",
-      "success": true,
-      "message": "Chinese language query processed successfully",
-      "details": {
-        "query": "请分析中国科技公司的发展趋势和市场机会",
-        "response_has_chinese": true,
-        "response_length": 72
-      },
-      "timestamp": "2025-08-26T05:34:30.585706"
-    },
-    {
-      "test": "Error Handling",
-      "success": true,
-      "message": "Invalid query handled with fallback response",
-      "details": {
-        "response": {
-          "success": true,
-          "message": "知识图谱查询成功",
-          "data": {
-            "query": "",
-            "mode": "invalid_mode",
-            "result": "知识图谱查询暂时不可用。错误: Unknown mode invalid_mode",
-            "insights": [
-              "系统正在学习中，请稍后再试"
-            ],
-            "entities": [],
-            "relationships": [],
-            "createdAt": "2025-08-26T05:34:30.641612"
+        "analysis_id": "analysis_20250827_050123",
+        "company_name": "英伟达",
+        "overall_score": 85,
+        "competitors_found": 5,
+        "competitor_details": [
+          {
+            "name": "华为技术",
+            "score": 85,
+            "position": "领导者"
+          },
+          {
+            "name": "腾讯",
+            "score": 82,
+            "position": "领导者"
+          },
+          {
+            "name": "阿里巴巴",
+            "score": 80,
+            "position": "领导者"
+          },
+          {
+            "name": "百度",
+            "score": 76,
+            "position": "挑战者"
+          },
+          {
+            "name": "小米科技",
+            "score": 72,
+            "position": "挑战者"
           }
+        ],
+        "validation_details": {
+          "total_competitors": 5,
+          "real_competitors_found": [],
+          "generic_names_found": [],
+          "competitor_scores": [
+            85,
+            82,
+            80,
+            76,
+            72
+          ],
+          "market_positions": [
+            "领导者",
+            "领导者",
+            "领导者",
+            "挑战者",
+            "挑战者"
+          ],
+          "score_range_valid": true,
+          "has_real_competitors": false,
+          "no_generic_names": true
         }
       },
-      "timestamp": "2025-08-26T05:34:30.644374"
+      "timestamp": "2025-08-27T05:02:03.619251"
+    },
+    {
+      "test": "Competitor Extraction Algorithms Test",
+      "success": false,
+      "message": "Extraction algorithms test failed: HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=120)",
+      "details": {
+        "error": "HTTPSConnectionPool(host='smartbrand-ai-1.preview.emergentagent.com', port=443): Read timed out. (read timeout=120)"
+      },
+      "timestamp": "2025-08-27T05:04:03.790347"
+    },
+    {
+      "test": "Perplexity API Deep Search Integration",
+      "success": true,
+      "message": "Deep search integration successful",
+      "details": {
+        "response_time_seconds": 50.587543,
+        "competitors_found": 5,
+        "deep_search_indicators": {
+          "response_time_adequate": true,
+          "sufficient_competitors": true,
+          "detailed_scoring": true,
+          "varied_positions": true,
+          "no_generic_names": true
+        },
+        "competitor_details": [
+          {
+            "name": "华为技术",
+            "score": 85,
+            "position": "领导者"
+          },
+          {
+            "name": "腾讯",
+            "score": 82,
+            "position": "领导者"
+          },
+          {
+            "name": "阿里巴巴",
+            "score": 80,
+            "position": "领导者"
+          },
+          {
+            "name": "百度",
+            "score": 76,
+            "position": "挑战者"
+          },
+          {
+            "name": "小米科技",
+            "score": 72,
+            "position": "挑战者"
+          }
+        ]
+      },
+      "timestamp": "2025-08-27T05:04:54.378217"
+    },
+    {
+      "test": "Dynamic Scoring System Test",
+      "success": true,
+      "message": "✅ Dynamic scoring system working correctly with scores ranging from 72 to 85",
+      "details": {
+        "total_competitors": 5,
+        "score_range": {
+          "min": 72,
+          "max": 85
+        },
+        "score_distribution": [
+          85,
+          82,
+          80,
+          76,
+          72
+        ],
+        "position_distribution": [
+          "领导者",
+          "领导者",
+          "领导者",
+          "挑战者",
+          "挑战者"
+        ],
+        "valid_score_range": true,
+        "reasonable_variation": true,
+        "position_alignment": true,
+        "unique_scores": true,
+        "position_alignment_issues": 0
+      },
+      "timestamp": "2025-08-27T05:05:18.443667"
     }
   ],
-  "timestamp": "2025-08-26T05:34:30.646932"
+  "timestamp": "2025-08-27T05:05:18.445108"
 }

@@ -522,10 +522,10 @@ Together, these companies highlight the diverse landscape of cloud services and 
 <node id="上海">
   <data key="d0">上海</data>
   <data key="d1">geo</data>
-  <data key="d2">上海is the location of汉得信息's headquarters and is recognized as a major city in China.</data>
-  <data key="d3">chunk-bf60aaefedcac36f5bc64d56a3c43a83</data>
+  <data key="d2">上海is the location of汉得信息's headquarters and is recognized as a major city in China.&lt;SEP&gt;上海是特斯拉的公司所在地。</data>
+  <data key="d3">chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756189895</data>
+  <data key="d5">1756271126</data>
 </node>
 <node id="零售电商">
   <data key="d0">零售电商</data>
@@ -1172,10 +1172,10 @@ Throughout the various descriptions, it is emphasized that 微软 is categorized
 <node id="比亚迪">
   <data key="d0">比亚迪</data>
   <data key="d1">organization</data>
-  <data key="d2">比亚迪is a competitor with a score of 69, categorized as a challenger in the marketplace against监控杆.</data>
-  <data key="d3">chunk-107a87277a8a2431bf158ebd2eab80ed</data>
+  <data key="d2">比亚迪is a competitor with a score of 69, categorized as a challenger in the marketplace against监控杆.&lt;SEP&gt;比亚迪是一家汽车公司, 在行业中被评为领导者，其评分为82。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638&lt;SEP&gt;chunk-107a87277a8a2431bf158ebd2eab80ed</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756223447</data>
+  <data key="d5">1756271126</data>
 </node>
 <node id="工业技术专家">
   <data key="d0">工业技术专家</data>
@@ -1260,10 +1260,10 @@ Throughout the various descriptions, it is emphasized that 微软 is categorized
 <node id="汽车">
   <data key="d0">汽车</data>
   <data key="d1">category</data>
-  <data key="d2">汽车refers to the industry classification in which力捷丰电子科技operates, indicating a focus on automotive technologies.</data>
-  <data key="d3">chunk-e21ac0649d7af87112287998bfc2b659</data>
+  <data key="d2">汽车refers to the industry classification in which力捷丰电子科技operates, indicating a focus on automotive technologies.&lt;SEP&gt;汽车是特斯拉所在行业的主要分类，涉及电动汽车及其相关技术。</data>
+  <data key="d3">chunk-e21ac0649d7af87112287998bfc2b659&lt;SEP&gt;chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756261429</data>
+  <data key="d5">1756271126</data>
 </node>
 <node id="365 CRM云服务">
   <data key="d0">365 CRM云服务</data>
@@ -1312,6 +1312,86 @@ Throughout the various descriptions, it is emphasized that 微软 is categorized
   <data key="d3">chunk-e2329f24b6ab4d620847c2a0a8444a2c</data>
   <data key="d4">unknown_source</data>
   <data key="d5">1756270910</data>
+</node>
+<node id="特斯拉">
+  <data key="d0">特斯拉</data>
+  <data key="d1">organization</data>
+  <data key="d2">特斯拉是一家位于上海的汽车公司，主要生产电动汽车和自动驾驶技术，且在行业中处于领导地位。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
+</node>
+<node id="电动汽车">
+  <data key="d0">电动汽车</data>
+  <data key="d1">category</data>
+  <data key="d2">电动汽车是特斯拉的主要产品之一，属于其市场领导地位的核心业务。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
+</node>
+<node id="自动驾驶">
+  <data key="d0">自动驾驶</data>
+  <data key="d1">category</data>
+  <data key="d2">自动驾驶技术是特斯拉的另一项主要产品，体现了其在汽车科技领域的创新。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
+</node>
+<node id="吉利汽车">
+  <data key="d0">吉利汽车</data>
+  <data key="d1">organization</data>
+  <data key="d2">吉利汽车是一家汽车公司，其市场地位为挑战者，评分为78。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
+</node>
+<node id="长城汽车">
+  <data key="d0">长城汽车</data>
+  <data key="d1">organization</data>
+  <data key="d2">长城汽车是一家汽车公司，其市场地位为挑战者，评分为75。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
+</node>
+<node id="奇瑞汽车">
+  <data key="d0">奇瑞汽车</data>
+  <data key="d1">organization</data>
+  <data key="d2">奇瑞汽车是一家汽车公司，其市场地位为跟随者，评分为70。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
+</node>
+<node id="蔚来汽车">
+  <data key="d0">蔚来汽车</data>
+  <data key="d1">organization</data>
+  <data key="d2">蔚来汽车是一家汽车公司，其市场地位为创新者，评分为68。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
+</node>
+<node id="智能制造">
+  <data key="d0">智能制造</data>
+  <data key="d1">category</data>
+  <data key="d2">智能制造是特斯拉品牌叙事主题之一，涉及现代制造技术与自动化。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
+</node>
+<node id="新能源">
+  <data key="d0">新能源</data>
+  <data key="d1">category</data>
+  <data key="d2">新能源是特斯拉的另一个品牌叙事主题，强调其在可再生能源与电动汽车领域的贡献。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
+</node>
+<node id="汽车技术创新">
+  <data key="d0">汽车技术创新</data>
+  <data key="d1">category</data>
+  <data key="d2">汽车技术创新是特斯拉的品牌叙事之一，表明其在汽车行业的领先技术开发。</data>
+  <data key="d3">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d4">unknown_source</data>
+  <data key="d5">1756271126</data>
 </node>
 <edge source="苹果公司" target="美国加利福尼亚州">
   <data key="d6">8.0</data>
@@ -3611,6 +3691,14 @@ Throughout the various descriptions, it is emphasized that 微软 is categorized
   <data key="d10">unknown_source</data>
   <data key="d11">1756189900</data>
 </edge>
+<edge source="上海" target="特斯拉">
+  <data key="d6">9.0</data>
+  <data key="d7">特斯拉的总部位于上海，表明它与这个地理位置的密切联系。</data>
+  <data key="d8">公司地点</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271127</data>
+</edge>
 <edge source="市场表现" target="品牌影响力">
   <data key="d6">8.0</data>
   <data key="d7">The brand influence of英伟达is tied to its market performance, indicating a correlation between recognition and success.</data>
@@ -4299,6 +4387,14 @@ Throughout the various descriptions, it is emphasized that 微软 is categorized
   <data key="d10">unknown_source</data>
   <data key="d11">1756223454</data>
 </edge>
+<edge source="比亚迪" target="特斯拉">
+  <data key="d6">7.0</data>
+  <data key="d7">特斯拉与比亚迪在电动车市场上是竞争对手，且比亚迪评分较高。</data>
+  <data key="d8">竞争关系</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271150</data>
+</edge>
 <edge source="力捷丰电子科技" target="苏州">
   <data key="d6">9.0</data>
   <data key="d7">力捷丰电子科技is located in the city of苏州, linking the organization to this geographic location.</data>
@@ -4330,5 +4426,85 @@ Throughout the various descriptions, it is emphasized that 微软 is categorized
   <data key="d9">chunk-e21ac0649d7af87112287998bfc2b659</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756261434</data>
+</edge>
+<edge source="汽车" target="特斯拉">
+  <data key="d6">9.0</data>
+  <data key="d7">特斯拉是汽车行业的领导者，主要生产电动汽车。</data>
+  <data key="d8">行业分类</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271152</data>
+</edge>
+<edge source="特斯拉" target="电动汽车">
+  <data key="d6">8.0</data>
+  <data key="d7">电动汽车是特斯拉的核心产品之一，彰显了其在汽车行业的技术优势。</data>
+  <data key="d8">核心产品</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271148</data>
+</edge>
+<edge source="特斯拉" target="自动驾驶">
+  <data key="d6">8.0</data>
+  <data key="d7">自动驾驶技术是特斯拉另一个主要产品，显示出其在汽车科技的创新能力。</data>
+  <data key="d8">技术创新</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271150</data>
+</edge>
+<edge source="特斯拉" target="吉利汽车">
+  <data key="d6">6.0</data>
+  <data key="d7">吉利汽车作为挑战者，与特斯拉在市场上存在竞争关系。</data>
+  <data key="d8">竞争关系</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271151</data>
+</edge>
+<edge source="特斯拉" target="长城汽车">
+  <data key="d6">6.0</data>
+  <data key="d7">长城汽车的挑战者地位与特斯拉的领导者地位形成了竞争动态。</data>
+  <data key="d8">竞争关系</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271151</data>
+</edge>
+<edge source="特斯拉" target="奇瑞汽车">
+  <data key="d6">5.0</data>
+  <data key="d7">奇瑞汽车属于市场跟随者，与特斯拉的领导地位形成对比。</data>
+  <data key="d8">竞争关系</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271151</data>
+</edge>
+<edge source="特斯拉" target="蔚来汽车">
+  <data key="d6">6.0</data>
+  <data key="d7">蔚来汽车作为创新者，与特斯拉在技术上形成竞争关系。</data>
+  <data key="d8">竞争关系</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271151</data>
+</edge>
+<edge source="特斯拉" target="智能制造">
+  <data key="d6">8.0</data>
+  <data key="d7">特斯拉强调在智能制造领域的投入，体现其制造过程的现代化。</data>
+  <data key="d8">制造技术</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271152</data>
+</edge>
+<edge source="特斯拉" target="新能源">
+  <data key="d6">8.0</data>
+  <data key="d7">特斯拉致力于在新能源领域的转型，反映其可持续发展的目标。</data>
+  <data key="d8">可持续发展</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271152</data>
+</edge>
+<edge source="特斯拉" target="汽车技术创新">
+  <data key="d6">9.0</data>
+  <data key="d7">特斯拉在汽车技术创新方面的努力使其成为行业的技术领导者。</data>
+  <data key="d8">技术领导</data>
+  <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271152</data>
 </edge>
 </graph></graphml>
