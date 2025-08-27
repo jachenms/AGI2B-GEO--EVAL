@@ -449,8 +449,8 @@ class AIBrandAnalyzer:
         # 生成个性化改进建议
         improvements = self._generate_personalized_improvements(overall_score, request, company_intel)
         
-        # 生成竞争对手数据
-        competitors = self._generate_competitors(request.industry, overall_score)
+        # 生成竞争对手数据 - 使用真实的公司情报数据
+        competitors = self._generate_competitors(request.industry, overall_score, company_intel)
         
         return BrandAnalysisResult(
             id=f"analysis_{datetime.now().strftime('%Y%m%d_%H%M%S')}",
