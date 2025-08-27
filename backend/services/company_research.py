@@ -592,15 +592,123 @@ class EnhancedCompanyResearcher:
                         'type': 'navigation'
                     })
         
-        return navigation[:20]  # 限制数量
+    async def _search_leadership_info(self, company_name: str) -> Dict[str, Any]:
+        """搜索领导团队信息"""
+        try:
+            url = "https://api.perplexity.ai/chat/completions"
+            headers = {
+                "Authorization": f"Bearer {self.perplexity_api_key}",
+                "Content-Type": "application/json"
+            }
+            
+            query = f"{company_name} 创始人 CEO 领导团队 高管 管理层"
+            
+            payload = {
+                "model": "llama-3.1-sonar-small-128k-online",
+                "messages": [{"role": "user", "content": query}],
+                "max_tokens": 800,
+                "temperature": 0.2
+            }
+            
+            async with aiohttp.ClientSession() as session:
+                async with session.post(url, json=payload, headers=headers, timeout=30) as response:
+                    if response.status == 200:
+                        result = await response.json()
+                        content = result['choices'][0]['message']['content']
+                        return {'leadership_info': content}
+                        
+        except Exception as e:
+            print(f"领导信息搜索失败: {str(e)}")
+            
+        return {}
     
-    def _compile_company_intelligence(self, 
-                                    company_name: str, 
-                                    website: Optional[str], 
-                                    website_info: Dict[str, Any], 
-                                    search_info: Dict[str, Any],
-                                    industry: str,
-                                    location: str) -> CompanyIntelligence:
+    async def _analyze_competitive_landscape(self, company_name: str, industry: str) -> Dict[str, Any]:
+        """分析竞争格局"""
+        try:
+            url = "https://api.perplexity.ai/chat/completions"
+            headers = {
+                "Authorization": f"Bearer {self.perplexity_api_key}",
+                "Content-Type": "application/json"
+            }
+            
+            query = f"{company_name} 竞争对手 {industry} 市场格局 行业地位 竞争优势"
+            
+            payload = {
+                "model": "llama-3.1-sonar-small-128k-online",
+                "messages": [{"role": "user", "content": query}],
+                "max_tokens": 1000,
+                "temperature": 0.2
+            }
+            
+            async with aiohttp.ClientSession() as session:
+                async with session.post(url, json=payload, headers=headers, timeout=30) as response:
+                    if response.status == 200:
+                        result = await response.json()
+                        content = result['choices'][0]['message']['content']
+                        return {'competitive_analysis': content}
+                        
+        except Exception as e:
+            print(f"竞争分析失败: {str(e)}")
+            
+        return {}
+    
+    async def _compile_enhanced_intelligence(self, 
+                                          company_name: str, 
+                                          website: Optional[str], 
+                                          website_info: Dict[str, Any], 
+                                          search_info: Dict[str, Any],
+                                          financial_info: Dict[str, Any],
+                                          news_info: Dict[str, Any], 
+                                          digital_presence: Dict[str, Any],
+                                          leadership_info: Dict[str, Any],
+                                          competitive_info: Dict[str, Any],
+                                          industry: str,
+                                          location: str) -> CompanyIntelligence:
+        """编译增强的公司情报"""
+        
+        # 提取和处理各种信息
+        company_description = self._extract_description(search_info, website_info)
+        key_products = self._extract_products(search_info, website_info) 
+        market_position = self._extract_market_position(search_info, competitive_info)
+        recent_news = self._extract_recent_news(news_info)
+        competitive_landscape = self._extract_competitors(competitive_info)
+        financial_highlights = self._extract_financial_data(financial_info)
+        brand_messaging = self._extract_brand_messaging(website_info, search_info)
+        leadership_team = self._extract_leadership_team(leadership_info)
+        
+        # 计算数字化评分
+        digital_presence_score = self._calculate_digital_presence_score(digital_presence, website_info)
+        online_reputation_score = self._calculate_reputation_score(news_info, search_info)
+        
+        return CompanyIntelligence(
+            company_name=company_name,
+            official_website=website,
+            company_description=company_description,
+            key_products=key_products,
+            market_position=market_position,
+            recent_news=recent_news,
+            social_media_presence=self._extract_social_media(website_info),
+            competitive_landscape=competitive_landscape,
+            financial_highlights=financial_highlights,
+            technology_stack=self._extract_technology(website_info, search_info),
+            brand_messaging=brand_messaging,
+            target_audience=self._extract_target_audience(search_info, industry),
+            geographic_presence=[location] + self._extract_geographic_presence(search_info),
+            # 新增字段
+            company_size=self._extract_company_size(search_info, financial_info),
+            founding_year=self._extract_founding_year(search_info),
+            leadership_team=leadership_team,
+            investor_info=self._extract_investor_info(financial_info),
+            business_model=self._extract_business_model(search_info, website_info),
+            key_partnerships=self._extract_partnerships(search_info, news_info),
+            sustainability_initiatives=self._extract_sustainability_info(search_info, website_info),
+            digital_presence_score=digital_presence_score,
+            online_reputation_score=online_reputation_score,
+            website_quality_metrics=website_info.get('content_analysis', {}),
+            seo_performance=website_info.get('seo_elements', {}),
+            content_strategy_analysis=self._analyze_content_strategy(website_info, digital_presence),
+            brand_voice_analysis=self._analyze_brand_voice(website_info, news_info)
+        )
         """整合公司情报"""
         
         # 从搜索信息中提取结构化数据
