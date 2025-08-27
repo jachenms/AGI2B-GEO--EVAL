@@ -623,7 +623,7 @@ class EnhancedCompanyResearcher:
         return {}
     
     async def _analyze_competitive_landscape(self, company_name: str, industry: str) -> Dict[str, Any]:
-        """分析竞争格局"""
+        """深度分析竞争格局和识别真实竞争对手"""
         try:
             url = "https://api.perplexity.ai/chat/completions"
             headers = {
@@ -631,26 +631,41 @@ class EnhancedCompanyResearcher:
                 "Content-Type": "application/json"
             }
             
-            query = f"{company_name} 竞争对手 {industry} 市场格局 行业地位 竞争优势"
+            # 多轮查询，获取详细的竞争对手信息
+            queries = [
+                f"{company_name} 主要竞争对手 同行业公司 {industry}",
+                f"{company_name} 竞品分析 市场份额 行业排名",
+                f"{industry} 领先企业 top公司 市场格局",
+                f"{company_name} 对比 竞争优势 市场地位 同类产品"
+            ]
             
-            payload = {
-                "model": "llama-3.1-sonar-small-128k-online",
-                "messages": [{"role": "user", "content": query}],
-                "max_tokens": 1000,
-                "temperature": 0.2
-            }
+            competitive_data = {}
             
-            async with aiohttp.ClientSession() as session:
-                async with session.post(url, json=payload, headers=headers, timeout=30) as response:
-                    if response.status == 200:
-                        result = await response.json()
-                        content = result['choices'][0]['message']['content']
-                        return {'competitive_analysis': content}
-                        
+            for i, query in enumerate(queries):
+                payload = {
+                    "model": "llama-3.1-sonar-small-128k-online",
+                    "messages": [{"role": "user", "content": query}],
+                    "max_tokens": 1200,
+                    "temperature": 0.1  # 降低温度以获得更准确的信息
+                }
+                
+                async with aiohttp.ClientSession() as session:
+                    async with session.post(url, json=payload, headers=headers, timeout=30) as response:
+                        if response.status == 200:
+                            result = await response.json()
+                            content = result['choices'][0]['message']['content']
+                            competitive_data[f'competitive_query_{i}'] = content
+                            print(f"✅ 竞争分析查询 {i+1} 完成")
+                        else:
+                            print(f"❌ 竞争分析查询 {i+1} 失败: {response.status}")
+                
+                await asyncio.sleep(2)  # 避免API限制
+                
+            return competitive_data
+            
         except Exception as e:
             print(f"竞争分析失败: {str(e)}")
-            
-        return {}
+            return {}
     
     async def _compile_enhanced_intelligence(self, 
                                           company_name: str, 
