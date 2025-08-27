@@ -102,7 +102,7 @@
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
 
-user_problem_statement: "Integrate LightRAG knowledge graph functionality into the existing brand analysis system. The LightRAG project has been cloned but the functionality is not yet visible or implemented. Need to properly install dependencies and integrate knowledge graph capabilities into the brand analysis workflow."
+user_problem_statement: "Test enhanced competitor analysis functionality. The system has been upgraded with deep competitor search using 4-round Perplexity API queries, enhanced extraction algorithms with 10+ regex patterns, smart filtering system, NLP backup extraction, and dynamic scoring system. Need to verify the system identifies real competitors like AMD, Intel for NVIDIA instead of generic names."
 
 backend:
   - task: "Install LightRAG dependencies"

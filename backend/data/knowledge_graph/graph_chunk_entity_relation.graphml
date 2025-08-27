@@ -3139,6 +3139,14 @@ While it is classified as a professional services provider, the company's overal
   <data key="d10">unknown_source</data>
   <data key="d11">1756271206</data>
 </edge>
+<edge source="腾讯" target="字节跳动">
+  <data key="d6">9.0</data>
+  <data key="d7">腾讯is a competitive entity to字节跳动, impacting its strategic positioning within the technology industry.</data>
+  <data key="d8">competition,strategic positioning</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271210</data>
+</edge>
 <edge source="阿里巴巴" target="凯英信业">
   <data key="d6">9.0</data>
   <data key="d7">凯英信业is positioned against阿里巴巴in the competitive landscape of technology.</data>
@@ -3226,6 +3234,14 @@ While it is classified as a professional services provider, the company's overal
   <data key="d9">chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756271207</data>
+</edge>
+<edge source="阿里巴巴" target="字节跳动">
+  <data key="d6">8.0</data>
+  <data key="d7">阿里巴巴competes with字节跳动in the technology market, influencing its competitive landscape.</data>
+  <data key="d8">competition,market landscape</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271210</data>
 </edge>
 <edge source="百度" target="北京">
   <data key="d6">9.0</data>
@@ -3362,6 +3378,14 @@ While it is classified as a professional services provider, the company's overal
   <data key="d9">chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756271209</data>
+</edge>
+<edge source="百度" target="字节跳动">
+  <data key="d6">7.0</data>
+  <data key="d7">百度is marked as a challenger to字节跳动in the content technology sector, affecting overall market dynamics.</data>
+  <data key="d8">competition,market dynamics</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271210</data>
 </edge>
 <edge source="技术创新" target="叙事主题">
   <data key="d6">9.0</data>
@@ -3739,6 +3763,14 @@ While it is classified as a professional services provider, the company's overal
   <data key="d10">unknown_source</data>
   <data key="d11">1756261435</data>
 </edge>
+<edge source="情感评分" target="字节跳动">
+  <data key="d6">8.0</data>
+  <data key="d7">The情感评分provides a quantifiable measure of the sentiment surrounding字节跳动based on analysis results.</data>
+  <data key="d8">analysis,sentiment measurement</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271211</data>
+</edge>
 <edge source="云服务" target="微软">
   <data key="d6">50.0</data>
   <data key="d7">Microsoft's cloud services are one of its core products, significantly influencing the company's market competitiveness and emphasizing its leadership position in the field of cloud computing. As a major part of Microsoft's business, these services provide enterprises with flexible solutions that support modern operational models. This underscores Microsoft's active involvement and competitiveness in the realm of digital solutions.&lt;SEP&gt;云服务是微软的主要产品之一，体现了其在科技领域的业务重点.&lt;SEP&gt;微软offers cloud services as part of its product portfolio, highlighting its focus area in technology.</data>
@@ -3930,6 +3962,14 @@ While it is classified as a professional services provider, the company's overal
   <data key="d9">chunk-1a79be4c30c174dd7ee376a6734ae4ea</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756204578</data>
+</edge>
+<edge source="竞争对手分析" target="字节跳动">
+  <data key="d6">8.0</data>
+  <data key="d7">字节跳动is analyzed within the context of竞争对手分析, where its market position and competitors are discussed.</data>
+  <data key="d8">competition,market analysis</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271211</data>
 </edge>
 <edge source="总体评分" target="力捷丰电子科技">
   <data key="d6">7.0</data>
@@ -4146,6 +4186,14 @@ While it is classified as a professional services provider, the company's overal
   <data key="d9">chunk-43d7a7005f864f88bab9cace8ae9b8c7</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756192860</data>
+</edge>
+<edge source="叙事主题" target="字节跳动">
+  <data key="d6">9.0</data>
+  <data key="d7">叙事主题highlights the key themes that define字节跳动's brand narrative and strategic focus.</data>
+  <data key="d8">brand narrative,thematic focus</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271212</data>
 </edge>
 <edge source="其他" target="英伟达">
   <data key="d6">7.0</data>
@@ -4371,6 +4419,14 @@ While it is classified as a professional services provider, the company's overal
   <data key="d10">unknown_source</data>
   <data key="d11">1756192859</data>
 </edge>
+<edge source="内容质量" target="字节跳动">
+  <data key="d6">8.0</data>
+  <data key="d7">内容质量is used to assess the effectiveness and reception of字节跳动's content offerings.</data>
+  <data key="d8">content effectiveness,quality assessment</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271212</data>
+</edge>
 <edge source="测试公司" target="提及次数">
   <data key="d6">7.0</data>
   <data key="d7">提及次数表明测试公司在分析中的可见性和相关性，反映其在市场中的关注度。</data>
@@ -4386,6 +4442,14 @@ While it is classified as a professional services provider, the company's overal
   <data key="d9">chunk-43d7a7005f864f88bab9cace8ae9b8c7</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756192860</data>
+</edge>
+<edge source="提及次数" target="字节跳动">
+  <data key="d6">7.0</data>
+  <data key="d7">The提及次数helps gauge the visibility of字节跳动in discussions, reflecting its market presence.</data>
+  <data key="d8">market presence,visibility</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271211</data>
 </edge>
 <edge source="情感分析" target="浪潮通信">
   <data key="d6">8.0</data>
@@ -4562,6 +4626,22 @@ While it is classified as a professional services provider, the company's overal
   <data key="d9">chunk-cf31b67a0d60705b74a76e4302faa638</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756271152</data>
+</edge>
+<edge source="华为技术" target="字节跳动">
+  <data key="d6">9.0</data>
+  <data key="d7">华为技术is identified as a competitor to字节跳动, affecting its competitive strategies and market analysis.</data>
+  <data key="d8">competition,market analysis</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271209</data>
+</edge>
+<edge source="小米科技" target="字节跳动">
+  <data key="d6">7.0</data>
+  <data key="d7">小米科技is identified as a challenger to字节跳动, influencing its competitive strategies in the market.</data>
+  <data key="d8">competition,strategic influence</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271211</data>
 </edge>
 <edge source="特斯拉" target="电动汽车">
   <data key="d6">8.0</data>
