@@ -719,9 +719,12 @@
     "chunk_order_index": 0,
     "full_doc_id": "doc-0be39fdc8360b079b860b523597dd643",
     "file_path": "unknown_source",
-    "llm_cache_list": [],
+    "llm_cache_list": [
+      "default:extract:4c0b7076a0c6f35a384d0171d3b9fb28",
+      "default:extract:03ee8e177a3079bae86e1067ec34ed91"
+    ],
     "create_time": 1756271213,
-    "update_time": 1756271213,
+    "update_time": 1756271247,
     "_id": "chunk-0be39fdc8360b079b860b523597dd643"
   }
 }
