@@ -7,7 +7,7 @@ import openai
 import google.generativeai as genai
 import requests
 from pydantic import BaseModel
-from .company_research import CompanyResearcher, CompanyIntelligence
+from .company_research import company_researcher, CompanyIntelligence
 from .intelligent_scorer import IntelligentBrandScorer
 
 class BrandAnalysisRequest(BaseModel):
@@ -56,7 +56,7 @@ class AIBrandAnalyzer:
         self.perplexity_api_key = os.getenv('PERPLEXITY_API_KEY')
         
         # Initialize company researcher and intelligent scorer
-        self.company_researcher = CompanyResearcher()
+        self.company_researcher = company_researcher
         self.intelligent_scorer = IntelligentBrandScorer()
         
     async def analyze_brand_with_chatgpt(self, request: BrandAnalysisRequest, company_intel: Optional[CompanyIntelligence] = None) -> AIAnalysisResult:
