@@ -1082,3 +1082,258 @@ class EnhancedCompanyResearcher:
             content_strategy_analysis=content_strategy_analysis,
             brand_voice_analysis=brand_voice_analysis
         )
+    
+    def _extract_leadership_team(self, leadership_info: Dict[str, Any]) -> List[Dict[str, str]]:
+        """提取领导团队信息"""
+        team = []
+        
+        leadership_content = leadership_info.get('leadership_info', '')
+        if leadership_content:
+            # 简单的领导团队提取逻辑
+            lines = leadership_content.split('\n')
+            for line in lines:
+                if any(keyword in line for keyword in ['CEO', '创始人', 'CTO', 'CFO', '董事长', '总经理']):
+                    team.append({
+                        'name': '待提取',
+                        'position': line.strip()[:50],
+                        'description': line.strip()
+                    })
+        
+        return team[:5]
+    
+    def _calculate_digital_presence_score(self, digital_presence: Dict[str, Any], website_info: Dict[str, Any]) -> float:
+        """计算数字化存在评分"""
+        score = 0.0
+        
+        # 网站质量评分 (40%)
+        if website_info:
+            content_analysis = website_info.get('content_analysis', {})
+            seo_elements = website_info.get('seo_elements', {})
+            
+            if content_analysis.get('word_count', 0) > 500:
+                score += 15
+            if seo_elements.get('title_length', 0) > 10:
+                score += 10
+            if seo_elements.get('meta_description_length', 0) > 50:
+                score += 15
+        
+        # 社交媒体存在 (30%)
+        social_content = str(digital_presence.get('digital_query_0', ''))
+        if '微博' in social_content or '微信' in social_content:
+            score += 15
+        if '抖音' in social_content or 'LinkedIn' in social_content:
+            score += 15
+        
+        # 在线声誉 (30%)
+        reputation_content = str(digital_presence.get('digital_query_1', ''))
+        if '正面' in reputation_content or '好评' in reputation_content:
+            score += 30
+        elif '负面' in reputation_content:
+            score += 10
+        else:
+            score += 20
+        
+        return min(score, 100.0)
+    
+    def _calculate_reputation_score(self, news_info: Dict[str, Any], search_info: Dict[str, Any]) -> float:
+        """计算在线声誉评分"""
+        score = 50.0  # 基础分
+        
+        # 新闻报道情感分析
+        for key, content in news_info.items():
+            content_str = str(content).lower()
+            
+            positive_keywords = ['成功', '增长', '领先', '创新', '优秀', '获奖', '合作']
+            negative_keywords = ['问题', '困难', '下降', '亏损', '争议', '投诉']
+            
+            positive_count = sum(1 for keyword in positive_keywords if keyword in content_str)
+            negative_count = sum(1 for keyword in negative_keywords if keyword in content_str)
+            
+            score += (positive_count * 5) - (negative_count * 8)
+        
+        return max(0.0, min(score, 100.0))
+    
+    def _extract_company_size(self, search_info: Dict[str, Any], financial_info: Dict[str, Any]) -> str:
+        """提取公司规模"""
+        content = ' '.join([str(v) for v in search_info.values()] + [str(v) for v in financial_info.values()])
+        
+        if any(keyword in content for keyword in ['上市公司', '大型企业', '跨国公司', '500强']):
+            return '大型企业'
+        elif any(keyword in content for keyword in ['中型企业', '数百人', '几百人']):
+            return '中型企业'
+        elif any(keyword in content for keyword in ['初创', '创业公司', '小型', '几十人']):
+            return '小型企业'
+        else:
+            return '未知规模'
+    
+    def _extract_founding_year(self, search_info: Dict[str, Any]) -> Optional[str]:
+        """提取成立年份"""
+        content = ' '.join(str(v) for v in search_info.values())
+        
+        # 查找成立年份模式
+        year_patterns = [
+            r'成立于(\d{4})年?',
+            r'创立于(\d{4})年?', 
+            r'(\d{4})年成立',
+            r'创办于(\d{4})年?'
+        ]
+        
+        for pattern in year_patterns:
+            match = re.search(pattern, content)
+            if match:
+                year = int(match.group(1))
+                if 1980 <= year <= 2024:  # 合理年份范围
+                    return str(year)
+        
+        return None
+    
+    def _extract_investor_info(self, financial_info: Dict[str, Any]) -> List[str]:
+        """提取投资方信息"""
+        investors = []
+        
+        for content in financial_info.values():
+            content_str = str(content)
+            
+            # 查找投资方关键词
+            investor_patterns = [
+                r'([A-Za-z\u4e00-\u9fa5]+)(?:投资|资本|基金)',
+                r'投资方[：:]([^，。\n]+)',
+                r'(?:天使|A轮|B轮|C轮).*?([A-Za-z\u4e00-\u9fa5]+)(?:投资|资本)'
+            ]
+            
+            for pattern in investor_patterns:
+                matches = re.findall(pattern, content_str)
+                for match in matches:
+                    if len(match) > 2 and len(match) < 20:
+                        investors.append(match.strip())
+        
+        return list(set(investors))[:5]
+    
+    def _extract_business_model(self, search_info: Dict[str, Any], website_info: Dict[str, Any]) -> str:
+        """提取商业模式"""
+        content = ' '.join([str(v) for v in search_info.values()])
+        
+        if website_info:
+            content += ' ' + str(website_info.get('description', ''))
+        
+        content_lower = content.lower()
+        
+        if any(keyword in content_lower for keyword in ['saas', '软件即服务', '订阅', '云服务']):
+            return 'SaaS软件服务'
+        elif any(keyword in content_lower for keyword in ['电商', 'b2c', 'b2b', '平台']):
+            return '电商平台'
+        elif any(keyword in content_lower for keyword in ['制造', '生产', '工厂']):
+            return '制造业'
+        elif any(keyword in content_lower for keyword in ['咨询', '服务', '解决方案']):
+            return '咨询服务'
+        else:
+            return '综合业务'
+    
+    def _extract_partnerships(self, search_info: Dict[str, Any], news_info: Dict[str, Any]) -> List[str]:
+        """提取关键合作伙伴"""
+        partnerships = []
+        
+        all_content = ' '.join([str(v) for v in search_info.values()] + [str(v) for v in news_info.values()])
+        
+        # 合作伙伴关键词模式
+        partnership_patterns = [
+            r'与([A-Za-z\u4e00-\u9fa5]+)合作',
+            r'合作伙伴[：:]([^，。\n]+)',
+            r'战略合作.*?([A-Za-z\u4e00-\u9fa5]+)'
+        ]
+        
+        for pattern in partnership_patterns:
+            matches = re.findall(pattern, all_content)
+            for match in matches:
+                if len(match) > 2 and len(match) < 30:
+                    partnerships.append(match.strip())
+        
+        return list(set(partnerships))[:5]
+    
+    def _extract_sustainability_info(self, search_info: Dict[str, Any], website_info: Dict[str, Any]) -> List[str]:
+        """提取可持续发展信息"""
+        sustainability = []
+        
+        all_content = ' '.join([str(v) for v in search_info.values()])
+        if website_info:
+            all_content += ' ' + str(website_info.get('description', ''))
+        
+        sustainability_keywords = [
+            '环保', '绿色', '可持续', '碳中和', '节能', '环境友好', 
+            '社会责任', 'ESG', '清洁能源', '循环经济'
+        ]
+        
+        for keyword in sustainability_keywords:
+            if keyword in all_content:
+                sustainability.append(f"{keyword}相关举措")
+        
+        return sustainability[:3]
+    
+    def _analyze_content_strategy(self, website_info: Dict[str, Any], digital_presence: Dict[str, Any]) -> Dict[str, str]:
+        """分析内容策略"""
+        strategy = {
+            'content_focus': '未知',
+            'update_frequency': '未知',
+            'content_quality': '中等'
+        }
+        
+        if website_info:
+            content_analysis = website_info.get('content_analysis', {})
+            word_count = content_analysis.get('word_count', 0)
+            
+            if word_count > 2000:
+                strategy['content_quality'] = '丰富'
+            elif word_count > 500:
+                strategy['content_quality'] = '充足'
+            else:
+                strategy['content_quality'] = '简单'
+        
+        # 从数字化存在分析内容焦点
+        digital_content = ' '.join(str(v) for v in digital_presence.values())
+        
+        if '产品' in digital_content:
+            strategy['content_focus'] = '产品导向'
+        elif '服务' in digital_content:
+            strategy['content_focus'] = '服务导向'
+        elif '技术' in digital_content:
+            strategy['content_focus'] = '技术导向'
+        else:
+            strategy['content_focus'] = '品牌导向'
+        
+        return strategy
+    
+    def _analyze_brand_voice(self, website_info: Dict[str, Any], news_info: Dict[str, Any]) -> Dict[str, str]:
+        """分析品牌声音"""
+        brand_voice = {
+            'tone': '专业',
+            'style': '正式',
+            'personality': '稳重'
+        }
+        
+        # 从网站内容分析语调
+        if website_info:
+            content_analysis = website_info.get('content_analysis', {})
+            readability_score = content_analysis.get('readability_score', 50)
+            
+            if readability_score > 80:
+                brand_voice['tone'] = '亲和'
+                brand_voice['style'] = '轻松'
+            elif readability_score > 60:
+                brand_voice['tone'] = '友好'
+                brand_voice['style'] = '平易'
+        
+        # 从新闻内容分析品牌个性
+        news_content = ' '.join(str(v) for v in news_info.values())
+        
+        if any(keyword in news_content for keyword in ['创新', '领先', '突破']):
+            brand_voice['personality'] = '创新'
+        elif any(keyword in news_content for keyword in ['可靠', '稳定', '信赖']):
+            brand_voice['personality'] = '可靠'
+        elif any(keyword in news_content for keyword in ['年轻', '活力', '时尚']):
+            brand_voice['personality'] = '活力'
+        
+        return brand_voice
+
+
+# 保持向后兼容，创建一个别名
+CompanyResearcher = EnhancedCompanyResearcher
