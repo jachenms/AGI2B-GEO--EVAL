@@ -848,3 +848,84 @@ class EnhancedCompanyResearcher:
                     })
         
         return navigation_structure[:15]  # 限制数量
+    async def _search_leadership_info(self, company_name: str) -> Dict[str, Any]:
+        """搜索领导团队信息"""
+        try:
+            url = "https://api.perplexity.ai/chat/completions"
+            headers = {
+                "Authorization": f"Bearer {self.perplexity_api_key}",
+                "Content-Type": "application/json"
+            }
+            
+            queries = [
+                f"{company_name} 创始人 CEO 高管团队 领导层",
+                f"{company_name} founder CEO executive team leadership",
+                f"{company_name} 管理层 董事会 投资人 股东",
+                f"{company_name} 公司历史 发展历程 里程碑"
+            ]
+            
+            leadership_data = {}
+            
+            for i, query in enumerate(queries):
+                payload = {
+                    "model": "llama-3.1-sonar-small-128k-online",
+                    "messages": [{"role": "user", "content": query}],
+                    "max_tokens": 800,
+                    "temperature": 0.2
+                }
+                
+                async with aiohttp.ClientSession() as session:
+                    async with session.post(url, json=payload, headers=headers, timeout=30) as response:
+                        if response.status == 200:
+                            result = await response.json()
+                            content = result['choices'][0]['message']['content']
+                            leadership_data[f'leadership_query_{i}'] = content
+                
+                await asyncio.sleep(1)
+                
+            return leadership_data
+            
+        except Exception as e:
+            print(f"领导团队信息搜索失败: {str(e)}")
+            return {}
+    
+    async def _analyze_competitive_landscape(self, company_name: str, industry: str) -> Dict[str, Any]:
+        """分析竞争格局"""
+        try:
+            url = "https://api.perplexity.ai/chat/completions"
+            headers = {
+                "Authorization": f"Bearer {self.perplexity_api_key}",
+                "Content-Type": "application/json"
+            }
+            
+            queries = [
+                f"{company_name} 竞争对手 {industry} 市场格局 竞争分析",
+                f"{company_name} competitors {industry} market analysis competitive landscape",
+                f"{company_name} 市场份额 行业排名 竞争优势 差异化",
+                f"{industry} 行业趋势 市场规模 增长前景 主要玩家"
+            ]
+            
+            competitive_data = {}
+            
+            for i, query in enumerate(queries):
+                payload = {
+                    "model": "llama-3.1-sonar-small-128k-online",
+                    "messages": [{"role": "user", "content": query}],
+                    "max_tokens": 1000,
+                    "temperature": 0.2
+                }
+                
+                async with aiohttp.ClientSession() as session:
+                    async with session.post(url, json=payload, headers=headers, timeout=30) as response:
+                        if response.status == 200:
+                            result = await response.json()
+                            content = result['choices'][0]['message']['content']
+                            competitive_data[f'competitive_query_{i}'] = content
+                
+                await asyncio.sleep(1)
+                
+            return competitive_data
+            
+        except Exception as e:
+            print(f"竞争格局分析失败: {str(e)}")
+            return {}
