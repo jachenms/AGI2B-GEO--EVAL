@@ -1244,5 +1244,27 @@
     "create_time": 1756271889,
     "update_time": 1756271889,
     "_id": "doc-ab1111179ff8e7f71f2afa382cb6895e"
+  },
+  "doc-ae94a53889847c3e85f3f8e6baeff62f": {
+    "entity_names": [
+      "Gemini",
+      "北京",
+      "小米科技",
+      "AI引擎",
+      "抖音",
+      "字节跳动",
+      "华为技术",
+      "技术互联网",
+      "百度",
+      "腾讯",
+      "Perplexity",
+      "今日头条",
+      "阿里巴巴",
+      "ChatGPT"
+    ],
+    "count": 14,
+    "create_time": 1756271903,
+    "update_time": 1756271903,
+    "_id": "doc-ae94a53889847c3e85f3f8e6baeff62f"
   }
 }

@@ -210,14 +210,14 @@ Additionally, Gemini分析 serves as a tool to evaluate 力捷丰电子科技's 
 <node id="ChatGPT">
   <data key="d0">ChatGPT</data>
   <data key="d1">organization</data>
-  <data key="d2">ChatGPT is an advanced AI analytical engine recognized for its specialization in sentiment analysis and market performance evaluation. It delivers insights into various entities, including Microsoft (微软), Han's Information (汉得信息), Xiaomi (小米), Nvidia (英伟达), and Tesla. 
+  <data key="d2">ChatGPT is an AI engine that analyzed brand sentiment for字节跳动, providing a sentiment score of 4.0 and other performance metrics.&lt;SEP&gt;ChatGPT is an advanced AI analytical engine recognized for its specialization in sentiment analysis and market performance evaluation. It delivers insights into various entities, including Microsoft (微软), Han's Information (汉得信息), Xiaomi (小米), Nvidia (英伟达), and Tesla. 
 
 ChatGPT provides a consistent emotional score of 4.0 for major brands like Microsoft and Nvidia, indicating a favorable perception among audiences. In its analyses, it emphasizes themes of AI technology innovation and market leadership, particularly highlighting the influence of Han's Information and the innovative status of Xiaomi. 
 
 The tool boasts a high content quality score of 0.75, showcasing its effectiveness as a powerful analytical resource. ChatGPT not only assesses brand sentiment but also evaluates market dynamics and engagement metrics, thereby illuminating brand narratives and their impacts on the market. Overall, ChatGPT demonstrates significant capability in AI-driven market analysis, reinforcing its role in understanding brand sentiment across different industries.</data>
-  <data key="d3">chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-fecbc88dff12e834f5ac6d135d280a2d&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead</data>
+  <data key="d3">chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-fecbc88dff12e834f5ac6d135d280a2d&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271863</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="Perplexity">
   <data key="d0">Perplexity</data>
@@ -226,22 +226,22 @@ The tool boasts a high content quality score of 0.75, showcasing its effectivene
 
 The tool is designed to conduct in-depth analyses of brand recognition and market positioning, providing valuable insights into consumer perceptions. By illuminating aspects of brand sentiment and content quality, Perplexity enhances the understanding of consumer sentiment and brand dynamics, making it essential for businesses that aim to comprehend and enhance their brand reputation and visibility in the market. Its capabilities in emotional analysis and brand cognition confirm its role as a crucial instrument for evaluating and improving brand performance in terms of sentiment and awareness.
 
-Overall, Perplexity stands out as a critical analytical resource for businesses striving to navigate the complexities of brand perception within competitive markets.</data>
-  <data key="d3">chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-fecbc88dff12e834f5ac6d135d280a2d&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead</data>
+Overall, Perplexity stands out as a critical analytical resource for businesses striving to navigate the complexities of brand perception within competitive markets.&lt;SEP&gt;Perplexity is another AI engine that assessed字节跳动's brand sentiment with a score of 3.8 and additional analytical insights.</data>
+  <data key="d3">chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-fecbc88dff12e834f5ac6d135d280a2d&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271867</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="Gemini">
   <data key="d0">Gemini</data>
   <data key="d1">organization</data>
-  <data key="d2">Gemini is an advanced AI analytics engine developed primarily for sentiment analysis and emotional assessment, currently utilized by IBM. It provides evaluations of various brands, including客小帮, Microsoft, Han Information, Xiaomi, NVIDIA, and Tesla, offering insights into brand awareness and product quality. Gemini delivers a specific emotional score of 3.7 for customers regarding客小帮, highlighting the brand's recognition and quality in digital transformation.
+  <data key="d2">Gemini is an AI engine that produced a sentiment score of 3.3 while analyzing字节跳动's brand presence and performance metrics.&lt;SEP&gt;Gemini is an advanced AI analytics engine developed primarily for sentiment analysis and emotional assessment, currently utilized by IBM. It provides evaluations of various brands, including客小帮, Microsoft, Han Information, Xiaomi, NVIDIA, and Tesla, offering insights into brand awareness and product quality. Gemini delivers a specific emotional score of 3.7 for customers regarding客小帮, highlighting the brand's recognition and quality in digital transformation.
 
 For major tech companies, Gemini has reported a sentiment score of 3.7 for Microsoft, indicating positive consumer sentiment and market performance. NVIDIA received a sentiment score of 3.5, which also reflects strong consumer approval. In analyzing Han Information, Gemini noted the company's strengths in industry presence and innovation, while its evaluation of Xiaomi concentrated on product quality and market influence. Additionally, Gemini has been used to assess Tesla's brand sentiment and technological innovations.
 
 Gemini's analytical capabilities are further demonstrated through its content quality score of 0.85, showcasing its proficiency in understanding consumer perceptions and aiding brands in refining their strategies. This comprehensive approach positions Gemini as a pivotal tool for companies aiming to enhance their market performance and emotional engagement with consumers. As a third AI engine, Gemini plays a significant role in comparative analyses within the industry, contributing valuable insights across multiple sectors.</data>
-  <data key="d3">chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-fecbc88dff12e834f5ac6d135d280a2d&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead</data>
+  <data key="d3">chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f9eb6a74f14f0e6da78dfc35e99ce8dc&lt;SEP&gt;chunk-fecbc88dff12e834f5ac6d135d280a2d&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-b4d412b6587a7c85c8100d771b876a53&lt;SEP&gt;chunk-bf60aaefedcac36f5bc64d56a3c43a83&lt;SEP&gt;chunk-10da2bef391033ba16fa0f075398ad5f&lt;SEP&gt;chunk-bef791f02f2bce0277178e1d5fade23c&lt;SEP&gt;chunk-2d3e16edc937c1d8bae5f0bb104f5bb9&lt;SEP&gt;chunk-fe7c1738d7c187a3a8c018f7fda5f85c&lt;SEP&gt;chunk-1e743f3c74edec10581239b106a34ead</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271868</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="移动技术优势">
   <data key="d0">移动技术优势</data>
@@ -336,28 +336,28 @@ Additionally, 品牌分析知识图谱 acts as a profound analytical tool for br
 
 In the competitive landscape of the technology sector, Tencent faces notable competitors including Baidu, Microsoft, Inspur, ByteDance, and NVIDIA, all of which also have a score of 82. This highlights Tencent's influential role within the tech industry and its competitive strength against these key players. Additionally, Tencent is identified as a competitor to Huawei and ByteDance, both rated with a score of 82, emphasizing its leadership position among these firms.
 
-Overall, Tencent's stature as a dominant player in the technology industry is reinforced by its leadership scores and its robust competition against other significant entities in the market.&lt;SEP&gt;腾讯是英伟达的竞争对手之一，评分为82，处于行业领导地位。</data>
-  <data key="d3">chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b</data>
+Overall, Tencent's stature as a dominant player in the technology industry is reinforced by its leadership scores and its robust competition against other significant entities in the market.&lt;SEP&gt;腾讯是英伟达的竞争对手之一，评分为82，处于行业领导地位。&lt;SEP&gt;腾讯is a leading technology company in China, known for its diverse services and scored 82.</data>
+  <data key="d3">chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271863</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="阿里巴巴">
   <data key="d0">阿里巴巴</data>
   <data key="d1">organization</data>
-  <data key="d2">Alibaba is a prominent leader in the technology and e-commerce sectors, consistently maintaining a strong score of 80, which underscores its robust market position and reputation as a market leader. The company competes against major firms such as Apple, Tencent, Baidu, Microsoft, NVIDIA, and Xiaomi's automotive division, highlighting its considerable influence and extensive reach across various sectors. Additionally, Alibaba is identified as a significant competitor to 字节跳动 (ByteDance) and 浪潮通信 (Inspur Communication), both of which further reinforce its leadership status within the industry. Overall, Alibaba's consistent rating of 80 reflects its dominant standing and the multifaceted nature of its competition in a highly competitive landscape characterized by substantial market recognition and influence.&lt;SEP&gt;阿里巴巴是英伟达的竞争对手之一，评分为80，处于行业领导地位。</data>
-  <data key="d3">chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b</data>
+  <data key="d2">Alibaba is a prominent leader in the technology and e-commerce sectors, consistently maintaining a strong score of 80, which underscores its robust market position and reputation as a market leader. The company competes against major firms such as Apple, Tencent, Baidu, Microsoft, NVIDIA, and Xiaomi's automotive division, highlighting its considerable influence and extensive reach across various sectors. Additionally, Alibaba is identified as a significant competitor to 字节跳动 (ByteDance) and 浪潮通信 (Inspur Communication), both of which further reinforce its leadership status within the industry. Overall, Alibaba's consistent rating of 80 reflects its dominant standing and the multifaceted nature of its competition in a highly competitive landscape characterized by substantial market recognition and influence.&lt;SEP&gt;阿里巴巴是英伟达的竞争对手之一，评分为80，处于行业领导地位。&lt;SEP&gt;阿里巴巴is a leading Chinese e-commerce and technology company, scoring 80.</data>
+  <data key="d3">chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271863</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="百度">
   <data key="d0">百度</data>
   <data key="d1">organization</data>
   <data key="d2">Baidu is a leading technology company based in Beijing, recognized for its expertise in internet services, including search capabilities, cloud services, and large model products. It holds a competitive score of 76, categorizing it as a challenger within the technology sector. This designation highlights Baidu’s active engagement with its rivals, particularly in the search engine segment where it competes with notable companies such as Tencent and ByteDance (字节跳动). 
 
-Furthermore, Baidu is positioned as a competitor to Inspur (浪潮通信) and Xiaomi Auto (小米汽车), emphasizing its versatility and strong presence across various technological arenas. Additionally, it competes with NVIDIA, further underscoring its significant role in the technology industry. Baidu's status as a challenger reflects its commitment to enhancing its market presence and expanding its offerings amidst a dynamic and competitive landscape. Overall, Baidu's strategic positioning and activities reveal its determination to innovate and effectively compete within the tech sector.&lt;SEP&gt;百度是英伟达的竞争对手之一，评分为76，处于挑战者地位。</data>
-  <data key="d3">chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b</data>
+Furthermore, Baidu is positioned as a competitor to Inspur (浪潮通信) and Xiaomi Auto (小米汽车), emphasizing its versatility and strong presence across various technological arenas. Additionally, it competes with NVIDIA, further underscoring its significant role in the technology industry. Baidu's status as a challenger reflects its commitment to enhancing its market presence and expanding its offerings amidst a dynamic and competitive landscape. Overall, Baidu's strategic positioning and activities reveal its determination to innovate and effectively compete within the tech sector.&lt;SEP&gt;百度是英伟达的竞争对手之一，评分为76，处于挑战者地位。&lt;SEP&gt;百度is a Chinese web services company acknowledged as a challenger in the market with a score of 76.</data>
+  <data key="d3">chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-f36f7b04bf34cdd962afe59a64e49fb8&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-e1a03a110493965bcdeecd87ee84e7c8&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-90f928d01b5308ecb2095205ff468876&lt;SEP&gt;chunk-98bedb0b891658636527479cebd6b29e&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-bb9629550594a753e2e8e6d03c05abac&lt;SEP&gt;chunk-729d672cbc84b1c29aa3375752225f4e&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-71b85d2f9dabb19cb4f27eb4ad65b9c3&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-885630c6ff2cf323c3d50049e980e63b</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271864</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="全球">
   <data key="d0">全球</data>
@@ -399,11 +399,11 @@ Collectively, these descriptions underscore the essential role that digital tran
 </node>
 <node id="AI引擎">
   <data key="d0">AI引擎</data>
-  <data key="d1">organization</data>
-  <data key="d2">AI引擎 refers to a suite of artificial intelligence technologies utilized for analysis and optimization processes aimed at evaluating brand sentiment and performance. It encompasses various AI methodologies that are specifically applied to gain insights into brand sentiment and market performance. As a versatile analysis tool, AI引擎 employs advanced AI models such as ChatGPT, Perplexity, and Gemini to assess sentiment scores and market performance for brands like Tesla. Ultimately, AI引擎 serves as a critical resource for businesses, providing competitive insights and emotional ratings that enhance strategic decision-making and market positioning.</data>
-  <data key="d3">chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-fecbc88dff12e834f5ac6d135d280a2d&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723</data>
+  <data key="d1">category</data>
+  <data key="d2">AI引擎 refers to a suite of artificial intelligence technologies utilized for analysis and optimization processes aimed at evaluating brand sentiment and performance. It encompasses various AI methodologies that are specifically applied to gain insights into brand sentiment and market performance. As a versatile analysis tool, AI引擎 employs advanced AI models such as ChatGPT, Perplexity, and Gemini to assess sentiment scores and market performance for brands like Tesla. Ultimately, AI引擎 serves as a critical resource for businesses, providing competitive insights and emotional ratings that enhance strategic decision-making and market positioning.&lt;SEP&gt;AI引擎refers to various AI engines analyzed in the text, contributing to brand sentiment and performance insights.</data>
+  <data key="d3">chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-fecbc88dff12e834f5ac6d135d280a2d&lt;SEP&gt;chunk-f145baa3022cd7cd5004764234cecdcd&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271863</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="竞争洞察">
   <data key="d0">竞争洞察</data>
@@ -600,10 +600,10 @@ Together, these companies highlight the diverse landscape of cloud services and 
 <node id="北京">
   <data key="d0">北京</data>
   <data key="d1">geo</data>
-  <data key="d2">Beijing is the capital city of China and serves as a prominent economic and cultural center. The city is recognized as a major hub for technology firms, hosting several influential companies in the sector. Notably, Beijing is the operational base for Baidu, a leading provider of internet and AI services, as well as 字节跳动, which is also headquartered in the city. Additionally, it is home to 凯英信业科技股份有限公司, an important player in the technology industry, and 神州数码, a well-known digital services firm. Furthermore, Beijing houses Nvidia, a global leader in graphics processing technology. This concentration of technological companies underscores Beijing's vital role in fostering innovation and economic growth, solidifying its importance within China and the global market. The city’s advanced development in both economic and technological aspects further enhances its status as a leading city in the region.&lt;SEP&gt;北京是英伟达公司的所在地区，也是中国的首都。</data>
-  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7</data>
+  <data key="d2">Beijing is the capital city of China and serves as a prominent economic and cultural center. The city is recognized as a major hub for technology firms, hosting several influential companies in the sector. Notably, Beijing is the operational base for Baidu, a leading provider of internet and AI services, as well as 字节跳动, which is also headquartered in the city. Additionally, it is home to 凯英信业科技股份有限公司, an important player in the technology industry, and 神州数码, a well-known digital services firm. Furthermore, Beijing houses Nvidia, a global leader in graphics processing technology. This concentration of technological companies underscores Beijing's vital role in fostering innovation and economic growth, solidifying its importance within China and the global market. The city’s advanced development in both economic and technological aspects further enhances its status as a leading city in the region.&lt;SEP&gt;北京是英伟达公司的所在地区，也是中国的首都。&lt;SEP&gt;北京is the capital city of China and serves as the location for字节跳动's headquarters.</data>
+  <data key="d3">chunk-dfc51c5e6cea9e93a0be02c854f0e86d&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-175ea0a2d77075b70a7c242a8be8b60c&lt;SEP&gt;chunk-3b6a920f32468ee530273a59dd80aaa8&lt;SEP&gt;chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-236fc3499ff6405c4bf4b877d8fc6eba&lt;SEP&gt;chunk-d9499465f4ed5dd73848618f62d3daa2&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-5c67e2d71cf177b60157def201f1ae11&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-8fbba423fb760f320f4faa85777d7cd8&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-8267f30ede1d4afb365baf09d6b3d433&lt;SEP&gt;chunk-f266b7da741115f1782b1b5599a48dff&lt;SEP&gt;chunk-a36449f40e96ae718d59a5167f596723&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c&lt;SEP&gt;chunk-43d7a7005f864f88bab9cace8ae9b8c7</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271863</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="金融服务">
   <data key="d0">金融服务</data>
@@ -1080,10 +1080,10 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
 <node id="技术互联网">
   <data key="d0">技术互联网</data>
   <data key="d1">category</data>
-  <data key="d2">技术互联网refers to the industry classification under which协创数据operates, focusing on technology and internet services.</data>
-  <data key="d3">chunk-5127f3f47f21d5628bb8c70e0b46bf42</data>
+  <data key="d2">技术互联网refers to the industry classification of字节跳动, indicating its focus on technology and the internet.&lt;SEP&gt;技术互联网refers to the industry classification under which协创数据operates, focusing on technology and internet services.</data>
+  <data key="d3">chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-5127f3f47f21d5628bb8c70e0b46bf42</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756205730</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="云计算">
   <data key="d0">云计算</data>
@@ -1320,18 +1320,18 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
 <node id="华为技术">
   <data key="d0">华为技术</data>
   <data key="d1">organization</data>
-  <data key="d2">华为技术 is a prominent technology company recognized for its competitive stance against major players such as 字节跳动 and 英伟达. The company has established itself as a key player in the industry, consistently achieving a strong performance rating of 85, which underscores its influence and leadership within the market. As a technology organization, 华为技术 effectively competes with leading firms, demonstrating its capability to maintain a leading position in the fast-evolving technology landscape.</data>
-  <data key="d3">chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c</data>
+  <data key="d2">华为技术 is a prominent technology company recognized for its competitive stance against major players such as 字节跳动 and 英伟达. The company has established itself as a key player in the industry, consistently achieving a strong performance rating of 85, which underscores its influence and leadership within the market. As a technology organization, 华为技术 effectively competes with leading firms, demonstrating its capability to maintain a leading position in the fast-evolving technology landscape.&lt;SEP&gt;华为技术is a major technology company in China, recognized as a leader with a competitive score of 85.</data>
+  <data key="d3">chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271865</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="小米科技">
   <data key="d0">小米科技</data>
   <data key="d1">organization</data>
-  <data key="d2">Xiaomi Technology (小米科技) is an electronics company recognized as a significant challenger in the technology market. It competes against several major players, including ByteDance (字节跳动), NVIDIA (英伟达), and Huawei (华为). Across various evaluations, Xiaomi has consistently received a score of 72, which reinforces its status as a formidable competitor in the tech industry. This rating highlights Xiaomi's position as a challenger organization, showcasing its efforts to navigate a competitive landscape dominated by established giants.</data>
-  <data key="d3">chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c</data>
+  <data key="d2">Xiaomi Technology (小米科技) is an electronics company recognized as a significant challenger in the technology market. It competes against several major players, including ByteDance (字节跳动), NVIDIA (英伟达), and Huawei (华为). Across various evaluations, Xiaomi has consistently received a score of 72, which reinforces its status as a formidable competitor in the tech industry. This rating highlights Xiaomi's position as a challenger organization, showcasing its efforts to navigate a competitive landscape dominated by established giants.&lt;SEP&gt;小米科技is a technology company and has a score of 72, positioning it as a challenger in the industry.</data>
+  <data key="d3">chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-ab1111179ff8e7f71f2afa382cb6895e&lt;SEP&gt;chunk-87ac3715c7c2735afee6321577b127ca&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-939a76fc62f325ae420660bdab443c55&lt;SEP&gt;chunk-0be39fdc8360b079b860b523597dd643&lt;SEP&gt;chunk-e2329f24b6ab4d620847c2a0a8444a2c</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271867</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="市场声音">
   <data key="d0">市场声音</data>
@@ -1448,26 +1448,26 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
 <node id="字节跳动">
   <data key="d0">字节跳动</data>
   <data key="d1">organization</data>
-  <data key="d2">字节跳动is a technology internet company based in Beijing, known for its products like抖音(Douyin) and今日头条(Toutiao), and is recognized as a leader in algorithm recommendation services.&lt;SEP&gt;字节跳动是一家科技互联网公司，总部位于北京，主要产品包括抖音和今日头条，致力于内容科技创新。</data>
-  <data key="d3">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d2">字节跳动is a technology and internet company located in Beijing, known for its major products such as抖音(Douyin) and今日头条(Toutiao), and is recognized as a leader in the algorithm recommendation space.&lt;SEP&gt;字节跳动is a technology internet company based in Beijing, known for its products like抖音(Douyin) and今日头条(Toutiao), and is recognized as a leader in algorithm recommendation services.&lt;SEP&gt;字节跳动是一家科技互联网公司，总部位于北京，主要产品包括抖音和今日头条，致力于内容科技创新。</data>
+  <data key="d3">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271298</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="抖音">
   <data key="d0">抖音</data>
   <data key="d1">category</data>
-  <data key="d2">抖音(Douyin) is a prominent short video service and one of the main products of字节跳动, contributing to its brand recognition.&lt;SEP&gt;抖音是字节跳动开发的一款短视频分享平台，是其主要产品之一。</data>
-  <data key="d3">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d2">抖音(Douyin) is a prominent short video service and one of the main products of字节跳动, contributing to its brand recognition.&lt;SEP&gt;抖音是字节跳动开发的一款短视频分享平台，是其主要产品之一。&lt;SEP&gt;抖音is a short video platform that is one of the flagship products of字节跳动.</data>
+  <data key="d3">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271298</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="今日头条">
   <data key="d0">今日头条</data>
   <data key="d1">category</data>
-  <data key="d2">今日头条(Toutiao) is a news aggregation service and another primary product of字节跳动, aiding its presence in the market.&lt;SEP&gt;今日头条是字节跳动的一款新闻聚合应用程序，提供算法推荐的内容服务。</data>
-  <data key="d3">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d2">今日头条(Toutiao) is a news aggregation service and another primary product of字节跳动, aiding its presence in the market.&lt;SEP&gt;今日头条是字节跳动的一款新闻聚合应用程序，提供算法推荐的内容服务。&lt;SEP&gt;今日头条is a news aggregation service that is a significant product offered by字节跳动.</data>
+  <data key="d3">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d4">unknown_source</data>
-  <data key="d5">1756271298</data>
+  <data key="d5">1756271897</data>
 </node>
 <node id="AI技术">
   <data key="d0">AI技术</data>
@@ -2719,6 +2719,14 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d10">unknown_source</data>
   <data key="d11">1756271878</data>
 </edge>
+<edge source="ChatGPT" target="字节跳动">
+  <data key="d6">8.0</data>
+  <data key="d7">ChatGPT provided a detailed analysis of字节跳动's brand sentiment and competition metrics.</data>
+  <data key="d8">performance metrics,sentiment analysis</data>
+  <data key="d9">chunk-ae94a53889847c3e85f3f8e6baeff62f</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271902</data>
+</edge>
 <edge source="Perplexity" target="情感评分">
   <data key="d6">15.0</data>
   <data key="d7">Perplexity offers insights into英伟达's sentiment score, contributing to the analysis with a score of 3.8 and 70 mentions.&lt;SEP&gt;Perplexity's情感评分for微软was 3.8, which is part of the comparative analysis of the brand's sentiment.</data>
@@ -2783,6 +2791,14 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d10">unknown_source</data>
   <data key="d11">1756271878</data>
 </edge>
+<edge source="Perplexity" target="字节跳动">
+  <data key="d6">8.0</data>
+  <data key="d7">Perplexity analyzed字节跳动's brand sentiment and reported on its market position.</data>
+  <data key="d8">market insights,sentiment analysis</data>
+  <data key="d9">chunk-ae94a53889847c3e85f3f8e6baeff62f</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271902</data>
+</edge>
 <edge source="Gemini" target="情感评分">
   <data key="d6">14.0</data>
   <data key="d7">Gemini provides a sentiment evaluation for英伟达with a score of 3.5, further supporting the analysis of brand perception.&lt;SEP&gt;Gemini's情感评分for微软was 3.7, contributing to the overall sentiment assessment of the brand.</data>
@@ -2846,6 +2862,14 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d9">chunk-fecbc88dff12e834f5ac6d135d280a2d</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756271879</data>
+</edge>
+<edge source="Gemini" target="字节跳动">
+  <data key="d6">8.0</data>
+  <data key="d7">Gemini's analysis contributed insights into字节跳动's brand awareness and competitive standing.</data>
+  <data key="d8">competitive position,sentiment analysis</data>
+  <data key="d9">chunk-ae94a53889847c3e85f3f8e6baeff62f</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271902</data>
 </edge>
 <edge source="移动技术优势" target="协创数据">
   <data key="d6">8.0</data>
@@ -3336,12 +3360,12 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d11">1756271878</data>
 </edge>
 <edge source="腾讯" target="字节跳动">
-  <data key="d6">16.0</data>
-  <data key="d7">腾讯is a competitive entity to字节跳动, impacting its strategic positioning within the technology industry.&lt;SEP&gt;腾讯与字节跳动同样在科技领域竞争，并且两者都是市场领导者。</data>
-  <data key="d8">competition,industry rivals,strategic positioning</data>
-  <data key="d9">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d6">23.0</data>
+  <data key="d7">字节跳动competes with腾讯in the technology and internet industry, both being leading organizations.&lt;SEP&gt;腾讯is a competitive entity to字节跳动, impacting its strategic positioning within the technology industry.&lt;SEP&gt;腾讯与字节跳动同样在科技领域竞争，并且两者都是市场领导者。</data>
+  <data key="d8">competition,industry rivals,market competition,strategic positioning</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271310</data>
+  <data key="d11">1756271900</data>
 </edge>
 <edge source="阿里巴巴" target="凯英信业">
   <data key="d6">9.0</data>
@@ -3432,12 +3456,12 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d11">1756271880</data>
 </edge>
 <edge source="阿里巴巴" target="字节跳动">
-  <data key="d6">15.0</data>
-  <data key="d7">阿里巴巴competes with字节跳动in the technology market, influencing its competitive landscape.&lt;SEP&gt;阿里巴巴是字节跳动的重要竞争对手，属于科技行业领导者。</data>
-  <data key="d8">competition,industry rivals,market landscape</data>
-  <data key="d9">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d6">22.0</data>
+  <data key="d7">字节跳动also competes with阿里巴巴, another leading player in the tech landscape.&lt;SEP&gt;阿里巴巴competes with字节跳动in the technology market, influencing its competitive landscape.&lt;SEP&gt;阿里巴巴是字节跳动的重要竞争对手，属于科技行业领导者。</data>
+  <data key="d8">competition,industry rivals,market competition,market landscape</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271310</data>
+  <data key="d11">1756271900</data>
 </edge>
 <edge source="百度" target="北京">
   <data key="d6">9.0</data>
@@ -3576,12 +3600,12 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d11">1756271882</data>
 </edge>
 <edge source="百度" target="字节跳动">
-  <data key="d6">13.0</data>
-  <data key="d7">百度is marked as a challenger to字节跳动in the content technology sector, affecting overall market dynamics.&lt;SEP&gt;百度作为挑战者与字节跳动竞争，影响其市场战略。</data>
-  <data key="d8">competition,industry rivals,market dynamics</data>
-  <data key="d9">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d6">19.0</data>
+  <data key="d7">字节跳动's leadership and innovation contrasts with百度's position as a challenger.&lt;SEP&gt;百度is marked as a challenger to字节跳动in the content technology sector, affecting overall market dynamics.&lt;SEP&gt;百度作为挑战者与字节跳动竞争，影响其市场战略。</data>
+  <data key="d8">competition,industry rivals,market competition,market dynamics</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271311</data>
+  <data key="d11">1756271901</data>
 </edge>
 <edge source="技术创新" target="叙事主题">
   <data key="d6">9.0</data>
@@ -3710,6 +3734,14 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d9">chunk-fecbc88dff12e834f5ac6d135d280a2d</data>
   <data key="d10">unknown_source</data>
   <data key="d11">1756271878</data>
+</edge>
+<edge source="AI引擎" target="字节跳动">
+  <data key="d6">9.0</data>
+  <data key="d7">字节跳动utilizes various AI engines like ChatGPT, Perplexity, and Gemini for brand sentiment analysis.</data>
+  <data key="d8">AI tools,brand analysis</data>
+  <data key="d9">chunk-ae94a53889847c3e85f3f8e6baeff62f</data>
+  <data key="d10">unknown_source</data>
+  <data key="d11">1756271902</data>
 </edge>
 <edge source="竞争洞察" target="明途科技">
   <data key="d6">8.0</data>
@@ -4176,12 +4208,12 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d11">1756222868</data>
 </edge>
 <edge source="北京" target="字节跳动">
-  <data key="d6">19.0</data>
-  <data key="d7">字节跳动is based in北京, establishing it as the company's operational headquarters.&lt;SEP&gt;字节跳动的总部设在北京，这是其地理位置。</data>
-  <data key="d8">headquarters,location,organization base</data>
-  <data key="d9">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d6">28.0</data>
+  <data key="d7">字节跳动is based in北京, establishing it as the company's operational headquarters.&lt;SEP&gt;字节跳动的总部设在北京，这是其地理位置。&lt;SEP&gt;字节跳动is headquartered in北京, making it the geographical location of the organization.</data>
+  <data key="d8">headquarters,location,organization base,organization location</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271308</data>
+  <data key="d11">1756271899</data>
 </edge>
 <edge source="凯英信业" target="数字化转型先锋">
   <data key="d6">9.0</data>
@@ -4928,20 +4960,20 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d11">1756271825</data>
 </edge>
 <edge source="华为技术" target="字节跳动">
-  <data key="d6">16.0</data>
-  <data key="d7">华为技术is identified as a competitor to字节跳动, affecting its competitive strategies and market analysis.&lt;SEP&gt;华为技术是字节跳动面临的主要竞争对手之一，两者在科技领域竞争激烈。</data>
-  <data key="d8">competition,industry rivals,market analysis</data>
-  <data key="d9">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d6">23.0</data>
+  <data key="d7">华为技术is identified as a competitor to字节跳动, affecting its competitive strategies and market analysis.&lt;SEP&gt;华为技术是字节跳动面临的主要竞争对手之一，两者在科技领域竞争激烈。&lt;SEP&gt;字节跳动and华为技术are both leading organizations in the technology sector, indicating competitive positioning.</data>
+  <data key="d8">competition,industry rivals,market analysis,market competition</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271310</data>
+  <data key="d11">1756271900</data>
 </edge>
 <edge source="小米科技" target="字节跳动">
-  <data key="d6">13.0</data>
-  <data key="d7">小米科技is identified as a challenger to字节跳动, influencing its competitive strategies in the market.&lt;SEP&gt;小米科技作为挑战者在市场上与字节跳动竞争。</data>
-  <data key="d8">competition,industry rivals,strategic influence</data>
-  <data key="d9">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d6">19.0</data>
+  <data key="d7">字节跳动and小米科技are both contenders in the tech industry, affecting market dynamics.&lt;SEP&gt;小米科技is identified as a challenger to字节跳动, influencing its competitive strategies in the market.&lt;SEP&gt;小米科技作为挑战者在市场上与字节跳动竞争。</data>
+  <data key="d8">competition,industry rivals,market competition,strategic influence</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271311</data>
+  <data key="d11">1756271901</data>
 </edge>
 <edge source="特斯拉" target="电动汽车">
   <data key="d6">37.0</data>
@@ -5016,20 +5048,20 @@ In summary, the overall sentiment tendency serves as a critical measure for asse
   <data key="d11">1756271825</data>
 </edge>
 <edge source="字节跳动" target="抖音">
-  <data key="d6">19.0</data>
-  <data key="d7">抖音is a key product of字节跳动, contributing significantly to its portfolio and brand identity.&lt;SEP&gt;抖音是字节跳动的主要产品之一，显示其产品组合。</data>
-  <data key="d8">brand identity,product,service</data>
-  <data key="d9">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d6">27.0</data>
+  <data key="d7">抖音is a key product of字节跳动, contributing significantly to its portfolio and brand identity.&lt;SEP&gt;抖音是字节跳动的主要产品之一，显示其产品组合。&lt;SEP&gt;抖音is a major product offered by字节跳动, reflecting its innovation in the tech industry.</data>
+  <data key="d8">brand identity,innovation,product,product offering,service</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271309</data>
+  <data key="d11">1756271899</data>
 </edge>
 <edge source="字节跳动" target="今日头条">
-  <data key="d6">19.0</data>
-  <data key="d7">今日头条is another major product of字节跳动, enhancing its market presence and recognition.&lt;SEP&gt;今日头条是字节跳动的一款关键产品，用于内容推荐和新闻聚合。</data>
-  <data key="d8">brand recognition,product,service</data>
-  <data key="d9">chunk-573e5e1a830bdf51846f7841c44ebde4&lt;SEP&gt;chunk-4990f41ef2c01d44719c9e3972f741fa</data>
+  <data key="d6">27.0</data>
+  <data key="d7">今日头条is another key product of字节跳动, showcasing its diverse media offerings.&lt;SEP&gt;今日头条is another major product of字节跳动, enhancing its market presence and recognition.&lt;SEP&gt;今日头条是字节跳动的一款关键产品，用于内容推荐和新闻聚合。</data>
+  <data key="d8">brand recognition,media,product,product offering,service</data>
+  <data key="d9">chunk-4990f41ef2c01d44719c9e3972f741fa&lt;SEP&gt;chunk-ae94a53889847c3e85f3f8e6baeff62f&lt;SEP&gt;chunk-573e5e1a830bdf51846f7841c44ebde4</data>
   <data key="d10">unknown_source</data>
-  <data key="d11">1756271309</data>
+  <data key="d11">1756271899</data>
 </edge>
 <edge source="字节跳动" target="AI技术">
   <data key="d6">8.0</data>
