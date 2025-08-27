@@ -1478,5 +1478,30 @@
     "create_time": 1756275440,
     "update_time": 1756275440,
     "_id": "doc-5b144096764426d7c14f0a5ba2d85402"
+  },
+  "doc-ba9ffc38887e8ca0ebc336a6f3cc24ac": {
+    "entity_names": [
+      "GPU芯片",
+      "科技互联网",
+      "积极情感",
+      "英伟达",
+      "AI引擎分析",
+      "Perplexity",
+      "竞争对手分析",
+      "高通(Qualcomm)",
+      "情感评分",
+      "博通(Broadcom)",
+      "Gemini",
+      "Intel",
+      "ChatGPT",
+      "人工智能处理器",
+      "AMD",
+      "联发科(MediaTek)",
+      "北京"
+    ],
+    "count": 17,
+    "create_time": 1756276482,
+    "update_time": 1756276482,
+    "_id": "doc-ba9ffc38887e8ca0ebc336a6f3cc24ac"
   }
 }
