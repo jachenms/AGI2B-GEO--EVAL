@@ -929,3 +929,71 @@ class EnhancedCompanyResearcher:
         except Exception as e:
             print(f"竞争格局分析失败: {str(e)}")
             return {}
+    async def _compile_enhanced_intelligence(self, 
+                                           company_name: str, 
+                                           official_website: Optional[str], 
+                                           website_info: Dict[str, Any], 
+                                           search_info: Dict[str, Any],
+                                           financial_info: Dict[str, Any],
+                                           news_info: Dict[str, Any],
+                                           digital_presence: Dict[str, Any],
+                                           leadership_info: Dict[str, Any],
+                                           competitive_info: Dict[str, Any],
+                                           industry: str,
+                                           location: str) -> CompanyIntelligence:
+        """编译增强的公司情报"""
+        
+        # 基础信息提取 - 使用现有方法或简化版本
+        company_description = self._extract_description(search_info, website_info)
+        key_products = self._extract_products(search_info, website_info)
+        market_position = self._extract_market_position(competitive_info)
+        recent_news = self._extract_recent_news(search_info)
+        competitive_landscape = self._extract_competitors(competitive_info)
+        financial_highlights = self._extract_financial_data(financial_info)
+        
+        # 新增字段提取 - 简化实现
+        company_size = "未知"
+        founding_year = None
+        leadership_team = []
+        investor_info = []
+        business_model = "未知"
+        key_partnerships = []
+        sustainability_initiatives = []
+        
+        # 数字化分析 - 简化实现
+        digital_presence_score = 0.0
+        online_reputation_score = 0.0
+        website_quality_metrics = website_info.get('content_analysis', {})
+        seo_performance = website_info.get('seo_elements', {})
+        content_strategy_analysis = {}
+        brand_voice_analysis = {}
+        
+        return CompanyIntelligence(
+            company_name=company_name,
+            official_website=official_website,
+            company_description=company_description,
+            key_products=key_products,
+            market_position=market_position,
+            recent_news=recent_news,
+            social_media_presence=self._extract_social_media(website_info),
+            competitive_landscape=competitive_landscape,
+            financial_highlights=financial_highlights,
+            technology_stack=website_info.get('technical_stack', []),
+            brand_messaging=self._extract_brand_messaging(website_info, search_info),
+            target_audience=self._extract_target_audience(search_info, industry),
+            geographic_presence=[location] + self._extract_geographic_presence(search_info),
+            # 新增字段
+            company_size=company_size,
+            founding_year=founding_year,
+            leadership_team=leadership_team,
+            investor_info=investor_info,
+            business_model=business_model,
+            key_partnerships=key_partnerships,
+            sustainability_initiatives=sustainability_initiatives,
+            digital_presence_score=digital_presence_score,
+            online_reputation_score=online_reputation_score,
+            website_quality_metrics=website_quality_metrics,
+            seo_performance=seo_performance,
+            content_strategy_analysis=content_strategy_analysis,
+            brand_voice_analysis=brand_voice_analysis
+        )
