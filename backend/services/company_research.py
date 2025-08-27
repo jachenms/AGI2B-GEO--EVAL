@@ -156,67 +156,177 @@ class EnhancedCompanyResearcher:
         
         return None
     
-    async def _scrape_website_info(self, website_url: str) -> Dict[str, Any]:
-        """抓取网站信息"""
+    async def _deep_scrape_website(self, website_url: str) -> Dict[str, Any]:
+        """深度抓取网站信息"""
         if not website_url:
             return {}
         
         try:
-            response = requests.get(website_url, headers=self.headers, timeout=15)
-            response.raise_for_status()
+            async with aiohttp.ClientSession(headers=self.headers) as session:
+                async with session.get(website_url, timeout=20) as response:
+                    if response.status == 200:
+                        content = await response.text()
+                        soup = BeautifulSoup(content, 'html.parser')
+                        
+                        info = {
+                            'title': soup.find('title').get_text() if soup.find('title') else '',
+                            'description': '',
+                            'keywords': [],
+                            'content_analysis': {},
+                            'technical_stack': [],
+                            'contact_info': {},
+                            'social_links': [],
+                            'navigation_structure': [],
+                            'content_quality_score': 0,
+                            'seo_elements': {},
+                            'page_structure': {}
+                        }
+                        
+                        # SEO元素分析
+                        info['seo_elements'] = self._analyze_seo_elements(soup)
+                        
+                        # 内容质量分析
+                        info['content_analysis'] = self._analyze_content_quality(soup)
+                        
+                        # 技术栈检测
+                        info['technical_stack'] = self._detect_technology_stack(content, soup)
+                        
+                        # 社交媒体链接
+                        info['social_links'] = self._extract_social_media_links(soup)
+                        
+                        # 联系信息
+                        info['contact_info'] = self._extract_contact_info(soup)
+                        
+                        # 导航结构
+                        info['navigation_structure'] = self._analyze_navigation(soup)
+                        
+                        return info
+                        
+        except Exception as e:
+            print(f"深度网站抓取失败: {str(e)}")
+            return {}
             
-            soup = BeautifulSoup(response.content, 'html.parser')
-            
-            # 提取基本信息
-            info = {
-                'title': soup.find('title').get_text() if soup.find('title') else '',
-                'description': '',
-                'keywords': [],
-                'content_snippets': [],
-                'navigation_items': [],
-                'contact_info': {}
+    async def _search_financial_info(self, company_name: str) -> Dict[str, Any]:
+        """搜索财务信息"""
+        try:
+            url = "https://api.perplexity.ai/chat/completions"
+            headers = {
+                "Authorization": f"Bearer {self.perplexity_api_key}",
+                "Content-Type": "application/json"
             }
             
-            # Meta描述
-            meta_desc = soup.find('meta', attrs={'name': 'description'})
-            if meta_desc:
-                info['description'] = meta_desc.get('content', '')
+            queries = [
+                f"{company_name} 财务状况 营收 利润 融资 投资 2023 2024",
+                f"{company_name} revenue funding valuation financial performance",
+                f"{company_name} 上市公司 股价 市值 财报",
+                f"{company_name} 投资方 投资轮次 估值 融资历史"
+            ]
             
-            # Meta关键词
-            meta_keywords = soup.find('meta', attrs={'name': 'keywords'})
-            if meta_keywords:
-                info['keywords'] = meta_keywords.get('content', '').split(',')
+            financial_data = {}
             
-            # 提取主要内容片段
-            for tag in soup.find_all(['h1', 'h2', 'h3', 'p'], limit=20):
-                text = tag.get_text().strip()
-                if len(text) > 20 and len(text) < 200:
-                    info['content_snippets'].append(text)
-            
-            # 导航菜单
-            nav_links = soup.find_all('a', href=True, limit=20)
-            for link in nav_links:
-                text = link.get_text().strip()
-                if text and len(text) < 50:
-                    info['navigation_items'].append(text)
-            
-            # 联系信息
-            text_content = soup.get_text()
-            
-            # 查找邮箱
-            emails = re.findall(r'\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Z|a-z]{2,}\b', text_content)
-            if emails:
-                info['contact_info']['email'] = emails[0]
-            
-            # 查找电话
-            phones = re.findall(r'(\+?\d{1,3}[-.\s]?)?\(?\d{3,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{3,4}', text_content)
-            if phones:
-                info['contact_info']['phone'] = phones[0]
-            
-            return info
+            for i, query in enumerate(queries):
+                payload = {
+                    "model": "llama-3.1-sonar-small-128k-online",
+                    "messages": [{"role": "user", "content": query}],
+                    "max_tokens": 800,
+                    "temperature": 0.2
+                }
+                
+                async with aiohttp.ClientSession() as session:
+                    async with session.post(url, json=payload, headers=headers, timeout=30) as response:
+                        if response.status == 200:
+                            result = await response.json()
+                            content = result['choices'][0]['message']['content']
+                            financial_data[f'query_{i}'] = content
+                
+                await asyncio.sleep(1)  # 避免API限制
+                
+            return financial_data
             
         except Exception as e:
-            print(f"网站抓取失败 {website_url}: {str(e)}")
+            print(f"财务信息搜索失败: {str(e)}")
+            return {}
+    
+    async def _search_news_and_media(self, company_name: str) -> Dict[str, Any]:
+        """搜索新闻和媒体报道"""
+        try:
+            url = "https://api.perplexity.ai/chat/completions"
+            headers = {
+                "Authorization": f"Bearer {self.perplexity_api_key}",
+                "Content-Type": "application/json"
+            }
+            
+            queries = [
+                f"{company_name} 最新新闻 媒体报道 2024年",
+                f"{company_name} 产品发布 重大事件 合作伙伴",
+                f"{company_name} 行业分析 市场地位 竞争优势",
+                f"{company_name} 用户评价 客户反馈 品牌声誉"
+            ]
+            
+            news_data = {}
+            
+            for i, query in enumerate(queries):
+                payload = {
+                    "model": "llama-3.1-sonar-small-128k-online",
+                    "messages": [{"role": "user", "content": query}],
+                    "max_tokens": 1000,
+                    "temperature": 0.3
+                }
+                
+                async with aiohttp.ClientSession() as session:
+                    async with session.post(url, json=payload, headers=headers, timeout=30) as response:
+                        if response.status == 200:
+                            result = await response.json()
+                            content = result['choices'][0]['message']['content']
+                            news_data[f'news_query_{i}'] = content
+                
+                await asyncio.sleep(1)
+                
+            return news_data
+            
+        except Exception as e:
+            print(f"新闻媒体搜索失败: {str(e)}")
+            return {}
+    
+    async def _analyze_digital_presence(self, company_name: str) -> Dict[str, Any]:
+        """分析数字化存在和在线声誉"""
+        try:
+            url = "https://api.perplexity.ai/chat/completions"
+            headers = {
+                "Authorization": f"Bearer {self.perplexity_api_key}",
+                "Content-Type": "application/json"
+            }
+            
+            queries = [
+                f"{company_name} 社交媒体 微博 微信 抖音 LinkedIn 存在度",
+                f"{company_name} 在线评价 用户反馈 口碑 评分",
+                f"{company_name} SEO表现 搜索排名 品牌知名度",
+                f"{company_name} 数字化营销 内容策略 在线影响力"
+            ]
+            
+            digital_data = {}
+            
+            for i, query in enumerate(queries):
+                payload = {
+                    "model": "llama-3.1-sonar-small-128k-online",
+                    "messages": [{"role": "user", "content": query}],
+                    "max_tokens": 800,
+                    "temperature": 0.2
+                }
+                
+                async with aiohttp.ClientSession() as session:
+                    async with session.post(url, json=payload, headers=headers, timeout=30) as response:
+                        if response.status == 200:
+                            result = await response.json()
+                            content = result['choices'][0]['message']['content']
+                            digital_data[f'digital_query_{i}'] = content
+                
+                await asyncio.sleep(1)
+                
+            return digital_data
+            
+        except Exception as e:
+            print(f"数字化存在分析失败: {str(e)}")
             return {}
     
     async def _search_company_info(self, company_name: str, industry: str, location: str) -> Dict[str, Any]:
