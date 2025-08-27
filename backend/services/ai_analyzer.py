@@ -382,7 +382,7 @@ class AIBrandAnalyzer:
         # 1. 首先进行公司情报收集
         print("步骤1: 收集公司情报...")
         try:
-            company_intel = await self.company_researcher.research_company(
+            company_intel = await self.company_researcher.comprehensive_company_research(
                 request.companyName, 
                 request.industry, 
                 request.location
