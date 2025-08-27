@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Backend Test Suite for Enhanced Competitor Analysis
-Tests the enhanced competitor analysis functionality with real competitor identification.
+Backend Test Suite for Perplexity API Model Updates and Real Data Search
+Tests the fixed Perplexity API integration with updated model and real data search functionality.
 """
 
 import asyncio
