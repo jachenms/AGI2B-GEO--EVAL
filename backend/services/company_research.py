@@ -8,6 +8,8 @@ from urllib.parse import urljoin, urlparse
 import re
 from datetime import datetime
 from pydantic import BaseModel
+import aiohttp
+import time
 
 class CompanyIntelligence(BaseModel):
     company_name: str
@@ -23,6 +25,20 @@ class CompanyIntelligence(BaseModel):
     brand_messaging: List[str]
     target_audience: str
     geographic_presence: List[str]
+    # 新增字段
+    company_size: str
+    founding_year: Optional[str] = None
+    leadership_team: List[Dict[str, str]]
+    investor_info: List[str]
+    business_model: str
+    key_partnerships: List[str]
+    sustainability_initiatives: List[str]
+    digital_presence_score: float
+    online_reputation_score: float
+    website_quality_metrics: Dict[str, Any]
+    seo_performance: Dict[str, Any]
+    content_strategy_analysis: Dict[str, Any]
+    brand_voice_analysis: Dict[str, str]
 
 class CompanyResearcher:
     def __init__(self):
