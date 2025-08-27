@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Backend Test Suite for LightRAG Knowledge Graph Integration
-Tests the newly integrated LightRAG functionality in the brand analysis backend API.
+Backend Test Suite for Enhanced Competitor Analysis
+Tests the enhanced competitor analysis functionality with real competitor identification.
 """
 
 import asyncio
@@ -10,6 +10,7 @@ import os
 import sys
 import requests
 import logging
+import re
 from datetime import datetime
 from typing import Dict, Any, List
 
